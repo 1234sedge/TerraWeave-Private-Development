@@ -1,0 +1,1690 @@
+{
+  "expected_classes": {
+    "WorldKeyContract.class": "0ea46652d91420695729a8e3ad36b258fa3a6804e32235b4cd62113df4dcd374",
+    "tw/climate/ConditionalDryReferenceAtmosphere$Result.class": "46edc59902d27c662c6bcbb5e87220e0e35643b7eda37d723954d943ef7ab394",
+    "tw/climate/ConditionalDryReferenceAtmosphere$Status.class": "dcd1968879f7604dd1bb23c1dd7237f4e2900cedc56e021e39dab503558a78c6",
+    "tw/climate/ConditionalDryReferenceAtmosphere.class": "f0cff7ce396900df230987e51925ea1e62a2dde8f294b8443cdbb14a4eec4d41",
+    "tw/climate/DryReferenceActualGate.class": "472c025aee14a46e6a988fbd36733eaeb9d5353e6a8136a87319865ed50ff805",
+    "tw/climate/RossbyActualGate$Parent.class": "72d8be569cff43e394c7db265659437d63f834f27c56024c412a3ccf33b42d55",
+    "tw/climate/RossbyActualGate.class": "1c88b516eef49303901b6701cb86f5a3ad420c6fd7d657cc5a63c4c980f5beae",
+    "tw/climate/RossbyBackground$Missing.class": "1b42c1c34a62c3c51ddd45d86022e84bc31522b6e25ba7c49a52cb5c90b2a030",
+    "tw/climate/RossbyBackground$Receipt.class": "b3cb087c546102c98eaff3f2852f165067a229139606a2e8026dee366205a895",
+    "tw/climate/RossbyBackground$Request.class": "0238c7cea20614035d7fb0f0ffa7e3030202900cb8ccde0b9ed9093c52a960e8",
+    "tw/climate/RossbyBackground$Role.class": "e2ea0d6f4e9603e72da1f03ce1b255d11ca21f5897be24423321b5c3d99ced02",
+    "tw/climate/RossbyBackground$Source.class": "6c8d7ebc10299d29ba8eb37c509e766645de5629491ebfe2613fe47b531b634a",
+    "tw/climate/RossbyBackground.class": "afc55a90102c9e9d1d86ec4fc5ba391464064b65c2550ecd40979005cf2b9572",
+    "tw/climate/SeasonalWind$Directions.class": "88a8f1d6ced7d61d18d5e8e17969805a910d4120153da9f3fe63cc0dcb664a7e",
+    "tw/climate/SeasonalWind$Missing.class": "673bfa2625b20de48eb46a6f8cabc8fe5d69c5895a795347bb1e5c6dce6a00ca",
+    "tw/climate/SeasonalWind$Receipt.class": "c060011e8ac4eadb40d3b6a8a4f104ece5c0efc1329f83cc3f470c543f4e03ad",
+    "tw/climate/SeasonalWind$Request.class": "c7d877786faffc82f42368f2b25bc4bed2623dc287368260d62a8f8e1eba85b0",
+    "tw/climate/SeasonalWind$Role.class": "c5ae91dca262b158dd262da156110b325d30c564ddeb110070e47dde98811e8e",
+    "tw/climate/SeasonalWind$Source.class": "891397cf0ae905af34feef2e53b06d550c532697afa0d49406d97638f4ede128",
+    "tw/climate/SeasonalWind.class": "a9a583909b69a44f88b3d3393b0eb30ede5f9e6d7adf3d0dc8d9b91d045ad411",
+    "tw/climate/WindActualGate$Parent.class": "394dcdc344ccaa673311fc89c3299858646b51b03b7a0f2aab4c1b1ec92e4bbd",
+    "tw/climate/WindActualGate.class": "76979c08dabea50a6fcbb21122907254b9a679d1e368b2952eb42497cfb7e136",
+    "tw/core/LocalThermalTermsProbe$PressureScenario.class": "cfa29618c459a11a9e73deeda464b5c5455f830281e368753bf5b0e71fc703f5",
+    "tw/core/LocalThermalTermsProbe$Terms.class": "e80ff20d20772c846fb0fb4ffef6f37966525409b99854c46c405bc013043ffa",
+    "tw/core/LocalThermalTermsProbe.class": "8580eda57b0a1fa4e30e8d124dac20f4ba4661d3e80a1c4d4f4133c967368fa0",
+    "tw/core/WarmPrecisionBoundaryGate.class": "02e613bef305e6b34fa672d6407a6aae11c1ff56b7b2876104506c41c3453724",
+    "tw/core/WarmSaturationCapacity$Assessment.class": "fb8df78a443b228a065dc5655d697cacede55b87728315b12a5ac5cc6ef26748",
+    "tw/core/WarmSaturationCapacity$AssumedParcel.class": "851f2ea9fb912739a3ae8ca6f8f501df136ecf1db12d4bd46cbaefd14387429d",
+    "tw/core/WarmSaturationCapacity$Capacity.class": "4483c70e21d9375558195b3ab24bd619dcbe2d60f236dcb6351ffca3e32b8975",
+    "tw/core/WarmSaturationCapacity$ExplicitTotal.class": "1399080bb7cef3402d79326d46ffd22a0fda6e93dc40cae6e8de8ebdcf5d3774",
+    "tw/core/WarmSaturationCapacity$Phase.class": "0c11efb5f84799a2b6522786eef8d9f2ceede0bc909d2cdc5770a6908e04981e",
+    "tw/core/WarmSaturationCapacity$RelativeToCapacity.class": "2a53e383382d2a5cecdbec4f99b35b571aec9bcda8404b01a093e11de777d234",
+    "tw/core/WarmSaturationCapacity$Status.class": "44ecbb39c385fd37aef57a9f85be69a14cddab98b42da1b4c1c0be8ca52b25bc",
+    "tw/core/WarmSaturationCapacity.class": "6aa876583666eb03bed77a16c22d1fe8ddd89e3740d63f60fdcb340b8f25beef",
+    "tw/core/WarmSaturationCapacityGate.class": "6ac7acfe9b80ba05a986a3b19563f362f5f5a21d2a57dd200e7f9328270ae38e",
+    "tw/core/WorldKey.class": "9467247b1c05e6f92a1565023b04b01ce02e1894ccdb00233c2d265e3dd20d87",
+    "tw/core/ZonalForcing$LatitudeBackground.class": "31ee41fa216e811b724a09d0fd1de0f1935279dbebcd6d3ebf65b7c0a828f445",
+    "tw/core/ZonalForcing.class": "7b31bde9917fd04efd9dc4955797fa8a1003815f67a5de6f375d63b463c31a7c",
+    "tw/geo/AirReferenceActualGate.class": "c904028220fa1d1f66d047610b642955e10c57cd720ed3b92fad83638e88cbc7",
+    "tw/geo/AirReferenceScope$MarineEvidence.class": "aee81c2540dd5c97798d3f572967825d21d976611aa65bb250e0124aa15ac548",
+    "tw/geo/AirReferenceScope$Reference.class": "643c234c0de2e3957809015e04b718a26c12ad5d953aae2c3bfd07bae247d115",
+    "tw/geo/AirReferenceScope$Scenario.class": "f9fecc932898bf377acdbaf6b346a1395ba8319da05f4202c300ffe51b433950",
+    "tw/geo/AirReferenceScope$Status.class": "a11cb428a03acb64610cee5ee8a7e2542caba909553635c98f8e556f316be1f5",
+    "tw/geo/AirReferenceScope.class": "a306409d1fcb63afc9431f951ad486d567b59acc386e05f148127c89ef0b0705",
+    "tw/geo/BudgetA2Consumer$Reader.class": "c9587f098c25ec83835292756897560a2fb8c8be92138f3f68d4581994942f99",
+    "tw/geo/BudgetA2Consumer.class": "93133edc968dc81d0e1e29581a2a1ea4bb1f6c3591d0f64a80d5144d43aa909d",
+    "tw/geo/BudgetExperiment114$Counts.class": "f27f807a05328e5bf4a57c2ab87c218dd4fcb54bce94966ffdc8702085e3c562",
+    "tw/geo/BudgetExperiment114$Mark.class": "c0fd7ec8d4294d987bae40615a72054db6175671eb23625f96277271baf6cc02",
+    "tw/geo/BudgetExperiment114$Row.class": "aed7bfe19d5c018c20f8534c1698a9019083de5b7e8bee8704761cd329f80992",
+    "tw/geo/BudgetExperiment114.class": "36e3677cb29ed0b3ed5c4bf1e18398cd51882e3289fcfef5252b25323cd38966",
+    "tw/geo/ChunkSupportBudget$CacheStats.class": "a03c02f0061008dad0af6645f0fd566cd39796cc247bc9cacc06772d6981c4d5",
+    "tw/geo/ChunkSupportBudget$Chunk.class": "1cb3620cf3da55a86b5505ba1e2c62f1f54f0bab879e19b326e19451955d2432",
+    "tw/geo/ChunkSupportBudget$CornerPermit.class": "ef42ae43c2c8cdfdb93bed6676b5a1f84892952f82872bff5f7235c593a2b472",
+    "tw/geo/ChunkSupportBudget$Footprint.class": "4db83a42dab70b3174f3eaa634125bfac90dfd34a952b5526788ac66588dd0df",
+    "tw/geo/ChunkSupportBudget$K.class": "ebb91be99ed9888ac49f8d71ad39b1e8679d5b3382eb594edce27ae510ac69a2",
+    "tw/geo/ChunkSupportBudget$ParentSupport.class": "061f16a16096b937042ebf01fa5b8afbae019c0c262ffd145eda5acbb0a9f8c0",
+    "tw/geo/ChunkSupportBudget$Permit.class": "1390728941c2b4ff9ef83008eb26c1d7050dfffdf8422d9ceb01b74f3bfe2975",
+    "tw/geo/ChunkSupportBudget$PlanetNodeReader.class": "6030f235792eed3d5c9eb5cc679054ba1ea6c5cd395a834a24df716fdd7c48f7",
+    "tw/geo/ChunkSupportBudget$PlanetaryScope.class": "67c1bf42e0ec2e550a768a46e5f2115f98e3b70de63b9889ab42da2093c2b954",
+    "tw/geo/ChunkSupportBudget$Producer.class": "59ee63706496e0f60dbe4f92ec3dcec2f2df98e216d73efcbf1a97d791947e4d",
+    "tw/geo/ChunkSupportBudget$Receipt.class": "b3a0f279087c3de49b93471e7ab1021f125d44a8f45a9ada9a289b3de45ba740",
+    "tw/geo/ChunkSupportBudget$ScopeStamp.class": "3fa74afeb53040bb8a779ad573c225a686deb5b00b1e054a2ebf84e7c5546a88",
+    "tw/geo/ChunkSupportBudget$SettledPlanet.class": "24728826f7530d9fbe93a062603499dd64d2ff703fa77b7f070df1c89a805177",
+    "tw/geo/ChunkSupportBudget.class": "262540b2695991845f919737bf62c5d9c44f9034cfe395b0705f55295415d05c",
+    "tw/geo/ClimateSupportActualGate.class": "dfaa9ea150e7366dcd29909aa948930ae6229e7ce9cc29246c9372baa1b8a6aa",
+    "tw/geo/ClimateTerrainSupport$Smooth.class": "0f36b712515462203919fa9342455ac6cdbdba51069c41838d5af6afbc07f71d",
+    "tw/geo/ClimateTerrainSupport$Surface.class": "7c1c48cd8507b2ebe27ae46c34ec6a2ca6c624f00dba0f56be355f0062456e74",
+    "tw/geo/ClimateTerrainSupport.class": "0673b539ed15e4b8af0022d1cef2336e14e04823e9bf561adc5fb4a0807ff7a0",
+    "tw/geo/CoastalSupportAuthorityGate.class": "1c8a4089cfe4449a96fb1670c3f7598986c0c675e01f165233c58a87d1748bed",
+    "tw/geo/ContinentalField$Bounds.class": "2e3ed318d05ee8c0ba3b432c78acdd85e3a727cb9b1c525408996ff1f03659e6",
+    "tw/geo/ContinentalField$Candidate.class": "832835842f78f3e13dfa6495a40060717bb8a2546cf98d2436a10e99bca1e5b7",
+    "tw/geo/ContinentalField$Field.class": "a7c3e5c427d4b216ebaa0c5140e7c70da89a452726758561c01ec752cd67e872",
+    "tw/geo/ContinentalField$Plan.class": "c52d497eb715403a25b6bf594d8fe1b3fab52a0be79e0cc50135beb4e0eb42f4",
+    "tw/geo/ContinentalField$Source.class": "e435cb93036629d8ec3ce4d3a08683876af5118aa86acfb42c1901d0eb118445",
+    "tw/geo/ContinentalField.class": "dd748707a68abf910f3f34151c4261b593309135bf5fefe3ec113867cf005221",
+    "tw/geo/CrustBackground$Contribution.class": "75457bd88c6a106e5e5b5388a7f5f417c00647f725c58e2e43131e8aa9488aad",
+    "tw/geo/CrustBackground$Evidence.class": "c620253fb4b18affe92673ec08960c8c9cd8898dfb6a6fd33a097fd2075e9807",
+    "tw/geo/CrustBackground$Frame.class": "3753b6b08cdbeeaf44b5c0374c647afb6f4355bbe2b65a35112037abd17038c2",
+    "tw/geo/CrustBackground$InternalEvidence.class": "a613e078dc6d609bff9038534f1229cc6daa45240cd6f89c8153f5b8002a422e",
+    "tw/geo/CrustBackground$ModelCenter.class": "7ee519d338a37cc67e8ce7a71acdec342392c107380a1f094001803d8b2c615e",
+    "tw/geo/CrustBackground$Sample.class": "82d97523f585d74ac7b1204b6840a916abef9f44c8a4d875e6e68a1a68a568d4",
+    "tw/geo/CrustBackground$Selection.class": "e20847338c866910fa3f6b1aa5099578dd7b299d9aee04da1b39421f50a5f2c3",
+    "tw/geo/CrustBackground$SourceContribution.class": "7138efa004d4a188560da72229003aecd86212b9ef9bf3b61ad3a498b41afc6c",
+    "tw/geo/CrustBackground$Status.class": "3ada3692f5e07c48b60637e7a9b5f47b48b1ec03e65a27a29acc785c54209a29",
+    "tw/geo/CrustBackground$Values.class": "5813adc6d1ecb2956f2cbce8e984978ed6db5a329d636f49aeaae01443b18925",
+    "tw/geo/CrustBackground.class": "12985217b65016b68df439c854dac4e9f2826d2ff482c03c5c888d4852272c63",
+    "tw/geo/ElevationSources$Sample.class": "c0838e71837eb5467acc62d8eeeb318a97c593b3b01f08f2db3d429e5e63d4e2",
+    "tw/geo/ElevationSources.class": "9f76676f521add05c1745810f0aa8a013bae45b468e724ecd4ca6b695a6b3751",
+    "tw/geo/FullMacroRawGate.class": "ddfcc31d7b409d9d285c4e42a0db6c61594ba57a039d22150677e19c8cfcb9e5",
+    "tw/geo/GoldMarineWindFunnelProbe$Plan.class": "72b7e1767f407b6849582696b3f855ef61b573cf9d35dab92685828dc4620464",
+    "tw/geo/GoldMarineWindFunnelProbe$Scope.class": "fd322c7d639f4edcbb2b14a2aa4ef0cbf1efcbd5ba63598c5a42a5aa51914fcc",
+    "tw/geo/GoldMarineWindFunnelProbe.class": "c9fcdd78dca4ed906f7e13ff75a9361aa4a4165d7682b7a84e6d1966520a2792",
+    "tw/geo/H0ClimateSupportProbe$Plan.class": "be13eda2e697efd8383ec48c24437598bfdec84b13e651cf23bc0d94f51110b6",
+    "tw/geo/H0ClimateSupportProbe$Scope.class": "5d852c84d1cd51f16007891bb35c070a412d67800e746d568c5013f1cf17148f",
+    "tw/geo/H0ClimateSupportProbe.class": "3c534cff1431b9584253d074501615496510b12f9002d64635d5ea5c94412531",
+    "tw/geo/HotspotSource$Center.class": "d70eb9a966d0625fbe4035b5ddb5eed0fb82e0e8c07c3f8d43ebc907e2d332b0",
+    "tw/geo/HotspotSource$Head.class": "20d7358630eac78010e56277146b2c59cdb1dae7885c8129265db33c8bdd2ff4",
+    "tw/geo/HotspotSource$Origin.class": "a68dfb3bef5ff92e5ea4c9757d4a772914c424b5c2d684ada1a85d596b8c1bd6",
+    "tw/geo/HotspotSource$Station.class": "b7f06b26356de595b052973c2c443c2fd363232238ee0182984d61f234d526e1",
+    "tw/geo/HotspotSource$Status.class": "158d65fc3da8c56b65a456c276d6b2b0ee4f4c81c3f30b4903e068971fcc9d7e",
+    "tw/geo/HotspotSource$Unknown.class": "25a27cdcb372d2420687faab443b4ed860a0cb9af7f414c908ccdb080cc049b1",
+    "tw/geo/HotspotSource$Window.class": "5f8997da26f8d6aa40ef288843f5d65a0dd5a78463ef24c7174fbebff35d6613",
+    "tw/geo/HotspotSource.class": "0d6c3ecb6017daf9dd148155d7caa632a4af40e0dfb2b5b36ca1d4f728002953",
+    "tw/geo/HotspotSupportActualGate$Query.class": "457a3f74684b4288112b29885ed0c2db897d4c0ec4e88e307ee1beda9a5903a8",
+    "tw/geo/HotspotSupportActualGate.class": "7bae20ce7f0b6904b55bfafd34ff50eb09363d6e4adc9e204d79b74d8e153f1f",
+    "tw/geo/HotspotSupportLawGate.class": "af4b190ec6650448c83180e5f3c3e39559b086af4a2da762d343c6bef0e097fe",
+    "tw/geo/HotspotThermal.class": "287ca1b182ad55858800c1625c18cb96169c3f6c70fe9a6137ad53bfbc661585",
+    "tw/geo/HotspotWindowLifecycleGate$Mother.class": "40c8ab9a136a73e53cafdf5e6f509bdcc3778b3a7d4f4ac1283094de19a74c75",
+    "tw/geo/HotspotWindowLifecycleGate$Origin.class": "715b9b5fd11bb930a16bfff82089275afb56ba00b26dd16e75ab64ff2d10163b",
+    "tw/geo/HotspotWindowLifecycleGate.class": "147de48c2c82fdad6632725cfa09fe1ea1ca4402e2676acd03512b2b195aca5a",
+    "tw/geo/IndependentHotspotGate$Key.class": "36794b20c64bb83b37b3a7f399f4a61310fa5370b2df06e2693082027ed0d713",
+    "tw/geo/IndependentHotspotGate.class": "f317ba260351763af5935c03e01542e7aeeb2dbe8421c4c04de2f181659f4009",
+    "tw/geo/IsostaticBase$Sample.class": "566c9184ee83c6fba81b809178d8170c143d8a61e4937a9e56f6b1de47a79427",
+    "tw/geo/IsostaticBase$Status.class": "f94fbc72271c2780d8fae8577488e1e8d6ce2a2c0e1c31aed77001bb877b7752",
+    "tw/geo/IsostaticBase$Values.class": "ec02ac82e0909f7aa94232fa4ee29d8eec91aea675bcdb2a5763f6d362330f8c",
+    "tw/geo/IsostaticBase.class": "b4f3121bff400de61111f27a5f862e2fdf4c7d4b3b3e21534acfd677336114af",
+    "tw/geo/LateCrust$ElevationAux.class": "6427a746331e3253e2ade16001692c02353f55f41273000256e5ccd551d672ac",
+    "tw/geo/LateCrust$ElevationSupported.class": "b94b0cba2e7238fc7d24909b6ce67c33dc4c255f3ad28796fd2beba4f8ca5266",
+    "tw/geo/LateCrust$Micro.class": "c76ca0bdc109e6c5af92d0bc48b3d32f6f15aea93e3dd09a1b0e4a9a97d32fb8",
+    "tw/geo/LateCrust$Sample.class": "c858f2c30569dfea0d391d96169d248209e15d6ee6c7d035ee41cf2fb39ca678",
+    "tw/geo/LateCrust$Status.class": "af635db386104c2269dee05eb90704f3e7388c4563294e9ef762c58408403319",
+    "tw/geo/LateCrust$Values.class": "58045ca347b53cd641f0768e87e4492c34f63622298b40c7385aa6b4df2d6a33",
+    "tw/geo/LateCrust.class": "f95c77e4bafdcff6fb61a917a2dbf8c632de80dc0503ff9d52b3e968edb7a59f",
+    "tw/geo/LateCrustGate$Expected.class": "34ed4719d9664bec29571a9d3d4d5e6e1f659648f218711aa6ffacce5f9fbe1e",
+    "tw/geo/LateCrustGate.class": "298a3e4cf598f59592d162b252c36efe99dc70a24f386e9120dddf67c132d04a",
+    "tw/geo/LateWindowResidencyGate.class": "1dd28eaae9919fed70ef827dffebdec74e75940b0e4f7e2bcd1ce34493b07116",
+    "tw/geo/LegacySuture$Values.class": "79d2bfd77513d6a675ca7e59964e0281b7b9b429d99542e1cc303c40583cf1b4",
+    "tw/geo/LegacySuture.class": "84f97df672ab2daaad0360fc3146fd1ccf7374eb4af8fce091a2601133f96249",
+    "tw/geo/MacroGrid4$Memo.class": "237550dadd0b7faa78cef01d00dc991335a0174ba10e246ba9ce782de21caded",
+    "tw/geo/MacroGrid4$Mode.class": "be96b124b42c632afc95f5278d2e43f24b4bd5f229dfa2ea35585afcb438af6a",
+    "tw/geo/MacroGrid4$Sample.class": "d019293bcbde2754da1134507e9bc88112ee0b230c64ebb8904582f0a03e097f",
+    "tw/geo/MacroGrid4$SupportQuery.class": "cb78e77580d42ba9a4527c05990556cb51c60ec3db2039aa2833cc3f1109c146",
+    "tw/geo/MacroGrid4.class": "7317d12884f741263379d9cb429fe41fdae5ef481ad73a2f28f2d811ad13d1d8",
+    "tw/geo/MacroGridGate.class": "bed656fe8e0312da8b7ea4deb91b4307dd76236c8b5ebbeb22a1362c7b6c904e",
+    "tw/geo/MacroHeight$Sample.class": "6a259a2a830fb19d5e2a6fe296a587900432805efce3a28c64e23f503285af19",
+    "tw/geo/MacroHeight$Status.class": "50ab49c4b0095dc91cb148d3d3c6df409498707c853bef33c9edfe7f510b8969",
+    "tw/geo/MacroHeight$Values.class": "fc023249a56719649e6f482b65a6b4d5f4a8de1e0e655c8ba84565aaad7b9b0d",
+    "tw/geo/MacroHeight.class": "6967a0d27e9e58ce6d8578868fc94fa09ac284847ce1f26ea1d272fb15931900",
+    "tw/geo/MacroInputGate.class": "701dba0ba48abde5540d5fbd66d997946cf76660ec49adb6b492caaecc2718c6",
+    "tw/geo/MacroOwnerActualGate$State.class": "3f1235c51cff8b205113c15d8917619cbffc001799f07410fde785ebc2032050",
+    "tw/geo/MacroOwnerActualGate.class": "a43098e0c1eb45fc41768435e62e21edead71a65e37941c256d44aac0d08e51e",
+    "tw/geo/MarineBasinGeologyProbe$Anchor.class": "bf6a4b7a814c46072115d292945be1a0b106af36fa82d5d4c4544d791af066fe",
+    "tw/geo/MarineBasinGeologyProbe.class": "30e5bfd166559eb2dc064366f3c4da5825b0baa69e1836a45f2d85d301471b53",
+    "tw/geo/MarineDatumTranslationGate$1.class": "e2bff9e358e0a1924b17246ab765383f77535666216fc6ff3f7efb35110c45c7",
+    "tw/geo/MarineDatumTranslationGate$Native.class": "98cdac7b502cfab7bf44f9a55c5d45bb2c2bffe1fdd3fc086bc7f917b9702e25",
+    "tw/geo/MarineDatumTranslationGate.class": "c01ff33052840ee9369068f7f04cd39b8dccf4a64b44235dd076f573e362d7d5",
+    "tw/geo/MarinePartitionRiskGate$DirectedFace.class": "2699f51f1bbb6151f84a588589df320b2aaa6873441a7f57935ab734fc05faae",
+    "tw/geo/MarinePartitionRiskGate$Ledger.class": "77db8a70f0d4eb9cc6f0a3495611a37fb5b652d9e256df737aecf2b9f9dcfb7b",
+    "tw/geo/MarinePartitionRiskGate$OldFace.class": "af81d9a0d1ef5929b7933bbc740a52b7d0ba0ff82192acf439c948ed878f1334",
+    "tw/geo/MarinePartitionRiskGate$PhysicalFace.class": "8453f14a75508f1557d82163c692ed249795089851919152592701fe63006c2a",
+    "tw/geo/MarinePartitionRiskGate.class": "607ec09d7ced3e928bd421d1a4f9b421f737d6ef02f3afe899e91bb1c3b22306",
+    "tw/geo/MarinePotential$Assessment.class": "438675004b7a2fa0cc6d11332d87e78cdd9d340e5ca1e13173ae591f8892c500",
+    "tw/geo/MarinePotential$BedKind.class": "d0e6d4e6b20570a6a96c91523d1ff8b7662b070da2fafdfa624c5d75184bba8b",
+    "tw/geo/MarinePotential$Cell.class": "093e792c79487f94b8cf926c8c380acaba6777599bfd947af384cf554f035e31",
+    "tw/geo/MarinePotential$CellGeometry.class": "655e7debf8b7462e4b6242c11cf883a0a49f627a32558c82c5a6eea0b9aba77f",
+    "tw/geo/MarinePotential$Extent.class": "7d8ded91c36753531b275c2ad2dd19fa7660bd56aadd48112a47daa5b04decd7",
+    "tw/geo/MarinePotential$ModelRoot.class": "870eff1b68f99973f33aab9e3db8b57fdaceb56f6569ed325932774928fd4b9f",
+    "tw/geo/MarinePotential$PositiveFace.class": "c6a71b4f78bd37df936b2136347426ab32d507377ce2a64946ba6501f194f42a",
+    "tw/geo/MarinePotential$Result.class": "08fa9ab5893ed549106988c2cd8c9276ee6169f444f7ce04f40517ef7a2cd568",
+    "tw/geo/MarinePotential$RootKey.class": "97e05cf94a536c7253a0ee9c980a6dbabb9876e00618533ba6430ebf51c2cda7",
+    "tw/geo/MarinePotential$RootStatus.class": "5c401683185abc3d9c1caf1a747dac5fa5bdc2084dd619e656bf465e7b83c011",
+    "tw/geo/MarinePotential$State.class": "ea748049d547e07eddf361d4ce7281ce7b82a5e28555dd2fc3cf8066b0149891",
+    "tw/geo/MarinePotential$Work.class": "e969244f08cbb0b50527ce0135a63042a8150dbf50f4bf7e2f7a7223fd3b5096",
+    "tw/geo/MarinePotential.class": "a1ff6a4b861dde1ce1ef497c8a8b40a213adcdacabce4196c4b58e77fc7b8819",
+    "tw/geo/MarinePotentialGate$Inputs.class": "febf1e56ed0cb0a65914247b0381ff611642c5b0504c0081f39d87b45778be1e",
+    "tw/geo/MarinePotentialGate$Pair.class": "52c695ecde32f7e6ba294a9ef9786586e45151d228fb95a64655d54e3a15f2bd",
+    "tw/geo/MarinePotentialGate$RealFace.class": "1c0990d4fca5d59da635c6c9142df3b31a2dff76dc6191b0c9df9ef694680956",
+    "tw/geo/MarinePotentialGate$Witness.class": "0612d14b8e4d4fbfd73b8c0860fa49dd0fdccbc768914246b07466760dd2fb95",
+    "tw/geo/MarinePotentialGate.class": "78e1480ea7b7fb6af62cd0865ac260da9f5516ff95b6705c88acae6e44fe7652",
+    "tw/geo/MemoGraphResidencyGate$Result.class": "e259be1060d4bfad8c469d579157f1bfd1bec7b70ed8c2faf458879c4817f421",
+    "tw/geo/MemoGraphResidencyGate$Size.class": "b6342b6b5a3b458fa809d07cc1a10882ec62b6b591e80afa132651c1da500091",
+    "tw/geo/MemoGraphResidencyGate.class": "90fea8ce2cd08fe2bbd23c656da7d83b4dd513fa5f82251e3bebc5641b428117",
+    "tw/geo/NonVolcanicMacro$Components.class": "b6a489fd98e20f03f23ca5133e8d9a43473e9cc21dfca794f79c621379daec5c",
+    "tw/geo/NonVolcanicMacro$Geometry.class": "36868eebcb995a5d1860271db1fa0912ea0f88f2976386e1b2ab4474bdc7afe6",
+    "tw/geo/NonVolcanicMacro$Sample.class": "9f74529a2672f1106925377ce4f44203ad127d4dd0618fdfd710f6f2dc7c628b",
+    "tw/geo/NonVolcanicMacro$Status.class": "09a05d8c7ea17d368a5fd7d0c2156d7a4e237c20b50a10d967e83bb94f0c38ef",
+    "tw/geo/NonVolcanicMacro.class": "ad5877930d00e21d0f7177914d9d8761178b49519a0147f3f74e81005e0f89e8",
+    "tw/geo/NovelLateGate.class": "18a316cbb8035570a7e5bd94122dbb0285ee4c0d414ed596f75dde18034ab86b",
+    "tw/geo/NumericReceiptFixture.class": "7b599cefe04f3c0a1eef2b81104d5f6463ccfdb3f122066b2360f65e8610cf39",
+    "tw/geo/OceanLip$ElevationExtra.class": "2f3d90562df1e9121e87cfd6a5613f34fb9ca9090720b03b7cfbf6b4d0ea1f89",
+    "tw/geo/OceanLip$Result.class": "7d19d36d86dc5b2bedfa264b1284bfe33803b718790319713ccb0a66e9c329b2",
+    "tw/geo/OceanLip.class": "3051a0a83dac6d80ca726ff1aef171b11c651e9e72b7fe2f96315e95d0cd2dc6",
+    "tw/geo/PairCrust$Arc.class": "22fcaf0cf72db5abf1ef77c168a65c93ac9c968c6f7afc0af7b62be7f2e19ce0",
+    "tw/geo/PairCrust$ArcCenter.class": "628309727dd12869891fd3995b0b9f21b4eb6cfeed3adc8927e7324acb2a17d6",
+    "tw/geo/PairCrust$ArcSelector.class": "0a3f86dde72a5d8e9501d54bf09e23aac525fb00ecd0c1b114505bb0fc0bbccd",
+    "tw/geo/PairCrust$BaseAccumulator.class": "64467bd64b09e2a2d70edacfc7223ce0067427251c3b82511c70a9b8ed6e4cc7",
+    "tw/geo/PairCrust$BaseSupport.class": "c8175d4c10e53e9ee0470833698a1c79a95e3961bd85cd0edbd85c8e55a51f50",
+    "tw/geo/PairCrust$BaseSupported.class": "c2abd33b81f1c20b52c1726e641d98f473dce0fcf7b30c13139aa3197f3b71b9",
+    "tw/geo/PairCrust$CenterEarly.class": "53a461332f4e65fc7488358a68f6a0c6cffa31dbb142630c5cb95f882418b3d8",
+    "tw/geo/PairCrust$Evaluation.class": "ee5619499461d145c9dd2d9b3cd35d6b7b5ac4ea6dd41e29ceedf466a6c13ffe",
+    "tw/geo/PairCrust$MorphologyAccumulator.class": "44ff60f6571ec84b124f33a80497b04d7e21366fb58e32894516e9a65673defc",
+    "tw/geo/PairCrust$MorphologySupport.class": "a908031e4421ca87366db43f0c651945a511834f55df2c33307ee0b7b4e21764",
+    "tw/geo/PairCrust$OceanSupport.class": "e1125812801973ad8683a373206c8f43c704dcd069e19c1412c20a2a392bb7a8",
+    "tw/geo/PairCrust$Outcome.class": "2ef2ecfed7974d0ed5042202e93f2cb9e9aaffe3d512736439a6e0c5b5dc99a2",
+    "tw/geo/PairCrust$Overlap.class": "86c29703a95b8fd490c9bbe1c1891ca053e445f002c2530f962d226d3dd49354",
+    "tw/geo/PairCrust$PairTerm.class": "9a5f01f0efdf00f79e78c207e5e4e382fb6ca2aeacf546a31e72e43a849ce3b1",
+    "tw/geo/PairCrust$ReliefAccumulator.class": "a84c17860b0aec63ac3961a6e751d8a1cf140f5bcec734cbc5b88ec3aa684644",
+    "tw/geo/PairCrust$ReliefSupport.class": "fa7d61002bd0845c7b4ed92b366e87218ce750fef22369df36509b4a2aa18167",
+    "tw/geo/PairCrust$ReliefSupported.class": "a57046ac7b1cea0975ea861ffad0ed7907f49fa824dffff085efe5bb4dfb3f1c",
+    "tw/geo/PairCrust$SagSupported.class": "eab44aba82266188b26b579a76a2d04be93dc276659fab6d4f721ab4a0639720",
+    "tw/geo/PairCrust$Sample.class": "8a92eba542861d27a289105d46ff367940f4198cbde4567fec94db4d759dd901",
+    "tw/geo/PairCrust$State.class": "6bcc62a27069f12786778d0f28783b5d93e61eb47a92b0cf8b3c9186f2000cfb",
+    "tw/geo/PairCrust$Status.class": "7a40f5aa3764ba950f705efc7c8324c95adf794907ad6f63f50f1921e5e53d7e",
+    "tw/geo/PairCrust$StructureAccumulator.class": "056dba84e2dbbfd20884cc0e7e20f1af27cd25840aa6284c50928a102753cc85",
+    "tw/geo/PairCrust$StructureSupport.class": "0b7cdde25afa6819885c44212435e142f584331689c3a71d38b14a7438ec8bce",
+    "tw/geo/PairCrust$StructureSupported.class": "5db0288b4aee3926d3d32d5bdcb03f52384ee8a778777ae560398ef3f2343e52",
+    "tw/geo/PairCrust$SupportAccumulator.class": "0df58e363e4063f8e198581cf8dfb35b4145e0b7131cd0b0962bdbe7db1c7281",
+    "tw/geo/PairCrust$SupportedPair.class": "b707761d7c542853f3bf7a2f8cb1802daf2e4c5872a62319f5b9458ade3545fb",
+    "tw/geo/PairCrust$Unresolved.class": "bc978e9932407c670308de0ffadd70f67f25c67fe16a51901b02bf133eec6ab0",
+    "tw/geo/PairCrust$Weighted.class": "b8f0daddd868933879cd394fec97deb85783cef0bbdcd3654bc73ab1d41a7f8f",
+    "tw/geo/PairCrust.class": "197294e7c63e0d1e1e5565de41875c0985173294ed616d6daff1f89f911d00ae",
+    "tw/geo/PairTracking$Sites.class": "0db4e58e040dbd65603f3339721d89a93d0e3e1d53403849555c072a8c8c75f0",
+    "tw/geo/PairTracking$Track.class": "94ac896fc196e3bf3fd9b20f0e77127145b9be11892c1d62d9ce41ce1dea52cd",
+    "tw/geo/PairTracking.class": "32cb93c67a61fb6e89998c3dca511daaa48033add6d6a3c87530232c16076d28",
+    "tw/geo/ParentProvenanceActualGate$State.class": "de87d933c42f980aaa5edcb726880a3eb0e96d93da1f7426ab8d87d811cde833",
+    "tw/geo/ParentProvenanceActualGate.class": "9df2d350e164030a2d094330f3e18fa4e90eb6ec85ae59b7abf4b6d1ee48f574",
+    "tw/geo/ParentSwapOracle.class": "fbfa5824b90bb4b31e3670ce70aefc9cebb520ba7f83241ed1392111491e3d88",
+    "tw/geo/PlanetaryBlend$Corner.class": "a1e90067bec511283a9e7bdc667ac54dbc9170186460518b65209eab695c3079",
+    "tw/geo/PlanetaryBlend$Footprint.class": "385ed63f7506ba46f648693adbf4e86d88742f481e394f68cb390fb95de8a3a3",
+    "tw/geo/PlanetaryBlend$Triple.class": "dc6a5190ea149bd9f0c4462833dd12329fee847c6b0a5a7793b94c9cdf255d7e",
+    "tw/geo/PlanetaryBlend.class": "1839bcb7f9c4f40a95d4954034f182cd1b3b1c1fe9129c85f0fb3cfb49cc179a",
+    "tw/geo/PlanetaryHaloActualGate$CornerKey.class": "bddaee3c60c129918d8d2f35c828a3e6f5881afaa9eba377c91f624519adf018",
+    "tw/geo/PlanetaryHaloActualGate$NodeKey.class": "93e940db1be1e4dee903bc0457c7bb01af29e0136986cab52924f799e75467c2",
+    "tw/geo/PlanetaryHaloActualGate$Parent.class": "b7a1c96d3b05ed2928afe72662ff26efa0bdc422fecd735b8f7bf827babb39e8",
+    "tw/geo/PlanetaryHaloActualGate$Sum.class": "f03586755ba15eb2c8d155911baf969c30e01966ae6445d278f6b41d8e6feb83",
+    "tw/geo/PlanetaryHaloActualGate.class": "8b65ce5c49416d53a43a86ea50b32b64456a2e78b8e7a9384cf8cf3cfef082a0",
+    "tw/geo/PlanetaryReceiptPhysicalDomainGate.class": "8199de43436e335a2df677b46ff0c8b6a89f9adb78011dd4ea20a5acc87dc3f5",
+    "tw/geo/PlateGeometry$CandidateFrame.class": "08bfa43732a7b25b5806129482c9ef860195ede96ed1bc219ad896d0a0dff5ac",
+    "tw/geo/PlateGeometry$ContinentKey.class": "da31e3de7ad99e530dcdd0fc18d26e9268827e3af2a143547ff381f457b0bae8",
+    "tw/geo/PlateGeometry$Core.class": "d9fe652f99335b8636144f84ce1c32c9a4e385a452942281a9882a12247fde9d",
+    "tw/geo/PlateGeometry$Fine.class": "47dfdc66ebd58f59ad3b65f2290fa6be66a92cca7f6ab7efa250f96702ab5988",
+    "tw/geo/PlateGeometry$Geometry.class": "e23ee0316b8f7fd1b2f8aad2d7219f71fc9ff0499756636fe1e56c5a1dbc5496",
+    "tw/geo/PlateGeometry$Grid.class": "c831743b66f69e0023012da4a09807ec1d37752fcdb791def2336c414b1cd94d",
+    "tw/geo/PlateGeometry$GridProbe.class": "a0647005deed7c750238e3e115c8016602fc3ce3ce5e30fdad371e32d47c704d",
+    "tw/geo/PlateGeometry$Hard.class": "9ca17a303d0ea578f4572aab7d4b87af65df63e1b752592663aa713afe6cc130",
+    "tw/geo/PlateGeometry$InfluenceFrame.class": "a50488144da35cb83749f0524af416e3a90d630223f4278815dd7f51a295c90e",
+    "tw/geo/PlateGeometry$Lobe.class": "04bfff3dddd1bbb89311247dcdd93dec24ba7a58001ee420d27d5f81f4a98360",
+    "tw/geo/PlateGeometry$PairDistance.class": "73e4763e8e6773d51e81a785aadad2bcf6f1594bcfd86b4f2b01c4841ff3e006",
+    "tw/geo/PlateGeometry$Plate.class": "9c3047d6ef18128cdc3d0261699225158044963c5a305919fde24cdef72e271a",
+    "tw/geo/PlateGeometry$PlateDelta.class": "6c4ed14d5076a7736a2649926c799ebfe1f6fd8d228766fdaf3554e5cfee3c06",
+    "tw/geo/PlateGeometry$PlateInfluence.class": "e587b2f99ff1f667174b77ba2f211395c385f052690371c85e08e64d8f5f4fff",
+    "tw/geo/PlateGeometry$Scratch.class": "1937c3536f87a378efc1ae8726936facf65a261a12226954a9945e8d42612100",
+    "tw/geo/PlateGeometry$StoredGrid.class": "0ee25210a4c3226a0b58188d33543cc3cab459a7d5538513467fb41c48b8b8bf",
+    "tw/geo/PlateGeometry$Warped.class": "2bdb08db58c486764a564cfff1bfe22204ebc9fae9eda3ab3e520a08707b7fda",
+    "tw/geo/PlateGeometry.class": "99df9b91969afffdd09ec0b8d576b529f0eec4560bc404596ab8eb52552e4ce1",
+    "tw/geo/PlateMotion$Direction.class": "381037b4376fed21a014e615abf2342b8c8e444b921bc9b3a1c503fd25b8517b",
+    "tw/geo/PlateMotion$Record.class": "32d81bbc7ca1779e25abbf6a7e94754a13a7b5ff02c3a887884bf2b12e2629f4",
+    "tw/geo/PlateMotion$Vector.class": "9c75effacaaf4ce3ed2a6d37d17aa2e0900914d1abd2576ae9245c4c365856d8",
+    "tw/geo/PlateMotion.class": "3e21bff6603b4f84ea857376e7c024f5568f3b9f8928b75f4aa669ca74ab96e8",
+    "tw/geo/ReceiptHeightDomainCumulativeGate.class": "1d8fe84a029318c399fecb10793997501568eb77c9b44a9e641a3cab7b655492",
+    "tw/geo/ReceiptLandFractionActualGate.class": "567e7f4b51953b8bce9b95a12737c92087d259a64860249335d14475b209361e",
+    "tw/geo/ReceiptSealActualGate.class": "61b4305ff763a9b37957313b6e0ee37a52972359d217b9f7ea07be1fc11f34bd",
+    "tw/geo/RidgeAge$Blended.class": "6f8935f0efbf4d2b1181932790eaf732aa9b0f0eb3afc7ad91bba599943d4d80",
+    "tw/geo/RidgeAge$Field.class": "0c4bb20469cbde6fee1ea141a8fa65c2ee7af736a5a0ced90431f580c0010850",
+    "tw/geo/RidgeAge$Segment.class": "51b0ca206aca7241a453e403c3b6209c3715726f9bb100f20552a31fb9069172",
+    "tw/geo/RidgeAge$SlotAge.class": "fe75677110775004af3f633a4ec493cf4a6afa762bc417af2d6bcb7d68f4fcb0",
+    "tw/geo/RidgeAge.class": "af110d66dcd67f64e91976c962581d0532296fc10cd6e149020ad21e071fd729",
+    "tw/geo/SedimentBase$LandSag.class": "6a01fdbbec93f68e7f556259c6b8756296b3e09b44030bbc6c0ee4cde0e02ab9",
+    "tw/geo/SedimentBase$Sample.class": "678b484b206c45e1e4b673e4ab5011608bc16dc8f962b36d30f3ec9d20649309",
+    "tw/geo/SedimentBase$Status.class": "2ef15620b4b9d543152912759c201cf76d5d5e02588a66176e653b7776794a00",
+    "tw/geo/SedimentBase$Values.class": "be2c229a9883b8ca590691ca6edff09cf05c78473ade685787129674e7d109d8",
+    "tw/geo/SedimentBase.class": "9a730cd61ea73549b2fe85ef61652120e3c5e3835adaa60648aeee07ffbecca9",
+    "tw/geo/StageCallbackCloseActualGate$State.class": "e63a2a6a25d60efd3630b97d0c43c94f9b680a32796750116a9274c7a3893ed0",
+    "tw/geo/StageCallbackCloseActualGate.class": "0b6d2a32f38cf03cf9bf77edf6f2e0a6b86dbae658f019ba07e19ba577fecb0e",
+    "tw/geo/StageCombo115$Expect.class": "bfee70d2dc81b0e255016d38c8ad0845cdc9924acce37aced95dcac929583796",
+    "tw/geo/StageCombo115$Mark.class": "3c5c8561f23f11003e6dddcdfed72a6ee69ec2c2405bc5882f1d9950ef0bbb7b",
+    "tw/geo/StageCombo115$NativeKey.class": "c8eaf77b4c1277f86d77f0fa9d5c72de7735c4d61dd28198fa3d3b305cc9d2c2",
+    "tw/geo/StageCombo115$Owner.class": "344a729d51d4dcb311f515d34d402ec3ea733ef9aad93e5e63008e23c74ab76a",
+    "tw/geo/StageCombo115$Seasonal.class": "6b2940d984325a4c7aa37070f6bb915041734811664ddea4e91268efa1f45994",
+    "tw/geo/StageCombo115$WindExpected.class": "7e9498b8dd1c5d87a3b590054c500418efd5781fd4df6c6ef10733818cb42c2d",
+    "tw/geo/StageCombo115.class": "df01518a2e6808dd35e50fb5ca0dd0bba9be861ddf86979ee51e57ba1af58d05",
+    "tw/geo/StageOwnerScopeActualGate$Action.class": "37b5e00e18ae30754826be6905ab0e5da6b9ed5ecbe0cfd89d907b1c17796384",
+    "tw/geo/StageOwnerScopeActualGate$State.class": "ac8c05e3fcca9ac0c6ff54eeb8c2bac827bf118815cf0e4127e721704e9cd465",
+    "tw/geo/StageOwnerScopeActualGate.class": "42ddae87dcb55362374950dbd0be48bac2d42d302f092e3915da00e51715a3b2",
+    "tw/geo/TectonicContext$Boundary.class": "061b8e8cf0cd93c00f0bdf05f6a327a5800f9de6f902c4bd8d747b7cba7ab1f5",
+    "tw/geo/TectonicContext$BoundaryStatus.class": "ee5cac640249a612b7e02134e38c2105b0bdd79925c061ac1d4eafef1c30ed86",
+    "tw/geo/TectonicContext$BoundaryType.class": "c6a191ac39fe2af888c4714ee80a8b93654445d3444457cb8905fb1e3f68b24f",
+    "tw/geo/TectonicContext$Bracket.class": "253d5c6ee19d5388cfe2509f70d2ede4c5bdee153d89c6f86ede77b3fe92ce2e",
+    "tw/geo/TectonicContext$Contact.class": "7bb769b6754d7a72d06496fe8478f84ac2fd0e7b344122df348cf95a080a130e",
+    "tw/geo/TectonicContext$ContactStatus.class": "70ee5652ebae3fdc2d60d7208d5711a67010d67da5df055e1c1aea9f1c68bcc0",
+    "tw/geo/TectonicContext$ContinentalCore.class": "82316b99160f40096a09eb7af41cefb7f3d2f13c4f1dcfeac43e8f7cda2e3d68",
+    "tw/geo/TectonicContext$ContinentalSample.class": "069e36b5127c9fc68361ccc1998bdc3edf3e8aa373a83a35a1e6643edc13efba",
+    "tw/geo/TectonicContext$ContinentalSource.class": "3b0c0eaa008c35f7bea12b592805f26ac01338ce950e10056dd77ba751c5c4f1",
+    "tw/geo/TectonicContext$Edge.class": "d54dc3639707049ed3c253ffd4239ba44c258f147580afe012a947c54527c567",
+    "tw/geo/TectonicContext$ModelPairEvidence.class": "7501fd38418b1b27aed49fdbd9d16e3703698bbadcf386c04a1788062fe8a580",
+    "tw/geo/TectonicContext$MotionData.class": "b5614f93a423a1818e446e72fcfa219cc65eab435936e6eb53729fff26e29117",
+    "tw/geo/TectonicContext$MotionSample.class": "92d42571583abdc0bca1f700d3e77c6bdbcc3b124bd06bd2a3b4969b2f7767ba",
+    "tw/geo/TectonicContext$Payload.class": "c30aeb82b4324cb2b1105db95ec56016abab45b098bc791a981290bd7bfafed2",
+    "tw/geo/TectonicContext$PlateFamily.class": "bf826f3eec455fe964af6d48c0d993fc35241fd50d5bf456616270f6bc24be0d",
+    "tw/geo/TectonicContext$Point.class": "1dd999ab209b3dd5053e9ecef48bb0eff98a372a82ff95d64ba85b7a46564083",
+    "tw/geo/TectonicContext$Pole.class": "8778762e12d3723b25fe5920d8489afcea91706472e623cf98b6833f0ee5f44e",
+    "tw/geo/TectonicContext$Projection.class": "20ab650a3cfd8c14e99887ba8c97db73568819c38319e75ac1f615011276f541",
+    "tw/geo/TectonicContext$RelativeKind.class": "5e91d7a62e7f40c7c5384224edc4497155f254e4db457c1280aaab306cc3dc0f",
+    "tw/geo/TectonicContext$Sample.class": "8ef8cde2b7d093b81329f4398c3ff607ebdef4e349af3754b556e946c5829d34",
+    "tw/geo/TectonicContext$Session.class": "5cd5380e951bdf5847b499af6867806f937bd68e5f40c5470956d0ef56f58aea",
+    "tw/geo/TectonicContext$Station.class": "617fb4238e27d3f0e3410c44f7a5ba32d12942ddce4492bc462d7e2c82d3490f",
+    "tw/geo/TectonicContext$Vector.class": "962e66289581e004e8f6e6f997cdae0803efe3b2d048bf253b85dcc99bea6801",
+    "tw/geo/TectonicContext.class": "a0791194dbdcbca763a3d4143c4f35d7c8d1b5d32e3a014b4b455cea2d549742",
+    "tw/geo/ValleySourceMeasurementGate$Anchor.class": "c89320eb456052843e385d14b95f1cd7e7a384a121c52c3e4c8e41cea4f5da4a",
+    "tw/geo/ValleySourceMeasurementGate$Grid.class": "569191485c72135840e77ae5ccb3357fba58d077659b6e43cfeaf6d4f3c952fe",
+    "tw/geo/ValleySourceMeasurementGate$Key.class": "d1dcf138d25c8b4ef1b197789ecc842cf7468b344ecc76a6bd24a8a3363224ee",
+    "tw/geo/ValleySourceMeasurementGate$Row.class": "7331bca184724fe2f9972c2bb2ba6444cd45e1244160a446b237301d02e8ab95",
+    "tw/geo/ValleySourceMeasurementGate.class": "aad418a74005c99cdf6518f487cb3b7a3a86cbf1725430496f6f4377915022c0",
+    "tw/geo/VisibleVolcanicGate.class": "2386529e1ef0e06461275f67d003d02e3408dae7933a46159d0568143f49158b",
+    "tw/geo/VolcanicCore$Accumulator.class": "c20b7a1e2aa04316ea287d5a8afd9e0f8fa8987bd8f6af142fb42ad76f2fbc48",
+    "tw/geo/VolcanicCore.class": "b7ca9f540afbe958ec1923fbcdec65fa72fabdf38151b555d3ff4e080056e680",
+    "tw/geo/VolcanicMemo$Slots.class": "28f6f2c5d12358c525f266b7c08d047fdd93beb2aa2f838b004d82f4da3f3cb1",
+    "tw/geo/VolcanicMemo.class": "b4624f7581116ec0a62ce1e58e62b2e92b873935e3726cab859895512fb8ce4c",
+    "tw/geo/VolcanicMemoGate.class": "0e40b175197575a3837fab9e4c9834526374da7a28d433067acd84856cd72fd0",
+    "tw/geo/VolcanicRelief.class": "1d586d6dc02dc854cf5bf9fcb501454f3a918573ef78132c9f686b31d6befdde",
+    "tw/geo/VolcanicSources$ArcKey.class": "6609527707abc71c73dc8c3a9625272ae737077650f0c014eabad99ce0f9f6aa",
+    "tw/geo/VolcanicSources$ArcStation.class": "46f2cf0115546e9495c112c92acab7cc4f756cfe0acea49014bc7669e76d9286",
+    "tw/geo/VolcanicSources$CenterGeo.class": "c188e076ad11d74e5fa67ad398357b52ba7daaf46f8aabc374dc8e856df9db30",
+    "tw/geo/VolcanicSources$Chain.class": "731d9547a5891dc819b8a1161f777f26a3771e4ab256d08ad0f6d56b9cd74a63",
+    "tw/geo/VolcanicSources$Descriptor.class": "c864804dee5282be1f7d1efe1492ad494476c7eef48afc193d7992bf2a3cdf23",
+    "tw/geo/VolcanicSources$Status.class": "67b3c4e87fcf2cec306cd6caee06bbcd1601ba16936f896677b3b24faaf66b6e",
+    "tw/geo/VolcanicSources.class": "3d9a14a8709fa79c413dcf9c6e5f51dca8638229fd269dac07cbe11f7aecc48f",
+    "tw/geo/VolcanicSourcesGate$1Key.class": "5b7edd3bcbca7a432256a2422520118b88ff2b3b9c683faf14c1dfd3203a7e3f",
+    "tw/geo/VolcanicSourcesGate.class": "133e180d7db063b63032790aaa6a63ca4a275face9364b6829f57b829639467f",
+    "tw/geo/VolcanoBounds.class": "2001878ae597efb4ff7f4f17434c0b51ac11b630604143d4794725af9bc41dac",
+    "tw/geo/WindowEnvelopeGate.class": "3626267215c3910b1bce9a3d51229ff792e62364a6c3e57758f0e4fb2fdb5bec",
+    "tw/hydro/BasinStorage$Area.class": "a230fdd9aa5b9c150a2f5904ff1ce3689a5849bd560509e26081549414234356",
+    "tw/hydro/BasinStorage$Assessment.class": "616124dec71060fd79fba4c3e3231d3f536a080dabe69382039bd0fa938f30ae",
+    "tw/hydro/BasinStorage$DeclaredSpill.class": "a7c33c34db67be6e7451a22ba5bcb9e0d4bf8404262bdc7f51fc77e06f304936",
+    "tw/hydro/BasinStorage$Diagnostic.class": "88f60d5f09347aa06598c8e6160013614fd73935273e1269dfd30c799eb94c66",
+    "tw/hydro/BasinStorage$GeometryStatus.class": "fd98f48da0e007272ec54f07b0d4eefa0e39fa2aef61a8ce23ff21577b9e2150",
+    "tw/hydro/BasinStorage$HeadApproximation.class": "ee220c9fb8252724768fecae228a35f7931b571ac6359036e4c920f836dea4a3",
+    "tw/hydro/BasinStorage$HeadQuality.class": "80cbc6b5b36fc793565b4028c412b6f0cb9780b9641a1cd1c61bc6e4122325af",
+    "tw/hydro/BasinStorage$IntegratedVolumes.class": "d7a54839d025090f7d1690b680ddb12d752296fa617f2db18c3e0d6d7ae78e71",
+    "tw/hydro/BasinStorage$Scope.class": "e897a1cddef488631975562f91851cfeea442fa79ae331c1fbdcc8706de74a34",
+    "tw/hydro/BasinStorage$Shelf.class": "4009763244c28768c00f92c3d89a176976cf465be5a73cf254490dfb65930bff",
+    "tw/hydro/BasinStorage$Trial.class": "48b2ad72fe15470d7c9686c03d9bc53ad4a9b9c9baaa9522dc2e1f83281be883",
+    "tw/hydro/BasinStorage$TrialStatus.class": "d3c1de6ab1fc4f55198c53794e16a7291a453cb6af5c6c072851fe68670a54e9",
+    "tw/hydro/BasinStorage.class": "b25eeee1cbae82cafc1b6f7bf9c1b1445c6d8abe5d2cc3225a6b0cc75e020acf",
+    "tw/hydro/BasinStorageGate$1.class": "9ee62f1b3f046999c0bc5f0c74d8e2c72f94d3d3865cd5d723d497c5e11f1da4",
+    "tw/hydro/BasinStorageGate$Condition.class": "6bdaebd083edca3552b92f2abd6ad0479317a48bba0f0a9c291c3bae6cb489d4",
+    "tw/hydro/BasinStorageGate$FaceKey.class": "b9cf03cc0aa472e96a24583fcababe67f362910086ddc9c45083304ffb43fa5d",
+    "tw/hydro/BasinStorageGate$Fixture.class": "9565442c4c7995752ec2c5f280a52065b602d4c112eceafbec28ec94376a9b2a",
+    "tw/hydro/BasinStorageGate.class": "f2287f896036368c14fd3c8988ebc674c1a31cac589c466306225aee8b57af86",
+    "tw/hydro/SurfaceDrainage$Boundary.class": "96d5f38d503b01d33f34edf1c9fee035b0cb0c4a9127aa08d0097ef3d903a5da",
+    "tw/hydro/SurfaceDrainage$BoundaryKind.class": "68747a89ee4c836142c823d72def93e08eca38429b2641a8ac8d876c681e18a2",
+    "tw/hydro/SurfaceDrainage$Face.class": "5daee16410db56abe918b088ef63fd1664351b572123addb41f2dcf19b4c2300",
+    "tw/hydro/SurfaceDrainage$Grid.class": "5f864dffa989978fcc8898d370daef4fb15933754d814d73555fa4a29f204409",
+    "tw/hydro/SurfaceDrainage$Node.class": "9fdcd9b205a9a9964800f83d5da522af4133a16d246c050b2afe86c0bc336113",
+    "tw/hydro/SurfaceDrainage$QueueEntry.class": "f21362aae7e79b28c9a9f2ad1d83e0899c3535d8d51ca426ac95675a566cdc93",
+    "tw/hydro/SurfaceDrainage$Result.class": "f08739e84d174a1b2698930bf8bf56c5965d40db9e267ada5102bee1dd03e83c",
+    "tw/hydro/SurfaceDrainage$Route.class": "3c4d72d9a1d21149487c441b3f0edaa9c31d7639ffee9171b2b18207d4142655",
+    "tw/hydro/SurfaceDrainage$Work.class": "9925997566644d28d2dcfd850ec03e296875e736b5084c30164fe68ae7a51c05",
+    "tw/hydro/SurfaceDrainage.class": "bc56dcdfde8ad84af94c3728323c1a338508796866a30c32a1c72336ee1e8675",
+    "tw/hydro/SurfaceDrainageGate$1.class": "2a14f555672912c8d996ed5f5ff767c3e09e0633f6a4a071182839f584e85078",
+    "tw/hydro/SurfaceDrainageGate$Condition.class": "eb0eb51ec3aa6262a7fee22d8ec8336165845aea1275026ad21751fc411d1a99",
+    "tw/hydro/SurfaceDrainageGate$FaceKey.class": "bebab359ca5aa0ab3769adf7595ec18569b2d27e5cc84e2628568987799a4343",
+    "tw/hydro/SurfaceDrainageGate$Window.class": "202358730346060968c694f66d5a0e1a966a1ac1989c955edbf8f2799b87d807",
+    "tw/hydro/SurfaceDrainageGate.class": "de4eabb516b8e7ec18850bd3e258c0e66a2942214e53a4cfda17616aa74b7bb5",
+    "tw/land/CheckpointCodec.class": "fd0532675bc185740fc0c5a55eaa6872fe4088937e9f7356e47f1195961af89c",
+    "tw/land/CheckpointOutcomeRecoveryGate$ActualUnknownAccess$1.class": "3e57e74720217cc8c48ce7de9632212009e798413d66350f12ca91b30fe6aca3",
+    "tw/land/CheckpointOutcomeRecoveryGate$ActualUnknownAccess.class": "791e5594b632696006eecd84c53775b4e9b67f28df4c2247c3e338264055ed0f",
+    "tw/land/CheckpointOutcomeRecoveryGate$Fault.class": "6272a141561fb656a85637a47047b5067835464c1255b044a0437cdfe54568c1",
+    "tw/land/CheckpointOutcomeRecoveryGate$FaultAccess$1.class": "616c73d8a16ddae9dc8d41c103f74c7c7c42909517dabae21921119bf12244d9",
+    "tw/land/CheckpointOutcomeRecoveryGate$FaultAccess.class": "327ce72e76eaa7985d2e781c82a9874822a5c4254c51d1ba035f30d083563032",
+    "tw/land/CheckpointOutcomeRecoveryGate$IO.class": "1e204031544915c9e56847f246b940ec9070a4e29141c14f3de0fa32d2de6dc1",
+    "tw/land/CheckpointOutcomeRecoveryGate.class": "3aa143587e869f323e4bc4d3aea5c7895a347b8f60a15bcde63492c2824c2396",
+    "tw/land/CheckpointStore$1$1.class": "ec4f4b213e7bb9f1e4ff25c6c0320daab20d3f246007a402cd14e3f54bab377f",
+    "tw/land/CheckpointStore$1.class": "6bc6ae5086e453f6f8bf973aa06fc8e529dd6b439dfb775607789b7769e581ff",
+    "tw/land/CheckpointStore$PlatformAccess.class": "5cec55da5d597e633105e0d10978c936e2e6fdb327b4e5e8abfbbbcfe3f03b4b",
+    "tw/land/CheckpointStore$SidecarLease.class": "ac3832d15331250e635e3ec5a101f38900b583232fb7b31471f0dda195d5b557",
+    "tw/land/CheckpointStore.class": "e189b75fdcb2223a3beee5bfa4a419325881cc3f76faf1d7824e453fc9fbb5b5",
+    "tw/land/CheckpointUnixCompatibilityGate$IO.class": "6f6dbb8ae8230a1d32ebfaf2f32138e42a2aec165511e895d5bc3e132b710783",
+    "tw/land/CheckpointUnixCompatibilityGate.class": "fc765fc4a3a0daa9e39c5b597f5324d3ba0707e70cd927b3f0665d4b3ad99986",
+    "tw/land/EpochSettlement$Claims.class": "6678ddfe66597a18504bf2908068af78e963640ca1c086064c2ce21704fe382f",
+    "tw/land/EpochSettlement$Manifest.class": "d37b90df67b398c048972a028565a03c8ccb4f073a3fdfa9407037af70f21016",
+    "tw/land/EpochSettlement$Owner.class": "67bd1c43823e8cc7940b812d1a3e894b7e210cbc3ddf8271cb00485f8237a5c1",
+    "tw/land/EpochSettlement$Receipt.class": "923ac0788f3ad64b767f1f55875412c24f9aefc9cde3549db757c342dfd7d8ba",
+    "tw/land/EpochSettlement$RegionOutput.class": "940ce25d3f9a4baf1c9b5160e48d9641e658e795480dcda1665ae3c0ff1ad889",
+    "tw/land/EpochSettlement$RegionPacket.class": "c94b6fbdf788a98eee9fc6d02327e1c0c92df60463deab67eaffd92e00c0f349",
+    "tw/land/EpochSettlement$Settlement.class": "4a2981c9e082f773a744021fcb96ec7b93de82b4fa48e422da616b462f8c5893",
+    "tw/land/EpochSettlement.class": "3b440bc2cdb92f1ebeecdd9b2fd57a7ce6642b755f552c350f93f847639960b4",
+    "tw/land/FaceTopology$1.class": "6d871f8da55849fee6a6c36aa77ea03cc86cbf75e00fc64d22686e53de124e74",
+    "tw/land/FaceTopology$Events.class": "d3cac5419235c49fd1087ec3d965ab03fc2610a0dbc2a88c6863d69e409ac273",
+    "tw/land/FaceTopology$Line.class": "f24233f8ae8e6b24d2be06f2a33effc9063bbe35185d99b8f0155e5e557dda8e",
+    "tw/land/FaceTopology$Side.class": "2d80875da4348e4cb6dbb981b012493d05e9518781f7a9b5ca77e559ec1dfba0",
+    "tw/land/FaceTopology$Sides.class": "f56a001e37746ec18e1c64e2ca564c32a28c5432d9f4fe041ad2066b147d6e5a",
+    "tw/land/FaceTopology$Submitted.class": "7211f2b790f7d039f20a1d8dff17e46dc73143181ac5777e8ba3677caedf222b",
+    "tw/land/FaceTopology.class": "8a94776504cb821153231cda239e981aea89461e86a4ef9bf59d8b382a38f84b",
+    "tw/land/LandCouplingRisk.class": "01618269572f790f75234b4cacdacc9e0d33fd3366709a92e85a3b5dee8e18bc",
+    "tw/land/LandResidual$1Owner.class": "74bd78d0358dfd203151f1d141ddf305a854622f536d5252d5a72b0e3e5e36a1",
+    "tw/land/LandResidual$Axis.class": "8433ac7285d6fae1c8f40423465b4d630599064a1e797ecd5ea8ec85319f5843",
+    "tw/land/LandResidual$Balance.class": "5067b0ae0cacb1a6f863ab201566dc6d554802f5086f6eba731736c9d78ecfb8",
+    "tw/land/LandResidual$BlockReason.class": "85e723c07a07448f9dde5e89b662a2a948153dfd6af3d7886bd4512208b0ddcd",
+    "tw/land/LandResidual$Blocked.class": "ee9c82e9a5681c796127aa55defd650db8eb819b348fc863a083b8c64af3f39b",
+    "tw/land/LandResidual$Boundary.class": "07ae3a924c58a4ab71a593aaee9d83094f52372e9a81f72ed93c2467564d8aa7",
+    "tw/land/LandResidual$BoundaryPolicy.class": "3a6726c684730f8227ebd970a71adcc8f94f28444559e0913acea22917f6d513",
+    "tw/land/LandResidual$BoundaryReceipt.class": "2451ef7ea3b12c9380b1e7d093296dacd5e4c44c9f29e04a6694d12458cb8be4",
+    "tw/land/LandResidual$Cell.class": "72acf2a74a7ea9d3352fe7cc7afa3d8d49af4cb390e88af831f132f08f7f5fe6",
+    "tw/land/LandResidual$CellKey.class": "79ce49960140164662f0cbe0ae0143d60ad617854da1bad9f54a8e556aafc578",
+    "tw/land/LandResidual$Domain.class": "34247ab4b4b258c7c9422557a5a43ca82711ebea0bd73cc3e985c5764c6cac12",
+    "tw/land/LandResidual$Evidence.class": "39488b818b1772a0e0ac56f4c6304098b16b37ce5056a702ef347506d872ecb6",
+    "tw/land/LandResidual$Face.class": "97ce924c5e71960ba3ef4e208838e05ffdb3f56d4c4b7966fde9122f04a5bd6a",
+    "tw/land/LandResidual$Output.class": "936c67c46456848c08be3a829dadf82e83d7cea3c1f539aecbc4fc499b3ad36c",
+    "tw/land/LandResidual$Ratio.class": "bef9bb255f5317e95b92e7218f925a3a720996ce25bcfe4e9e38ef9374552e8f",
+    "tw/land/LandResidual$Relative.class": "4702fd821fa4d8ac1b41224783c683be18491f504120ef169afb096bbbd38a33",
+    "tw/land/LandResidual$Request.class": "ffd60fb11f26086c733af11d65b929b1262916148e2289c4696493c3f5269d28",
+    "tw/land/LandResidual$Result.class": "dface3ddeb24295135d3e039d1e35a4b9f9d447b758597823755a2fb19824dc7",
+    "tw/land/LandResidual$Snapshot.class": "b06b738d79d4394210ee53f330d162c5ff982ffdba919b3bb846510f7536984f",
+    "tw/land/LandResidual$Status.class": "3f8ba70b9ed712a7ded16c752d1ecda9cb185947816957714c80f90e4e0f7af3",
+    "tw/land/LandResidual$Stock.class": "40ac72a45ed214b0a3c9f5775b8f522961b1ccf35845d235aa4e49bc96c2ed9e",
+    "tw/land/LandResidual$Sum.class": "fccd224a21d61c229df19a11dae6e4303809c1a58e2c943a1030543bf89f111b",
+    "tw/land/LandResidual$TopologyEvidence.class": "246b65f97dc6a5dae7d46279022f6540a3405ed8397456ff0fb33403fe6e6d40",
+    "tw/land/LandResidual$TopologyInput.class": "3aaee3f65f68b63a5d4921a6c66b180f67c8980ccaff30c58a9a15f7b03a3890",
+    "tw/land/LandResidual$Transfer.class": "ca483894a7c25147db0f8cb3de9c11afd80b5fabfe3836592a29eef935e9ce42",
+    "tw/land/LandResidual.class": "8b6b5da05f5076c114501aaf8804f331cda2f71a53cf0b813cf0772ffc747d72",
+    "tw/land/SealedSyntheticFixture.class": "18ca5ad3f64ab990eb513ca970364441b563ee5cc15c4676c2732ff364a6172f",
+    "tw/land/Slice03Gate.class": "4ad7de3ee23799272e0bbd60f57fae0f9b5ecb27f0f813a99bd5b57d7c463122",
+    "tw/land/UnixCheckpointProtocolGate$IO.class": "383425d59ce46e0a9bb03754b79b55b3ff2c471987770e826d46d7241f21bf1a",
+    "tw/land/UnixCheckpointProtocolGate.class": "d999dc07b0492edc31e27ef74cdd88571b7959491792fb3e536aff12b2bc431c",
+    "tw/surface/InitialSurfaceH0$Mapped.class": "59f79eb4f8a35b60e426f2fd950b38b8d7a604a9798e1fba90a31264a845f4d6",
+    "tw/surface/InitialSurfaceH0$Mapping.class": "1556556bf18e49b8690b6e31c8465578f6d4a76aa652ffe9bbb57e16264f7ce5",
+    "tw/surface/InitialSurfaceH0$Sample.class": "d0a583b5514e26cd1b221ffd251afe0be5cca6b91450d7899a491f8dbee1de04",
+    "tw/surface/InitialSurfaceH0$Status.class": "3b8626b6a08ef7ee97a343c168ac2abfef37efe05c3025839ba9ee8cb4cd3d81",
+    "tw/surface/InitialSurfaceH0.class": "8d9a1b36eee3066b22d054d687ab95751924f9ae8bf9e97a6bd24501f863ec08",
+    "tw/surface/InitialSurfaceH0Gate$Window.class": "6482af405aa18fec1bb11f5882c10a20fd2cbb6abf2771dc64a0eda17a8995f5",
+    "tw/surface/InitialSurfaceH0Gate.class": "91bef242a45982408f719979e23c066f3a170367b859c47efded4acdf10bd73c",
+    "tw/surface/MountainFootMeasurementGate$Control.class": "a77eb86a0c68d1dd92e080615187598cc7283e4cbe9e30a9e46f7fd4e8b40a87",
+    "tw/surface/MountainFootMeasurementGate$Grid.class": "e21f88abbe9a9da5e86fc7496332f513513022a6ffc8ead92d6f4776d11b6227",
+    "tw/surface/MountainFootMeasurementGate$Key.class": "817f280c65b2fefe2c4ae9562100c2942b901c6bd4ba285da8bf44cf0ba9605b",
+    "tw/surface/MountainFootMeasurementGate$Row.class": "229a2621b6aed282396e6b0b936b6a37441a5c899040ce6fc42dabdc0c7df7c2",
+    "tw/surface/MountainFootMeasurementGate.class": "36962ca02a98ed61c72237dd415e894be5f07f337c8d386a859c52780d05c713",
+    "tw/surface/SurfaceContract$BedCandidate.class": "859a6e110cdd5ede07daecd43d3c7811b7412bae861085c5f93d2c5d4f23b6f7",
+    "tw/surface/SurfaceContract$CandidateRevision.class": "3b1f013de4c7f8f2217ca9710bd631dd43ef9c76f81b6bc7f6261266371473f2",
+    "tw/surface/SurfaceContract$Column.class": "0367cda5975393a3de134e2f7c243cd574694e5579ab5c21bd4a4e8d95eff8c8",
+    "tw/surface/SurfaceContract$MacroPrior.class": "3a21896b75b6b58b354104af2c59676b9467f12ec53888651e174cb849fe032b",
+    "tw/surface/SurfaceContract$VerticalProfile.class": "429b0ba045683904eb10902a7a5477a8ad76809ac55474a76453a3856722f5ec",
+    "tw/surface/SurfaceContract$WaterCandidate.class": "2f5431b607bfcf210798762270cb491480e1f7ef710129c6237ca2fbc57285f1",
+    "tw/surface/SurfaceContract$WaterState.class": "21b451aebb0f206f550d61634b4b979f5bb1064f8ec2d4cd5f786d16b1888fd6",
+    "tw/surface/SurfaceContract$WholeBlocks.class": "50af85fdbb532943ef832c30c725199cf22c21d78184f40c5f22ebd180f7b2bc",
+    "tw/surface/SurfaceContract.class": "c340ed50703391c6cad0a4dfd185f1035770bb11841f227e6c8cc5cc7e17a487",
+    "tw/surface/SurfaceContractGate.class": "3037c87b0644c821c8c8e95c41eee9ba4753fce704991091a6e141e19562ce23"
+  },
+  "fixtures": [
+    {
+      "path": "atlas-v18-audit/a2c-owner-fix/oracle/A2-native.tsv",
+      "sha256": "61cc2eca3adfa3ba93bfe8a644e6d5de4c39e7ffd03fa7f5a8b6f89d1041b9fb",
+      "target": "A2-native.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/a2c-owner-fix/oracle/planetary-native.tsv",
+      "sha256": "0409ba73aa7148961684fa0a2d4654da1daba5881776f267197eb3a4d143b9de",
+      "target": "planetary-native.tsv"
+    },
+    {
+      "path": "r12-aprime-slice098-recovered/frozen097/oracle/09/grid/native.tsv",
+      "sha256": "3daded098440d248f63e0d6066ed67da9e96b8b4eeae49196f7b92c7b4ded021",
+      "target": "macro-grid-native.tsv"
+    },
+    {
+      "path": "r12-aprime-slice10B1-rossby-WIP/native.tsv",
+      "sha256": "119fef56c470501fc0f16c08f404610e19b57ca6eb3d1907c4ee7cf9c7387696",
+      "target": "rossby-native.tsv"
+    },
+    {
+      "path": "r12-aprime-slice10B2-pressure-wind-WIP/native.tsv",
+      "sha256": "a64f1b56672a36799c058a819b9187b52508ca2cf34501c463dfa148215adf15",
+      "target": "wind-native.tsv"
+    },
+    {
+      "path": "r12-aprime-stage-combo/native.tsv",
+      "sha256": "787161f52a918dd23f33d6503d877347ee4b53ad5005ad9dc64285a435409081",
+      "target": "stage-combo-native.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/a2c-owner-fix/receipt-triple-fix/reference/0913-original.tsv",
+      "sha256": "712f05c7281b920d5f61b39beeb30997f65f8ea69ee28775bc57023cd2cc1945",
+      "target": "0913-original.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/a2c-owner-fix/receipt-triple-fix/reference/0914-original.tsv",
+      "sha256": "07c87a91c376e9125f4003a18dfa9d3651ddead351cbf926e59357f23fc43bed",
+      "target": "0914-original.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v4/fixtures/hotspot-map-native.tsv",
+      "sha256": "39b607574403aad3b48dc66dd0b03ea351b245d4ed824dd4725a7733a9c99d41",
+      "target": "hotspot-map-native.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v4/fixtures/hotspot-static-independent.tsv",
+      "sha256": "b582ed8cd639a770d21cbec64aab56e8b4019b349ac90532416cc1453c5c996e",
+      "target": "hotspot-static-independent.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v4/fixtures/hotspot-v3-actual.log",
+      "sha256": "9d66cb4f480dbb8d3a27eab722d7e73bae1c93fdf40aed8a9c0e61cdb79a4ea0",
+      "target": "hotspot-v3-actual.log"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v4/fixtures/volcanic-arc-ring-native.tsv",
+      "sha256": "e03a2cc371650a7043a2fe37c2bd17ce1967d980a2190b29f346325115906f93",
+      "target": "volcanic-arc-ring-native.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v4/fixtures/volcanic-macro-novel-native.tsv",
+      "sha256": "b96979b09d4f2d4c1e13e78e3250d0c4719eab9c69a98fe7e502da5fd4c8c0e2",
+      "target": "volcanic-macro-novel-native.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v4/fixtures/volcanic-sources-native.log",
+      "sha256": "2e8dd952d602889267e2ff1f1ed5d8a9104c6941f2064dd765ba52e6a70046ee",
+      "target": "volcanic-sources-native.log"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v4/fixtures/volcanic-visible-native.tsv",
+      "sha256": "f44728ccd784f73bd72975a3058824bce3dd8dce64424fd1c2d7089cf8516ba4",
+      "target": "volcanic-visible-native.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/hotspot-source--6139345139156314073-native.tsv",
+      "sha256": "6e09c62591edc04b79950d536e55de201ba90aa5be3633d050cde231cc3eaa0f",
+      "target": "hotspot-source--6139345139156314073-native.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/hotspot-source-42-native.tsv",
+      "sha256": "48dac22e5ea9668193614fee93b307a9b1462c65dae8e8accfecfac521e5f3fa",
+      "target": "hotspot-source-42-native.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/hotspot-source-6542668978087074185-native.tsv",
+      "sha256": "b54a9df778f28c98444c8a84169ef02ab2273ee978e24c6bce8cdd898ac39e9e",
+      "target": "hotspot-source-6542668978087074185-native.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/hotspot-window-independent.tsv",
+      "sha256": "9b9495c7bd44f9e0de51bc6b48a7b4a8440c2e09aecdaba6b09d9220eb621998",
+      "target": "hotspot-window-independent.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/late-crust-native-217.tsv",
+      "sha256": "3bd4b53812badfa6cdcb22b80677cfa6959e2acdd63e43716ab841292543cda5",
+      "target": "late-crust-native-217.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/late-crust-native-extra27.tsv",
+      "sha256": "f6217a3ad6db50a7ad962ae1d27e5134aa3538d18133fc66b7e2bac3f23aa7e3",
+      "target": "late-crust-native-extra27.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/late-novel-native.tsv",
+      "sha256": "1446834a3327f1455f417e552ce0032913989f6e625315f88f4fdafecd15a6c7",
+      "target": "late-novel-native.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/v4-independent-hotspot.log",
+      "sha256": "e54229ee4ea142b4a72e24d005591e640934fe3c7bfb107c0505e3b65b8fa5fb",
+      "target": "v4-independent-hotspot.log"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/v4-late-crust.log",
+      "sha256": "04161aad91f752965256e7f7173226611f5612c8b95a188f461ac19abdbc0248",
+      "target": "v4-late-crust.log"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/v4-late-novel.log",
+      "sha256": "2c60ae1e3b0d4a1eec553f3501519e7a2386bf76719d79cc411a93358f142d0a",
+      "target": "v4-late-novel.log"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/v4-memo-graph.log",
+      "sha256": "8205e11cdf93787341da9b7577431705c33d08e8257c7d8246fee5b84adb6da1",
+      "target": "v4-memo-graph.log"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/v4-volcanic-memo.log",
+      "sha256": "4285011287e1807aaf2cc50197df142259c0ba1d1c2a298c7e136dbb72032eaa",
+      "target": "v4-volcanic-memo.log"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/v4-volcanic-window.log",
+      "sha256": "1530562b68f9bacb99f218494c8f5fdf3f25ceaebff7fd06f3c2df39c0790740",
+      "target": "v4-volcanic-window.log"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/v4-window-lifecycle.log",
+      "sha256": "3535bb7cad051ec5aff689355bef0e5390dcec6f39cde8547a98ba35ea3b0803",
+      "target": "v4-window-lifecycle.log"
+    },
+    {
+      "path": "atlas-v18-audit/research-source-entry-v5/fixtures/v4-window-residency.log",
+      "sha256": "168e3d25db943e5b9b1275a2dfcbb7220caa1af1b6f01818f2575c6aa122d94e",
+      "target": "v4-window-residency.log"
+    },
+    {
+      "path": "atlas-v18-audit/s1a-surface-contract-v1/fixtures/s1a-42-volcano-native.tsv",
+      "sha256": "39b607574403aad3b48dc66dd0b03ea351b245d4ed824dd4725a7733a9c99d41",
+      "target": "s1a-42-volcano-native.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/s1a-surface-contract-v1/fixtures/s1a-gold-mountain-native.tsv",
+      "sha256": "59daf3d35563d2f0d4a30e387236d17cb372344caca50def330b7b0d0b5939ac",
+      "target": "s1a-gold-mountain-native.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/s1a-surface-contract-v1/fixtures/s1a-independent-32-v5.tsv",
+      "sha256": "a69e0c20ab97d2ba0c605a717458d25a548ff31824101c2e5fb606643a3e30b9",
+      "target": "s1a-independent-32-v5.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/s1a-surface-contract-v1/fixtures/s1a-isolated-final-gate.log",
+      "sha256": "146985da3d372a2192a39b372fab2ff9f6803fa2a246336e6e482bfa727a039e",
+      "target": "s1a-isolated-final-gate.log"
+    },
+    {
+      "path": "atlas-v18-audit/s1a-surface-contract-v1/fixtures/s1a-lowland-32-v5.tsv",
+      "sha256": "ce6c9568dddace70a0b76339b14ce60221b579c70f3bd5aa68cb6353e522bc2f",
+      "target": "s1a-lowland-32-v5.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/s1a-surface-contract-v1/fixtures/s1a-prior-not-bed.java",
+      "sha256": "6ef36047c29c79cac7c8f71446f5488ee362ff7096c322dd7777a2f651302b18",
+      "target": "s1a-prior-not-bed.java"
+    },
+    {
+      "path": "atlas-v18-audit/s1b1-h0-initial-surface-v1/fixtures/s1b1-42-crossing64-p1.tsv",
+      "sha256": "ce92008aa2a6bb0609c3fef8983a53f1b67aa3d7fdc2c79d4a022248e4039e7d",
+      "target": "s1b1-42-crossing64-p1.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/s1b1-h0-initial-surface-v1/fixtures/s1b1-gold-center64-p1.tsv",
+      "sha256": "856b60e2d5a3679b0e2e99696118422d5e2a76b5be219b0f89a0d80168734017",
+      "target": "s1b1-gold-center64-p1.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/s1b1-h0-initial-surface-v1/fixtures/s1b1-gold-expanded65-p32.tsv",
+      "sha256": "8028f268e0f0490e82d971f3f71895e9fccc1106f00cc4121e6f45703c2329a3",
+      "target": "s1b1-gold-expanded65-p32.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/s1b1-h0-initial-surface-v1/fixtures/s1b1-h0-not-prior.java",
+      "sha256": "49ccbd795261c5556badfb400300b1dd139292940b0b2d41494f31036bb70f01",
+      "target": "s1b1-h0-not-prior.java"
+    },
+    {
+      "path": "atlas-v18-audit/s1b1-h0-initial-surface-v1/final-fixtures/s1b1-isolated-h0-gate.log",
+      "sha256": "2d2486c10470c12d889dea9efe1d9f2114a0026da20ab01b8b7984e4437b8b82",
+      "target": "s1b1-isolated-h0-gate.log"
+    },
+    {
+      "path": "atlas-v18-audit/independent-v18-height-route-astra/s2b2d-gold-root-candidate/actual-forward.tsv",
+      "sha256": "682167f605398dac510e79a945ac97a5ac381f31497f1ddbf0b6f52463c8be87",
+      "target": "s2b2d-gold-root-native.tsv"
+    },
+    {
+      "path": "atlas-v18-audit/independent-v18-height-route-astra/s2b2e-gold-funnel-prep/reference-overlap.tsv",
+      "sha256": "193628dddf1e6aff0aeae47b1e30cc28619747c224f585957f10e262d6c6fe57",
+      "target": "s2b2e-gold-prior-overlap.tsv"
+    }
+  ],
+  "prior_alternatives": {
+    "tw/core/WarmSaturationCapacity.java": [
+      {
+        "path": "s2b3b-warm-capacity-research/payload/src/research/tw/core/WarmSaturationCapacity.java",
+        "sha256": "c4911e88f438ca553204ed901f63c71516a13a59c8117e6560074fe28458113b"
+      }
+    ],
+    "tw/core/WorldKey.java": [
+      {
+        "path": "r12-aprime-slice10B1-rossby-WIP/src/tw/core/WorldKey.java",
+        "sha256": "6da83ae470980ad95592f4bc565f756e7d80b76ab8109ab723f17ec78bb27330"
+      },
+      {
+        "path": "r12-aprime-slice10B2-pressure-wind-WIP/src/tw/core/WorldKey.java",
+        "sha256": "6da83ae470980ad95592f4bc565f756e7d80b76ab8109ab723f17ec78bb27330"
+      }
+    ],
+    "tw/core/ZonalForcing.java": [
+      {
+        "path": "r12-aprime-slice10B1-rossby-WIP/src/tw/core/ZonalForcing.java",
+        "sha256": "16d603cfff72f43d52b8c3ee46bf870fb0c30625f7b3a45df4b539b2e72af1aa"
+      },
+      {
+        "path": "r12-aprime-slice10B2-pressure-wind-WIP/src/tw/core/ZonalForcing.java",
+        "sha256": "16d603cfff72f43d52b8c3ee46bf870fb0c30625f7b3a45df4b539b2e72af1aa"
+      },
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/core/ZonalForcing.java",
+        "sha256": "16d603cfff72f43d52b8c3ee46bf870fb0c30625f7b3a45df4b539b2e72af1aa"
+      }
+    ],
+    "tw/geo/BudgetA2Consumer.java": [
+      {
+        "path": "r12-aprime-frequency-budget/BudgetA2Consumer.java",
+        "sha256": "96aa3ea4fbdec033f40adf68c9b2445d10e3bdd52acd33a95ae09a2aa2082122"
+      },
+      {
+        "path": "atlas-v18-audit/research-source-entry-v3/overlay/tw/geo/BudgetA2Consumer.java",
+        "sha256": "a007f4c79968236284479e0e4a5056d5564ce39d6c6a5c316c939ac9cf84dd49"
+      }
+    ],
+    "tw/geo/BudgetExperiment114.java": [
+      {
+        "path": "r12-aprime-frequency-budget/BudgetExperiment114.java",
+        "sha256": "d81a6d2371f1638e4ea88ed930be5c0217280175b59a66f70aed4f2b663a7d9e"
+      }
+    ],
+    "tw/geo/ChunkSupportBudget.java": [
+      {
+        "path": "r12-aprime-frequency-budget/ChunkSupportBudget.java",
+        "sha256": "48007c38270f8679b9e52a005e5851ff3c685fa6384b40bc7a9ccd0988b45633"
+      },
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/receipt-seal-fix/overlay/tw/geo/ChunkSupportBudget.java",
+        "sha256": "8fbe4d0d39ad49c18e5c978a7aa746e4bf37c70f7581cadc5a68e1a4762c442b"
+      },
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/receipt-domain-fix/overlay/tw/geo/ChunkSupportBudget.java",
+        "sha256": "f5be3681cfe5cda30ccadeb735fe025ca871d0bf2563703d7d7d2808e2181f2b"
+      },
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/receipt-landfrac-fix/overlay/tw/geo/ChunkSupportBudget.java",
+        "sha256": "2aaa4cc7bfdedebef2a306d5a6c7679494a9203d189610f2b9ebc444267d7242"
+      },
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/receipt-triple-fix/overlay/tw/geo/ChunkSupportBudget.java",
+        "sha256": "83630f15c7b46c5646b61f12615eb42d3eaa64183e92d29254125a2eeeba6cbb"
+      },
+      {
+        "path": "atlas-v18-audit/authority-provenance-fix-v1/overlay/tw/geo/ChunkSupportBudget.java",
+        "sha256": "6093cbcaf27a932ffb93f36a33b40a105dc43a0f74300f28e73a84ce3c73ea8a"
+      }
+    ],
+    "tw/geo/ClimateTerrainSupport.java": [
+      {
+        "path": "r12-aprime-slice10A2c-planetary-halo-WIP/test/tw/geo/ClimateTerrainSupport.java",
+        "sha256": "c5344960f77721ccaf11ece5ce436f26558f25b645da7ae4d6afb0953c796c1f"
+      },
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/test/tw/geo/ClimateTerrainSupport.java",
+        "sha256": "c5344960f77721ccaf11ece5ce436f26558f25b645da7ae4d6afb0953c796c1f"
+      }
+    ],
+    "tw/geo/H0ClimateSupportProbe.java": [
+      {
+        "path": "atlas-v18-audit/s2b2a-h0-climate-validation-v1/test/tw/geo/H0ClimateSupportProbe.java",
+        "sha256": "447ebfec902172c3fc3c5299442add1530fb7687700e39e8678b260152645cce"
+      },
+      {
+        "path": "atlas-v18-audit/independent-v18-height-route-astra/s2b2b-local-thermal-prep/src/tw/geo/H0ClimateSupportProbe.java",
+        "sha256": "2338757add1e9ae914b241da24236e82674488012cd27ed5162578e62abfe9ef"
+      }
+    ],
+    "tw/geo/HotspotSource.java": [
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/HotspotSource.java",
+        "sha256": "65b1da4cc1b1fdf10656ff8976b20ae3802356bffdf95c4c7c1b7aa0984e3343"
+      }
+    ],
+    "tw/geo/HotspotThermal.java": [
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/HotspotThermal.java",
+        "sha256": "4e0e10dfb78a08f0d26f193c5bdf85b5637650e0be2b4bdaa271f00acb5bffd7"
+      }
+    ],
+    "tw/geo/IsostaticBase.java": [
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/IsostaticBase.java",
+        "sha256": "6138dc731366e8efa7d7053e2ec473968415470ff8516f3e7f96aeedec82c878"
+      }
+    ],
+    "tw/geo/MacroGrid4.java": [
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/MacroGrid4.java",
+        "sha256": "6209777ab82d3030a94bd43449eb805dd5e8945b8cf30ea8595bec6862862375"
+      },
+      {
+        "path": "r12-aprime-slice10A2c-planetary-halo-WIP/overlay/tw/geo/MacroGrid4.java",
+        "sha256": "f5278839b47058ac1874d8b6741e9b7e29447bc07d10c89751fbb2f0840f07bc"
+      }
+    ],
+    "tw/geo/MacroHeight.java": [
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/MacroHeight.java",
+        "sha256": "4d4e4acc42dd1e4452931db99d9ea7df4f47abdce8156cfd2f0d8d9e3dc28797"
+      },
+      {
+        "path": "r12-aprime-slice10A2c-planetary-halo-WIP/overlay/tw/geo/MacroHeight.java",
+        "sha256": "cf8c1f9d702f12c5f2a4e5cd79526ca929eec4eea529e22170a6da5e506e7429"
+      }
+    ],
+    "tw/geo/MarineBasinGeologyProbe.java": [
+      {
+        "path": "atlas-v18-audit/independent-v18-height-route-astra/s2b2c-marine-geology-prep/src/tw/geo/MarineBasinGeologyProbe.java",
+        "sha256": "041d2574796a1695757b6ae2d85c0952864854f1b99fc96dbc07d06c6e3a902c"
+      }
+    ],
+    "tw/geo/MarinePotential.java": [
+      {
+        "path": "atlas-v18-audit/s2b2d-marine-model-root-v1/src/tw/geo/MarinePotential.java",
+        "sha256": "7885e4f99a0094b227e3860f5ecd02b2f1bc5c0f6ee2d1f5c06c1cdeb8f35a18"
+      }
+    ],
+    "tw/geo/NonVolcanicMacro.java": [
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/NonVolcanicMacro.java",
+        "sha256": "8b2862aa3ca3a7a7dd9d438e6f0ea2955ffbd9aadb9cf912a270908560e61458"
+      },
+      {
+        "path": "r12-aprime-slice10A2c-planetary-halo-WIP/overlay/tw/geo/NonVolcanicMacro.java",
+        "sha256": "68ae3fd8aedcd46ba73106c3c92e04d9c1ca9fd6fab98637f08c676d07e4dcb7"
+      },
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/overlay/tw/geo/NonVolcanicMacro.java",
+        "sha256": "68ae3fd8aedcd46ba73106c3c92e04d9c1ca9fd6fab98637f08c676d07e4dcb7"
+      },
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/receipt-domain-fix/overlay/tw/geo/NonVolcanicMacro.java",
+        "sha256": "44c70d2f919901d60826d3c2b54a31b8488fc512c60fc3abe5a6d1b2257e12bf"
+      },
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/receipt-triple-fix/overlay/tw/geo/NonVolcanicMacro.java",
+        "sha256": "d5ae81a016666ed509d150cb238d5caf24a1340d134c65106eaf60cbe8292275"
+      }
+    ],
+    "tw/geo/OceanLip.java": [
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/OceanLip.java",
+        "sha256": "29104f688a774a6577786effa73591e0b0d92e39eedab838626c9961fb74019f"
+      }
+    ],
+    "tw/geo/PlanetaryBlend.java": [
+      {
+        "path": "r12-aprime-slice10A2c-planetary-halo-WIP/test/tw/geo/PlanetaryBlend.java",
+        "sha256": "06f5f258b6adb32043ad48c5eeba2f2ef93e89eeb4a956cd76186dfaaab877f6"
+      }
+    ],
+    "tw/geo/PlanetaryReceiptPhysicalDomainGate.java": [
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/receipt-triple-fix/test/tw/geo/PlanetaryReceiptPhysicalDomainGate.java",
+        "sha256": "f6fad96c0ed69d4c6d4cb76bda8e5005fb836d3f3a24dafdb3d7326881bbe6cd"
+      }
+    ],
+    "tw/geo/PlateGeometry.java": [
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/PlateGeometry.java",
+        "sha256": "4526e6dfb9b766329f01b51468e20a8e4e07f0e08f94b8c0d8565cecf31ce127"
+      },
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/overlay/tw/geo/PlateGeometry.java",
+        "sha256": "cfa96c0bd2afd65247bf8cc08e104c61e0e090c2c7be17ed857c7a65261a627e"
+      }
+    ],
+    "tw/geo/ReceiptHeightDomainCumulativeGate.java": [
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/receipt-landfrac-fix/test/tw/geo/ReceiptHeightDomainCumulativeGate.java",
+        "sha256": "b4aa4c973a6ee8c08fac0de5c9429d69e8186dc7ad9130468770d61da91bb66f"
+      }
+    ],
+    "tw/geo/ReceiptLandFractionActualGate.java": [
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/receipt-landfrac-fix/test/tw/geo/ReceiptLandFractionActualGate.java",
+        "sha256": "1dca9272cd0d99a06397200b0b2108139e57f1e47db51c6425e19f6b9cfd4257"
+      }
+    ],
+    "tw/geo/ReceiptSealActualGate.java": [
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/receipt-seal-fix/test/tw/geo/ReceiptSealActualGate.java",
+        "sha256": "1302c9ea5b9ded6e79084bee1c873e512349e6675fc86bb336ed87a21458ee41"
+      }
+    ],
+    "tw/geo/StageCallbackCloseActualGate.java": [
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/stage-callback-fix/test/tw/geo/StageCallbackCloseActualGate.java",
+        "sha256": "e4ca6ff61f0cedfad92e7819a880aae561cfc4e7732eadae7604222cbbe8ba5f"
+      }
+    ],
+    "tw/geo/StageCombo115.java": [
+      {
+        "path": "r12-aprime-stage-combo/StageCombo115.java",
+        "sha256": "40a885e543739e027be64e78e14ae7ea42cf1452a0dea8899215b5f20a13aa97"
+      },
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/stage-owner-fix/overlay/tw/geo/StageCombo115.java",
+        "sha256": "b318d53802cf8daf9c72c3f7dabf530a61b6f9227a87efd1d18b5e645d4c3244"
+      },
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/stage-callback-fix/overlay/tw/geo/StageCombo115.java",
+        "sha256": "db2f3a0a413888b012f088ec282b4d610a7c52b8ef809eddd421684ae1c6f5ae"
+      }
+    ],
+    "tw/geo/StageOwnerScopeActualGate.java": [
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/stage-owner-fix/test/tw/geo/StageOwnerScopeActualGate.java",
+        "sha256": "823589c126237269c84602daf86d46e1390f3f311b17846f356f3ef01644b612"
+      }
+    ],
+    "tw/geo/VolcanicCore.java": [
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/VolcanicCore.java",
+        "sha256": "adffa5262b1112caa490c91dc130522b3a69b07c0edd498753fc997a20fc7074"
+      },
+      {
+        "path": "r12-aprime-slice10A2c-planetary-halo-WIP/overlay/tw/geo/VolcanicCore.java",
+        "sha256": "279ac4cf5c58d286304b0a0904993f09d53bb8d6fce1e3d8c4434f4d7bc0a67f"
+      },
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/overlay/tw/geo/VolcanicCore.java",
+        "sha256": "279ac4cf5c58d286304b0a0904993f09d53bb8d6fce1e3d8c4434f4d7bc0a67f"
+      }
+    ],
+    "tw/geo/VolcanicRelief.java": [
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/VolcanicRelief.java",
+        "sha256": "344846a7a587e322e5db342e0291650c020189496ff31782341cea8bd5d3ebdc"
+      },
+      {
+        "path": "r12-aprime-slice10A2c-planetary-halo-WIP/overlay/tw/geo/VolcanicRelief.java",
+        "sha256": "489341057a515c5a1174cc97cc97b073d0dd07bdcbedcfe809b5db82fcf71834"
+      },
+      {
+        "path": "atlas-v18-audit/a2c-owner-fix/overlay/tw/geo/VolcanicRelief.java",
+        "sha256": "489341057a515c5a1174cc97cc97b073d0dd07bdcbedcfe809b5db82fcf71834"
+      },
+      {
+        "path": "atlas-v18-audit/research-source-entry-v4/overlay/tw/geo/VolcanicRelief.java",
+        "sha256": "8d8685111feb2783d2077305e60a3dff2ad2da700cacca6b72145affb736b64e"
+      }
+    ],
+    "tw/geo/VolcanicSources.java": [
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/VolcanicSources.java",
+        "sha256": "b08fcf9453a4e7936497f9e373f705176c6a91deb53b6399840dc678265e16ac"
+      }
+    ],
+    "tw/geo/VolcanoBounds.java": [
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/VolcanoBounds.java",
+        "sha256": "e3a170904e7d6ab92d7b94a5a3053555e6d5f592a798d44b87b5397483fad176"
+      },
+      {
+        "path": "atlas-v18-audit/research-source-entry-v4/overlay/tw/geo/VolcanoBounds.java",
+        "sha256": "7db75cb407065b5c0050f56b2334a4272aa18522275017085630a4c3bd017ff0"
+      }
+    ],
+    "tw/geo/WindowEnvelopeGate.java": [
+      {
+        "path": "atlas-v18-audit/research-source-entry-v4/test/tw/geo/WindowEnvelopeGate.java",
+        "sha256": "42f159f6e2fdf2b2e446ab9523848cc940b11282939e0a08bc17ffee1cc98e7d"
+      }
+    ],
+    "tw/land/CheckpointStore.java": [
+      {
+        "path": "r12-aprime-slice10A1-recovered-independent/src/tw/land/CheckpointStore.java",
+        "sha256": "18ccc4cf1e208c05f2aa68d0cf25530ed7ff93d931188488eb1dd48a745c3475"
+      }
+    ],
+    "tw/land/SealedSyntheticFixture.java": [
+      {
+        "path": "atlas-v18-audit/land-coupling-risk/tests/tw/land/SealedSyntheticFixture.java",
+        "sha256": "14624f68cfc8e21c56f80386651aff18fb630da5f4cb5a16003faf9ead490437"
+      }
+    ],
+    "tw/surface/InitialSurfaceH0.java": [
+      {
+        "path": "atlas-v18-audit/s1b1-h0-initial-surface-v1/src/tw/surface/InitialSurfaceH0.java",
+        "sha256": "e2c2bda779acdbc6300ce515723bfffeb12dfcf68da3aaf2185b19bf9826c1bd"
+      },
+      {
+        "path": "atlas-v18-audit/s1b1-h0-initial-surface-v1/final-src/tw/surface/InitialSurfaceH0.java",
+        "sha256": "bce41a000ec46539fa195b510859b93fd1549918816173c7c3b5dd1b83149c4e"
+      }
+    ],
+    "tw/surface/InitialSurfaceH0Gate.java": [
+      {
+        "path": "atlas-v18-audit/s1b1-h0-initial-surface-v1/test/tw/surface/InitialSurfaceH0Gate.java",
+        "sha256": "9f732c017c42136a383d97f8ed080c9f9a4d3031e25a5747381873aff4ea1fd9"
+      }
+    ]
+  },
+  "research_id": "S2b3c2-dry-static-one-layer-conditional-reference",
+  "schema": 1,
+  "scope": "RESEARCH ONLY: byte-identical S2b3c1 sources/classes and previous tests. New dry static constant-g conditional mathematical atmosphere, real AirReference owner, no actual T/p/water/q/RH/phase/rain or Minecraft.",
+  "sources": [
+    {
+      "java": "tw/core/WorldKey.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/core/WorldKey.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate); identical B1/B2 core copies intentionally excluded",
+      "role": "core",
+      "sha256": "6da83ae470980ad95592f4bc565f756e7d80b76ab8109ab723f17ec78bb27330"
+    },
+    {
+      "java": "tw/core/ZonalForcing.java",
+      "path": "s2b3b-warm-capacity-research/payload/src/core/tw/core/ZonalForcing.java",
+      "reason": "S2b3b pure extraction of unchanged existing Bolton water pressure expression; old clamp, height, units and numerical order preserved",
+      "role": "core",
+      "sha256": "09826d0d8c54d8d53e134ec2d61f28544589018ed44c3f4ddd71105765bd5bb6"
+    },
+    {
+      "java": "tw/geo/ContinentalField.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/ContinentalField.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "77bbd83112af6222293c37d4ab68a10c825d986dd5b21f26879ceccdfe726810"
+    },
+    {
+      "java": "tw/geo/CrustBackground.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/CrustBackground.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "83838493c5b13a7824fe606b857aaa77424864b480252e2ffe59c492edae07ff"
+    },
+    {
+      "java": "tw/geo/ElevationSources.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/ElevationSources.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "413c41260a8ed37a898345b182698dab22d5d6b8c7392dd3dce9eabf6d3db400"
+    },
+    {
+      "java": "tw/geo/HotspotSource.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/overlay/tw/geo/HotspotSource.java",
+      "reason": "V5 hotspot source-window authority migration only; original singleton owner/shape/unknown/visit order",
+      "role": "core",
+      "sha256": "2d6230897a9f11f7e8997a9c418fe51c013aa5564e38d982683b65e8f9ee1aff"
+    },
+    {
+      "java": "tw/geo/HotspotThermal.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/overlay/tw/geo/HotspotThermal.java",
+      "reason": "V5 hotspot source-window authority migration only; original singleton owner/shape/unknown/visit order",
+      "role": "core",
+      "sha256": "07022e3ce6c56d2e2c180e6c6a9b2b3b827166eb9c8862ec723c7cdd886dd88f"
+    },
+    {
+      "java": "tw/geo/IsostaticBase.java",
+      "path": "atlas-v18-audit/s2-vertical-datum-authority-fix-v1/src/tw/geo/IsostaticBase.java",
+      "reason": "Native source sea datum is owned by original Airy producer; exact arithmetic retained.",
+      "role": "core",
+      "sha256": "6ad8be5de7151246c36d247947b142ce6c586d3c6b8a6749c62566d47cf24ef6"
+    },
+    {
+      "java": "tw/geo/LateCrust.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/LateCrust.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "7a693c10b28fdad920644d7d252b8da012982367bc943015a94e9f0c41a85954"
+    },
+    {
+      "java": "tw/geo/LegacySuture.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/LegacySuture.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "db6630f1d53d91a80ce1e432cedb86fb0a2e6eb119036cb6837568d908bc47fc"
+    },
+    {
+      "java": "tw/geo/MacroGrid4.java",
+      "path": "atlas-v18-audit/a2c-owner-fix/overlay/tw/geo/MacroGrid4.java",
+      "reason": "A2c owner cumulative override (complete source)",
+      "role": "core",
+      "sha256": "54984686be433012fd92a624645f1a2984f81490512d3e4dc41ba8eedcc570c5"
+    },
+    {
+      "java": "tw/geo/MacroHeight.java",
+      "path": "atlas-v18-audit/a2c-owner-fix/overlay/tw/geo/MacroHeight.java",
+      "reason": "A2c owner cumulative override (complete source)",
+      "role": "core",
+      "sha256": "cf8c1f9d702f12c5f2a4e5cd79526ca929eec4eea529e22170a6da5e506e7429"
+    },
+    {
+      "java": "tw/geo/NonVolcanicMacro.java",
+      "path": "atlas-v18-audit/s2-vertical-datum-authority-fix-v1/src/tw/geo/NonVolcanicMacro.java",
+      "reason": "Same native macro elevation/coastal center references Airy datum, no numerical change.",
+      "role": "core",
+      "sha256": "e91ff1e13262455cce8243effb8c9c093aab776225cfd0630e4843c3e29e6e4d"
+    },
+    {
+      "java": "tw/geo/OceanLip.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/overlay/tw/geo/OceanLip.java",
+      "reason": "V5 hotspot source-window authority migration only; original singleton owner/shape/unknown/visit order",
+      "role": "core",
+      "sha256": "02c719477aa553c52145566b3cbc096cff891fe13c1fce2badaf657c6869d915"
+    },
+    {
+      "java": "tw/geo/PairCrust.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/PairCrust.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "d37bcda4399e6c1bd2db8e5372ad0d13aa0ce610800fc8ddf3a004aed24ce8c2"
+    },
+    {
+      "java": "tw/geo/PairTracking.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/PairTracking.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "cd3b2d360570ea5f72b66ef0b66de426d7e0f278c66c930a8834d55decbf498e"
+    },
+    {
+      "java": "tw/geo/PlateGeometry.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/overlay/tw/geo/PlateGeometry.java",
+      "reason": "V5 hotspot source-window authority migration only; original singleton owner/shape/unknown/visit order",
+      "role": "core",
+      "sha256": "0633fbbabc90dec0a4bd13fb4afc279ec450209d8e5b9d0b08693fb67abf58ed"
+    },
+    {
+      "java": "tw/geo/PlateMotion.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/PlateMotion.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "cc4df0d5f70f4688b618006ebf3e95f5b1d028e180061279900b877b5ea2f4b7"
+    },
+    {
+      "java": "tw/geo/RidgeAge.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/RidgeAge.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "443b9d33f7240d53650b040437f26ee4bbeb3cb53ffa8c136b2f3f0d2ae48529"
+    },
+    {
+      "java": "tw/geo/SedimentBase.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/SedimentBase.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "e7a2eec8bcdb3880add9ade3137451bddc14232cb1d07a7cdea5068955cccbca"
+    },
+    {
+      "java": "tw/geo/TectonicContext.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/TectonicContext.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "f3778d8a9e99f0693dc1d757282f687330f15b01fdea5341d2060d707d3bdbce"
+    },
+    {
+      "java": "tw/geo/VolcanicCore.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/overlay/tw/geo/VolcanicCore.java",
+      "reason": "V5 hotspot source-window authority migration only; original singleton owner/shape/unknown/visit order",
+      "role": "core",
+      "sha256": "7cbe9936529aa9b4fea15ff7cca6e34fb663bc33a4ebb9b1e265f4f5c4566624"
+    },
+    {
+      "java": "tw/geo/VolcanicMemo.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/geo/VolcanicMemo.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "103a074dcc4d7c84218843ee66f946d1685edde0b5e8cb96731d369f05f34f97"
+    },
+    {
+      "java": "tw/geo/VolcanicRelief.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/overlay/tw/geo/VolcanicRelief.java",
+      "reason": "V5 hotspot source-window authority migration only; original singleton owner/shape/unknown/visit order",
+      "role": "core",
+      "sha256": "07b996502442b44ec5c6ada1cc5e7d14c3d19292b0ddd23b871b4eaf410c842c"
+    },
+    {
+      "java": "tw/geo/VolcanicSources.java",
+      "path": "atlas-v18-audit/research-source-entry-v4/overlay/tw/geo/VolcanicSources.java",
+      "reason": "V4 unified visible hotspot scalar support; unchanged legacy descriptor, source visitation, and AABB margin",
+      "role": "core",
+      "sha256": "76589db4ed3234f74b6901f0318a59a9921c7d21c16029c19b04a4001e5accad"
+    },
+    {
+      "java": "tw/geo/VolcanoBounds.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/overlay/tw/geo/VolcanoBounds.java",
+      "reason": "V5 hotspot source-window authority migration only; original singleton owner/shape/unknown/visit order",
+      "role": "core",
+      "sha256": "f5d03cc1b67bd089f5a74c56d2d5ba752bcc67ce42356d8af854fc4b458a14a0"
+    },
+    {
+      "java": "tw/land/CheckpointCodec.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/land/CheckpointCodec.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "689ff9845add69896b384515652eb79101fb3c73267df2ac4798b994ecb56002"
+    },
+    {
+      "java": "tw/land/CheckpointStore.java",
+      "path": "candidate47/payload/src/core/tw/land/CheckpointStore.java",
+      "reason": "Exact independently audited v3b unified stable checkpoint lock and confirmed absence protocol, pure Java default Unix provider and package-private explicit platform seam; no JNA, no new geography.",
+      "role": "core",
+      "sha256": "220dbe34053a6bf72839764a8b7e29501a2cc72e47c08a421ff6ec74b39834d1"
+    },
+    {
+      "java": "tw/land/EpochSettlement.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/land/EpochSettlement.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "06cdca28163b8ced4abb608f011c01d1129fbce679ad10ecbd1a52d2f839f5af"
+    },
+    {
+      "java": "tw/land/FaceTopology.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/land/FaceTopology.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "68f7aeb61835008a1963e4087f2193203b176430d63d47e607d3eacb21de2935"
+    },
+    {
+      "java": "tw/land/LandResidual.java",
+      "path": "r12-aprime-slice10A1-recovered-independent/src/tw/land/LandResidual.java",
+      "reason": "Frozen 10A1 source (parent of exact A2c owner candidate)",
+      "role": "core",
+      "sha256": "c23f2f9d41f0a1d9a5c60c853b0dec400a15adc92997254a5b85b0ce8bf7f0f5"
+    },
+    {
+      "java": "tw/surface/InitialSurfaceH0.java",
+      "path": "atlas-v18-audit/s2-vertical-datum-authority-fix-v1/src/tw/surface/InitialSurfaceH0.java",
+      "reason": "Public compatibility constant aliases fixed native macro datum; H0 conversion and bounds unchanged.",
+      "role": "core",
+      "sha256": "0de8a9eab60a4dd04b029f8d0336df41b7ed72ca985972f1b6f1275b644497eb"
+    },
+    {
+      "java": "tw/surface/SurfaceContract.java",
+      "path": "atlas-v18-audit/s1a-surface-contract-v1/src/tw/surface/SurfaceContract.java",
+      "reason": "S1a separate pure vertical/profile, real macro prior, scoped candidate bed/head, whole-block representation; no generating surface",
+      "role": "core",
+      "sha256": "1aa8a81d4c12b44f3a9f09d6d6a0750c55225907f433d2369d1b5426fdc7fcb3"
+    },
+    {
+      "java": "tw/climate/RossbyBackground.java",
+      "path": "r12-aprime-slice10B1-rossby-WIP/test/tw/climate/RossbyBackground.java",
+      "reason": "Exact isolated B1/B2 research receipt formula",
+      "role": "research",
+      "sha256": "6d44fca5990debd119ac66016136fd8dce7826e9fc18e044d08be9e2a2c1b653"
+    },
+    {
+      "java": "tw/climate/SeasonalWind.java",
+      "path": "r12-aprime-slice10B2-pressure-wind-WIP/test/tw/climate/SeasonalWind.java",
+      "reason": "Exact isolated B1/B2 research receipt formula",
+      "role": "research",
+      "sha256": "97205c18614bab48a24d2bd16be6974039e9c9b32204b6764303ae177bfc3be2"
+    },
+    {
+      "java": "tw/geo/BudgetA2Consumer.java",
+      "path": "atlas-v18-audit/s2-vertical-datum-authority-fix-v1/research/tw/geo/BudgetA2Consumer.java",
+      "reason": "Same native legacy macro sea/land support alias, no new climate authority.",
+      "role": "research",
+      "sha256": "4ca06e8091bc93f20a7f2b585c45d60ed246c4441673e8725cd72e94e4af5a54"
+    },
+    {
+      "java": "tw/geo/ChunkSupportBudget.java",
+      "path": "atlas-v18-audit/research-source-entry-v3/overlay/tw/geo/ChunkSupportBudget.java",
+      "reason": "V3 scalar research sea/land law unified; same coordinate support, no game sea-level change",
+      "role": "research",
+      "sha256": "a4e6b8a2608e58d1aca3189cbd4a664687e239bef2d8e07840b28221f9d3e892"
+    },
+    {
+      "java": "tw/geo/ClimateTerrainSupport.java",
+      "path": "atlas-v18-audit/research-source-entry-v3/overlay/tw/geo/ClimateTerrainSupport.java",
+      "reason": "V3 scalar research sea/land law unified; same coordinate support, no game sea-level change",
+      "role": "research",
+      "sha256": "567565a6161881ee34680470f49b4987cc05561e0c14b53d4afec10c070e4830"
+    },
+    {
+      "java": "tw/geo/PlanetaryBlend.java",
+      "path": "atlas-v18-audit/a2c-owner-fix/test/tw/geo/PlanetaryBlend.java",
+      "reason": "Exact A2c owner verified experimental consumer; not production API",
+      "role": "research",
+      "sha256": "06f5f258b6adb32043ad48c5eeba2f2ef93e89eeb4a956cd76186dfaaab877f6"
+    },
+    {
+      "java": "tw/geo/StageCombo115.java",
+      "path": "atlas-v18-audit/authority-provenance-fix-v1/overlay/tw/geo/StageCombo115.java",
+      "reason": "Author frozen provenance authority candidate, preserves original valid output",
+      "role": "research",
+      "sha256": "342426b1a132eefbe2ffce91499640836fcfaaf99c3c486123671d3792e12425"
+    },
+    {
+      "java": "WorldKeyContract.java",
+      "path": "r12-aprime-slice098-recovered/frozen097/independent/WorldKeyContract.java",
+      "reason": "Frozen pure shared-world identity contract",
+      "role": "verification",
+      "sha256": "9c7374ae5c1adf59dd9d7f7c89bbfb27cac5797e1f1983ba410d2505f215714a"
+    },
+    {
+      "java": "tw/climate/RossbyActualGate.java",
+      "path": "r12-aprime-slice10B1-rossby-WIP/test/tw/climate/RossbyActualGate.java",
+      "reason": "Exact old-native B1/B2 receipt gate, uses held native fixture",
+      "role": "verification",
+      "sha256": "1a432fa1774bc46764f260116abec1ab55eaefd83b00ceffe277178149b9bd8c"
+    },
+    {
+      "java": "tw/climate/WindActualGate.java",
+      "path": "r12-aprime-slice10B2-pressure-wind-WIP/test/tw/climate/WindActualGate.java",
+      "reason": "Exact old-native B1/B2 receipt gate, uses held native fixture",
+      "role": "verification",
+      "sha256": "e172e319ca4f10975b96074df381566040d31bbad5663fd3c6433d50020455d4"
+    },
+    {
+      "java": "tw/geo/BudgetExperiment114.java",
+      "path": "atlas-v18-audit/authority-provenance-fix-v1/overlay/tw/geo/BudgetExperiment114.java",
+      "reason": "Author frozen provenance authority candidate, preserves original valid output",
+      "role": "verification",
+      "sha256": "4b55330b38f201d1af8db786f3ff769b00212bb3ffedbd819b5e0f889fef3e47"
+    },
+    {
+      "java": "tw/geo/ClimateSupportActualGate.java",
+      "path": "atlas-v18-audit/a2c-owner-fix/test/tw/geo/ClimateSupportActualGate.java",
+      "reason": "Exact A2c owner historical green gate",
+      "role": "verification",
+      "sha256": "ca9a313a680e13c7c16b10ccc62b493d2219778625d425113cc6772318431c02"
+    },
+    {
+      "java": "tw/geo/CoastalSupportAuthorityGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v3/test/tw/geo/CoastalSupportAuthorityGate.java",
+      "reason": "Same actual gate compiled and executed separately on frozen V2 and isolated V3, using literal V2 oracle",
+      "role": "verification",
+      "sha256": "e68ae3dd6fbfa2cb1be2f8e4070f15e8686bbd9dddce05d1748a6f4c839fd44a"
+    },
+    {
+      "java": "tw/geo/FullMacroRawGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v4/test/tw/geo/FullMacroRawGate.java",
+      "reason": "Original frozen 09 volcanic/window native regression source, restored without edit",
+      "role": "verification",
+      "sha256": "1c7c3c5d5123671d4edee865bba81a0b167d60580498d5ec0be4aadcb054a7e2"
+    },
+    {
+      "java": "tw/geo/HotspotSupportActualGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v4/test/tw/geo/HotspotSupportActualGate.java",
+      "reason": "09.17 V3 old/new independent parity and literal support oracle",
+      "role": "verification",
+      "sha256": "ce6b05b71ecff5e111caca3c4013b03f025eef5d1cc8bb7a07a4b5aa1ad954a2"
+    },
+    {
+      "java": "tw/geo/HotspotSupportLawGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v4/test/tw/geo/HotspotSupportLawGate.java",
+      "reason": "09.17 V3 old/new independent parity and literal support oracle",
+      "role": "verification",
+      "sha256": "e1c1e1fd0d1f7e81e95e4d6e5d86424038843f906cdb909078b1050fff800919"
+    },
+    {
+      "java": "tw/geo/HotspotWindowLifecycleGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/test/tw/geo/HotspotWindowLifecycleGate.java",
+      "reason": "V5 actual known normal source-window lifecycle probe, baseline V4 first, only type/call migration",
+      "role": "verification",
+      "sha256": "fa47218d13d3dd5602ab3e562d069caf559a05be26e18ab9be9f25d6cde128e3"
+    },
+    {
+      "java": "tw/geo/IndependentHotspotGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/test/tw/geo/IndependentHotspotGate.java",
+      "reason": "Restored frozen source/owner native gate; only OceanLip.Window/window package-private symbol migration if present",
+      "role": "verification",
+      "sha256": "dce7666ca8511548eb7530a0136cf18f943711859379d3623e37fda1419b31ca"
+    },
+    {
+      "java": "tw/geo/LateCrustGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/test/tw/geo/LateCrustGate.java",
+      "reason": "Restored frozen source/owner native gate; only OceanLip.Window/window package-private symbol migration if present",
+      "role": "verification",
+      "sha256": "af12d9df18b1d4b186471a83b80acffd99c34612a74e19472044e1176a79ffe9"
+    },
+    {
+      "java": "tw/geo/LateWindowResidencyGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/test/tw/geo/LateWindowResidencyGate.java",
+      "reason": "Restored frozen source/owner native gate; only OceanLip.Window/window package-private symbol migration if present",
+      "role": "verification",
+      "sha256": "c3fb9d710b38309ccbf3652e3c7150ad16da53a2e2813bbb1b270b616bee4a69"
+    },
+    {
+      "java": "tw/geo/MacroGridGate.java",
+      "path": "r12-aprime-slice098-recovered/frozen097/test/tw/geo/MacroGridGate.java",
+      "reason": "Exact frozen public edge/point input gate",
+      "role": "verification",
+      "sha256": "4dc90e22c25a6555d6afccb8b5ff12eb8f0750996d22dae73237f6e9fc7dbdd5"
+    },
+    {
+      "java": "tw/geo/MacroInputGate.java",
+      "path": "r12-aprime-slice098-recovered/frozen097/test/tw/geo/MacroInputGate.java",
+      "reason": "Exact frozen public edge/point input gate",
+      "role": "verification",
+      "sha256": "c46a4995e53358f7211cf50c2016e6cfd8fbbc92530d4cc40afb87d59e51c269"
+    },
+    {
+      "java": "tw/geo/MacroOwnerActualGate.java",
+      "path": "atlas-v18-audit/a2c-owner-fix/test/tw/geo/MacroOwnerActualGate.java",
+      "reason": "Exact A2c owner historical green gate",
+      "role": "verification",
+      "sha256": "20ee29ab45b3b5436d4190220e8cd425c3833b7eb30d1f482fcbcb13d9e44529"
+    },
+    {
+      "java": "tw/geo/MemoGraphResidencyGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/test/tw/geo/MemoGraphResidencyGate.java",
+      "reason": "Restored frozen source/owner native gate; only OceanLip.Window/window package-private symbol migration if present",
+      "role": "verification",
+      "sha256": "ea4e243a5b275879b337ceb0e0dc09486c5afb943c582b0f3f8ae1037089f6e6"
+    },
+    {
+      "java": "tw/geo/NovelLateGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/test/tw/geo/NovelLateGate.java",
+      "reason": "Restored frozen source/owner native gate; only OceanLip.Window/window package-private symbol migration if present",
+      "role": "verification",
+      "sha256": "1d0e5bf54a2950f15dabea432f76e6bb97310b638dc55e1c4c32095d61050ce5"
+    },
+    {
+      "java": "tw/geo/NumericReceiptFixture.java",
+      "path": "atlas-v18-audit/authority-provenance-fix-v1/test/tw/geo/NumericReceiptFixture.java",
+      "reason": "Author frozen provenance-compatible verification source; migrated numeric fixtures stay non-authoritative",
+      "role": "verification",
+      "sha256": "6c44665e274a18999ccd40fdf1fa6cc62258333261ce0314b0c4f037675f82f4"
+    },
+    {
+      "java": "tw/geo/ParentProvenanceActualGate.java",
+      "path": "atlas-v18-audit/authority-provenance-fix-v1/test/tw/geo/ParentProvenanceActualGate.java",
+      "reason": "Author frozen provenance-compatible verification source; migrated numeric fixtures stay non-authoritative",
+      "role": "verification",
+      "sha256": "6ac8c8e885c27096da00b95f3e730c7bdba5fe23fb08c35a6507eee6ac9cd7dc"
+    },
+    {
+      "java": "tw/geo/ParentSwapOracle.java",
+      "path": "atlas-v18-audit/authority-provenance-fix-v1/test/tw/geo/ParentSwapOracle.java",
+      "reason": "Author frozen provenance-compatible verification source; migrated numeric fixtures stay non-authoritative",
+      "role": "verification",
+      "sha256": "4cdd47ef6521df5a44724973c0b337bd2c2853c98e40c2706e403a1d88acced9"
+    },
+    {
+      "java": "tw/geo/PlanetaryHaloActualGate.java",
+      "path": "atlas-v18-audit/a2c-owner-fix/test/tw/geo/PlanetaryHaloActualGate.java",
+      "reason": "Exact A2c owner historical green gate",
+      "role": "verification",
+      "sha256": "31bd00b7db148e5a58ec9868e4f730a656a8e90cec3f27f860c90f2202f64a29"
+    },
+    {
+      "java": "tw/geo/PlanetaryReceiptPhysicalDomainGate.java",
+      "path": "atlas-v18-audit/authority-provenance-fix-v1/test/tw/geo/PlanetaryReceiptPhysicalDomainGate.java",
+      "reason": "Author frozen provenance-compatible verification source; migrated numeric fixtures stay non-authoritative",
+      "role": "verification",
+      "sha256": "41e772d01f52ea35555d4b7379d357f0068d4dc32977eefa9e623f4a4711a104"
+    },
+    {
+      "java": "tw/geo/ReceiptHeightDomainCumulativeGate.java",
+      "path": "atlas-v18-audit/authority-provenance-fix-v1/test/tw/geo/ReceiptHeightDomainCumulativeGate.java",
+      "reason": "Author frozen provenance-compatible verification source; migrated numeric fixtures stay non-authoritative",
+      "role": "verification",
+      "sha256": "7f1b3e1fd02e1829c3cc1de2a748efbeb94f95e9801c1507d51a6bbf7706c074"
+    },
+    {
+      "java": "tw/geo/ReceiptLandFractionActualGate.java",
+      "path": "atlas-v18-audit/authority-provenance-fix-v1/test/tw/geo/ReceiptLandFractionActualGate.java",
+      "reason": "Author frozen provenance-compatible verification source; migrated numeric fixtures stay non-authoritative",
+      "role": "verification",
+      "sha256": "37f0472a1227c6cfe00d9686205014ddcf1aaa69637bafe825ec0c367a493a1c"
+    },
+    {
+      "java": "tw/geo/ReceiptSealActualGate.java",
+      "path": "atlas-v18-audit/authority-provenance-fix-v1/test/tw/geo/ReceiptSealActualGate.java",
+      "reason": "Author frozen provenance-compatible verification source; migrated numeric fixtures stay non-authoritative",
+      "role": "verification",
+      "sha256": "414e5c86bc4f4b3004243043fe215f454a2826769f26b65c8300b4359a93d89f"
+    },
+    {
+      "java": "tw/geo/StageCallbackCloseActualGate.java",
+      "path": "atlas-v18-audit/authority-provenance-fix-v1/test/tw/geo/StageCallbackCloseActualGate.java",
+      "reason": "Author frozen provenance-compatible verification source; migrated numeric fixtures stay non-authoritative",
+      "role": "verification",
+      "sha256": "f3bc2e7b3d704556a7e0c3353e5e48589a2273d7f95993afcae3ed28f6b18c28"
+    },
+    {
+      "java": "tw/geo/StageOwnerScopeActualGate.java",
+      "path": "atlas-v18-audit/authority-provenance-fix-v1/test/tw/geo/StageOwnerScopeActualGate.java",
+      "reason": "Author frozen provenance-compatible verification source; migrated numeric fixtures stay non-authoritative",
+      "role": "verification",
+      "sha256": "1c1d736bc1e90dd80092ed12c21a4d22497b446d5e1cd2320e5c258d9c362c6c"
+    },
+    {
+      "java": "tw/geo/VisibleVolcanicGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v4/test/tw/geo/VisibleVolcanicGate.java",
+      "reason": "Original frozen 09 volcanic/window native regression source, restored without edit",
+      "role": "verification",
+      "sha256": "06366601d75a950460ba5be2922de9ba8f8cae49d25c0b91ccb6eb93a36a2bd2"
+    },
+    {
+      "java": "tw/geo/VolcanicMemoGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/test/tw/geo/VolcanicMemoGate.java",
+      "reason": "Restored frozen source/owner native gate; only OceanLip.Window/window package-private symbol migration if present",
+      "role": "verification",
+      "sha256": "c2d4b5568cfbd4fd5fbcce38212c202696444157683bb6c9cbe22a53ddbee8a0"
+    },
+    {
+      "java": "tw/geo/VolcanicSourcesGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v4/test/tw/geo/VolcanicSourcesGate.java",
+      "reason": "Original frozen 09 volcanic/window native regression source, restored without edit",
+      "role": "verification",
+      "sha256": "c69d98358b33bf37492717da69dc25f47538ccb793bfd4a65aa49d96e1a4bc82"
+    },
+    {
+      "java": "tw/geo/WindowEnvelopeGate.java",
+      "path": "atlas-v18-audit/research-source-entry-v5/test/tw/geo/WindowEnvelopeGate.java",
+      "reason": "V5 original WindowEnvelopeGate migrated only old source-window type/call references; unchanged assertions and oracle",
+      "role": "verification",
+      "sha256": "11a5969ab47619d4a6123c0ce9fe8ccbb498e4228517c448aa5c83b3b31634b9"
+    },
+    {
+      "java": "tw/land/LandCouplingRisk.java",
+      "path": "atlas-v18-audit/land-coupling-risk/tests/tw/land/LandCouplingRisk.java",
+      "reason": "Independent land coupling proof; preserves research-only domain distinction",
+      "role": "verification",
+      "sha256": "2d78584b2264c0d438849e2fde93cb13fb7915382c055fa078d006c4762e6ea6"
+    },
+    {
+      "java": "tw/land/SealedSyntheticFixture.java",
+      "path": "r12-aprime-slice098-recovered/frozen097/test/tw/land/SealedSyntheticFixture.java",
+      "reason": "Frozen fixture; copied land-probe twin has exact same bytes",
+      "role": "verification",
+      "sha256": "14624f68cfc8e21c56f80386651aff18fb630da5f4cb5a16003faf9ead490437"
+    },
+    {
+      "java": "tw/land/Slice03Gate.java",
+      "path": "r12-aprime-slice098-recovered/frozen097/test/tw/land/Slice03Gate.java",
+      "reason": "Frozen land transaction regression; only short isolated two-thread mode scheduled",
+      "role": "verification",
+      "sha256": "f0964fc342c7ab40fe6e0221ba113ca541700bdb531204bfb6cb387c7362b089"
+    },
+    {
+      "java": "tw/surface/InitialSurfaceH0Gate.java",
+      "path": "atlas-v18-audit/s1b1-h0-initial-surface-v1/final-test/tw/surface/InitialSurfaceH0Gate.java",
+      "reason": "actual frozen S1a/V5 macro inputs and fixed new real source windows; original independent C1/ULP/range, scope and order tests; separate shifted-datum precision fail-closed",
+      "role": "verification",
+      "sha256": "b7731dd09118ec1685e205f7c5a0f2af1a61d0696e43d382cb2743728a10a6ae"
+    },
+    {
+      "java": "tw/surface/SurfaceContractGate.java",
+      "path": "atlas-v18-audit/s1a-surface-contract-v1/test/tw/surface/SurfaceContractGate.java",
+      "reason": "actual frozen V5 macro data and explicitly controlled boundary/lineage/water geometry test",
+      "role": "verification",
+      "sha256": "aedaab0a2421ed577515fd18a45be28a8f68b15ebed0eba367caad3a4add0616"
+    },
+    {
+      "java": "tw/surface/MountainFootMeasurementGate.java",
+      "path": "atlas-v18-audit/s1b2a-mountain-evidence-v1/src/tw/surface/MountainFootMeasurementGate.java",
+      "reason": "Fixed precommitted S1b2a real initial H0/peak-valley shape observation only; freeze source/revision and original output; no new landform algorithm or runtime adapter",
+      "role": "verification",
+      "sha256": "5e368151dcaa73e8075d7bf89509fe4ac5fbfd67328c00abefd17474613f6cd5"
+    },
+    {
+      "java": "tw/geo/ValleySourceMeasurementGate.java",
+      "path": "atlas-v18-audit/s1b2b-valley-source-v1/src/tw/geo/ValleySourceMeasurementGate.java",
+      "reason": "Fixed north/south valley continuation, west peak window and aligned actual same-call macro/Airy source ledger diagnostic. No production change or new authoritative source.",
+      "role": "verification",
+      "sha256": "8cc03deaea9eac9741fb5701ef2973954e183df6c1a3ac3e99a18674b92bdba6"
+    },
+    {
+      "java": "tw/hydro/SurfaceDrainage.java",
+      "path": "atlas-v18-audit/s2a-surface-drainage-v1/src/tw/hydro/SurfaceDrainage.java",
+      "reason": "S2a minimum finite continuous bed D8, genuine equal-plateau rank, explicit exterior face declarations and conditional minimax. No water/bed modification.",
+      "role": "core",
+      "sha256": "4ba995513bce5046e561476dc4092f09e76cdc0edc50f3b282820dfd75a322b4"
+    },
+    {
+      "java": "tw/hydro/SurfaceDrainageGate.java",
+      "path": "atlas-v18-audit/s2a-surface-drainage-v1/test/tw/hydro/SurfaceDrainageGate.java",
+      "reason": "22 controlled geometry/ownership/budget/corner/empty-solid cases and six actual regenerated original H0 windows, independent frozen D8 and escape counts.",
+      "role": "verification",
+      "sha256": "3a35e3f6a5ef534540bc4323104a09a0ae474a33a66c0f088fa8affb4b27fce8"
+    },
+    {
+      "java": "tw/hydro/BasinStorage.java",
+      "path": "atlas-v18-audit/s2b1-basin-storage-v1/src/tw/hydro/BasinStorage.java",
+      "reason": "S2b1 minimum p=1 conditional single-basin geometry, weak D4 drainage and independent explicit sill, exact assumed integrated storage and volume-bounded head approximation; no actual weather/water/terrain mutation.",
+      "role": "core",
+      "sha256": "b488c5d485c303f3ade5ee44565f2639b578826727c1503b0d2fc2ace67e1afe"
+    },
+    {
+      "java": "tw/hydro/BasinStorageGate.java",
+      "path": "atlas-v18-audit/s2b1-basin-storage-v1/test/tw/hydro/BasinStorageGate.java",
+      "reason": "Fixed actual 25^2 H0 diagnostic (49 prior /576 novel), independent declared geometry/volume counterexamples including no D4 path, exact capacity micro-volume and unknown/multiple pits.",
+      "role": "verification",
+      "sha256": "230903a907adec19d8d967cfdef01b8a8c3979a4ab420c7341f3e3f82051d7c1"
+    },
+    {
+      "java": "tw/geo/H0ClimateSupportProbe.java",
+      "path": "atlas-v18-audit/s2b2b-local-thermal-validation-v1/test/tw/geo/H0ClimateSupportProbe.java",
+      "reason": "Astra S2b2b exact added local geometry/thermal checks with only explicit test mode selection; existing S2b2a exact original command and prior reference preserved; no production source change.",
+      "role": "verification",
+      "sha256": "bea20ac28b374ae1febf35b896c708294f187687b252364cc6ab59803c8090fc"
+    },
+    {
+      "java": "tw/core/LocalThermalTermsProbe.java",
+      "path": "atlas-v18-audit/s2b2b-local-thermal-validation-v1/test/tw/core/LocalThermalTermsProbe.java",
+      "reason": "Byte-identical Astra test-only partial thermal scenario helper, no local climate producer, actual temperature/pressure/sea/P/runoff authority.",
+      "role": "verification",
+      "sha256": "015cbda6cab509a2f3d7664d8400de3ec75811f2f41e825913570608e02266d7"
+    },
+    {
+      "java": "tw/geo/MarineBasinGeologyProbe.java",
+      "path": "atlas-v18-audit/s2b2c-marine-geology-validation-v1/test/tw/geo/MarineBasinGeologyProbe.java",
+      "reason": "Astra five true existing H0 anchors and same-location raw geology/source ledger; optional coarse mode adds fixed 9 real 1024-model centers and explicit optional historic observation, preserving old 545/5 exact output; no production geology authority or sea source.",
+      "role": "verification",
+      "sha256": "93812a3d68b587efb960237182ecad6f803687a96f26f9ffc65ee9c48e223657"
+    },
+    {
+      "java": "tw/geo/MarinePotential.java",
+      "path": "atlas-v18-audit/s2-vertical-datum-authority-fix-v1/src/tw/geo/MarinePotential.java",
+      "reason": "Root geological eligibility uses native source datum predicate, independent of target H0 profile sea plane.",
+      "role": "core",
+      "sha256": "c0a31f2d1fbb8411d0cdc4ba89340a5efebf8aef9078c1328de15fee21f931ff"
+    },
+    {
+      "java": "tw/geo/MarinePotentialGate.java",
+      "path": "atlas-v18-audit/s2b2d-marine-model-root-v1/test/tw/geo/MarinePotentialGate.java",
+      "reason": "Real preregistered GOLD 49/5/289 scope and old independent patch-face witness, two independent source orders, 128 budget, conditional exterior, actual seed42 non-core comparison, real unknown/thin/high and source-identity negatives; no real WET.",
+      "role": "verification",
+      "sha256": "800473958a3e079d11725ca997a05778397ceb4a286da66fa374da2be6237b51"
+    },
+    {
+      "java": "tw/geo/GoldMarineWindFunnelProbe.java",
+      "path": "atlas-v18-audit/s2b2e-gold-funnel-validation-v1/test/tw/geo/GoldMarineWindFunnelProbe.java",
+      "reason": "Byte-identical Astra actual expanded 33-parent finite research direction overlay. Existing H0, Gaussian, planetary, Rossby, seasonal kernels are reused; fixed overlap verified; no actual wind speed or precipitation.",
+      "role": "verification",
+      "sha256": "2529bbb950b1c3239e46c3bf24514c245f7040be4aab41862656445ee24c791c"
+    },
+    {
+      "java": "tw/geo/MarineDatumTranslationGate.java",
+      "path": "atlas-v18-audit/s2-vertical-datum-authority-fix-v1/test/tw/geo/MarineDatumTranslationGate.java",
+      "reason": "Actual GOLD/42 typed source re-acquisition, five complete shifted profiles, old failure reproduction, depth/whole/path/extent invariant and true split, native scalar endpoints and negative margins.",
+      "role": "verification",
+      "sha256": "d10a695ef38e873bdddda41cfdea44c2346cb3162cf6c15a8bb6a4f376acf942"
+    },
+    {
+      "java": "tw/geo/MarinePartitionRiskGate.java",
+      "path": "atlas-v18-audit/s2-marine-finite-partition-risk-v1/test/tw/geo/MarinePartitionRiskGate.java",
+      "reason": "Same real GOLD original H0/raw source and 42 existing three true margin points, two fixed cut lines, actual bounded exact source union re-solve all fields, same scope negative. No new cross-domain authority.",
+      "role": "verification",
+      "sha256": "bd486db74234787f890e0936c490cc7cd068e0fe8170b52090d9bb1ca5ce5410"
+    },
+    {
+      "java": "tw/land/CheckpointUnixCompatibilityGate.java",
+      "path": "candidate47/payload/src/verification/tw/land/CheckpointUnixCompatibilityGate.java",
+      "reason": "Actual Unix default provider baseline/after, same canonical snapshot bytes, existing reader atomic semantics, real sidecar identities, mixed one held external lock + local/other JVM competition; historical full land tests.",
+      "role": "verification",
+      "sha256": "b1a0cca8263e94c43cfa17a680bcee3a6eea90be33f69c0065a4e33260756018"
+    },
+    {
+      "java": "tw/land/UnixCheckpointProtocolGate.java",
+      "path": "candidate47/payload/src/verification/tw/land/UnixCheckpointProtocolGate.java",
+      "reason": "Exact independently supplied v3b standalone pure Unix gate, actual shared missing-lock defect red/green and no lock recreation.",
+      "role": "verification",
+      "sha256": "8aacd8ce0ec031c89328c6d2b5861eb80e73972e2b2bfbfa37bee85477a95869"
+    },
+    {
+      "java": "tw/land/CheckpointOutcomeRecoveryGate.java",
+      "path": "candidate47/payload/src/verification/tw/land/CheckpointOutcomeRecoveryGate.java",
+      "reason": "Actual publication and authoritative re-read with controlled checked I/O faults at pre-move/post-release, same manifest reject; actual Linux controlled isolated directory search-permission existence unknown and precise restoration.",
+      "role": "verification",
+      "sha256": "471c821d20536a2efa91860fa1e716e6f5af89acb0296a81d4ad6e40c46ce79f"
+    },
+    {
+      "java": "tw/core/WarmSaturationCapacity.java",
+      "path": "s2b3b-p2-numeric-contract-research/payload/src/research/tw/core/WarmSaturationCapacity.java",
+      "reason": "S2b3b P2 conservative IEEE64 saturation decision and fail-closed normal positive diagnostic range; old scalar and legacy core unchanged",
+      "role": "research",
+      "sha256": "eeafcd4c1d7595fb538d9b481b08925a3f4b689e7dc3c6679b0ac985ef556785"
+    },
+    {
+      "java": "tw/core/WarmSaturationCapacityGate.java",
+      "path": "s2b3b-warm-capacity-research/payload/src/verification/tw/core/WarmSaturationCapacityGate.java",
+      "reason": "Preregistered warm capacity and boundary oracle gate",
+      "role": "verification",
+      "sha256": "4d56ea3499fb13171ed9b680d82c44dd764bc08d4843d13da345f27c94bbe4d6"
+    },
+    {
+      "java": "tw/core/WarmPrecisionBoundaryGate.java",
+      "path": "s2b3b-p2-numeric-contract-research/payload/src/verification/tw/core/WarmPrecisionBoundaryGate.java",
+      "reason": "Actual explicit numerical endpoint and normal/subnormal range probe, independently verified Decimal references",
+      "role": "verification",
+      "sha256": "b51d40face867e2a75a02ba009b37a6e2ac7b333df13a11409b5bffdaa48b508"
+    },
+    {
+      "java": "tw/geo/AirReferenceScope.java",
+      "path": "s2b3c1-baseline-recovery/future-work/payload/src/research/tw/geo/AirReferenceScope.java",
+      "reason": "S2b3c.1 finite once sampled H0+private model-root geometry reference, explicitly no actual weather/water",
+      "role": "research",
+      "sha256": "0dd6ada8cd1bb1fd0f4a772ffff9e74c719f026c34445cabcb37e760b84f7b51"
+    },
+    {
+      "java": "tw/geo/AirReferenceActualGate.java",
+      "path": "s2b3c1-baseline-recovery/future-work/payload/src/verification/tw/geo/AirReferenceActualGate.java",
+      "reason": "Actual fixed 373-column, 1492-scenario plus owner/revision/datum/geometry controls",
+      "role": "verification",
+      "sha256": "33a183ac30c241fbb39249749f4a8693a06db80994bcf0a4b3ea66adaf2d3845"
+    },
+    {
+      "java": "tw/climate/ConditionalDryReferenceAtmosphere.java",
+      "path": "s2b3c2-baseline/candidate/payload/src/research/tw/climate/ConditionalDryReferenceAtmosphere.java",
+      "reason": "S2b3c.2 authentic AirReference conditional dry constant-g one-layer scientific reference only",
+      "role": "research",
+      "sha256": "4542c069e0606447c43d3bcd42f2be9638810c37279ec3adc595197ed4f869f5"
+    },
+    {
+      "java": "tw/climate/DryReferenceActualGate.java",
+      "path": "s2b3c2-baseline/candidate/payload/src/verification/tw/climate/DryReferenceActualGate.java",
+      "reason": "actual same 1492 scenario provenance, real nonroot, strict 11km exact and tiny gradient boundaries, concurrent read-only dense numeric sweep",
+      "role": "verification",
+      "sha256": "bee7abfdec71fc684a3cf2734401a6690feb5b50fd11fb6e4cfb2c78b619730a"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+WINDOW 6542668978087074185 0 0 active=3 heads=0 ridge=0 counters=90,5,160,1,0|none
+WINDOW 6542668978087074185 -1 0 active=2 heads=0 ridge=0 counters=100,5,170,1,0|none
+WINDOW 6542668978087074185 0 -1 active=1 heads=0 ridge=0 counters=25,1,119,0,0|none
+WINDOW 6542668978087074185 -3 -2 active=5 heads=0 ridge=1 counters=94,6,163,0,0|none
+WINDOW 6542668978087074185 3 2 active=5 heads=0 ridge=1 counters=91,7,154,3,0|none
+WINDOW 6542668978087074185 -17 19 active=1 heads=0 ridge=0 counters=51,4,140,1,0|none
+WINDOW 6542668978087074185 19 -17 active=3 heads=0 ridge=0 counters=85,5,154,2,0|none
+WINDOW 6542668978087074185 5454 5454 active=1 heads=0 ridge=0 counters=65,4,160,2,0|none
+WINDOW 6542668978087074185 -5455 -5455 active=1 heads=0 ridge=0 counters=50,3,130,1,0|none
+WINDOW 6542668978087074185 5454 -5455 active=4 heads=0 ridge=0 counters=127,10,177,3,0|none
+WINDOW 6542668978087074185 -5455 5454 active=6 heads=1 ridge=1 counters=112,6,177,1,0|none
+WINDOW 6542668978087074185 1 1 active=5 heads=1 ridge=1 counters=98,8,153,3,0|none
+WINDOW 6542668978087074185 -1 -1 active=1 heads=0 ridge=0 counters=50,2,149,0,0|none
+WINDOW 6542668978087074185 28 -17 active=1 heads=0 ridge=0 counters=35,2,121,1,0|none
+WINDOW 6542668978087074185 -28 17 active=2 heads=0 ridge=0 counters=88,6,161,1,0|none
+WINDOW 42 0 0 active=4 heads=0 ridge=0 counters=125,8,177,0,0|none
+WINDOW 42 -1 0 active=2 heads=0 ridge=0 counters=106,6,165,0,0|none
+WINDOW 42 0 -1 active=3 heads=0 ridge=0 counters=120,7,184,0,0|none
+WINDOW 42 -3 -2 active=1 heads=0 ridge=0 counters=60,2,157,0,0|none
+WINDOW 42 3 2 active=2 heads=1 ridge=1 counters=75,5,153,2,0|none
+WINDOW 42 -17 19 active=4 heads=0 ridge=0 counters=102,6,165,0,0|none
+WINDOW 42 19 -17 active=2 heads=0 ridge=0 counters=78,3,170,0,0|none
+WINDOW 42 5454 5454 active=5 heads=1 ridge=1 counters=113,7,165,2,0|none
+WINDOW 42 -5455 -5455 active=3 heads=0 ridge=0 counters=124,8,178,3,0|none
+WINDOW 42 5454 -5455 active=6 heads=0 ridge=1 counters=104,9,175,4,0|none
+WINDOW 42 -5455 5454 active=2 heads=0 ridge=0 counters=80,3,163,0,0|none
+WINDOW 42 1 1 active=4 heads=1 ridge=0 counters=113,6,163,1,0|none
+WINDOW 42 -1 -1 active=1 heads=1 ridge=1 counters=75,4,151,0,0|none
+WINDOW 42 28 -17 active=2 heads=0 ridge=0 counters=50,2,151,0,0|none
+WINDOW 42 -28 17 active=4 heads=0 ridge=0 counters=107,5,174,2,0|none
+WINDOW -6139345139156314073 0 0 active=3 heads=0 ridge=1 counters=123,8,174,2,0|none
+WINDOW -6139345139156314073 -1 0 active=3 heads=0 ridge=0 counters=85,7,160,3,0|none
+WINDOW -6139345139156314073 0 -1 active=6 heads=1 ridge=0 counters=120,8,167,2,0|none
+WINDOW -6139345139156314073 -3 -2 active=3 heads=0 ridge=0 counters=86,5,164,1,0|none
+WINDOW -6139345139156314073 3 2 active=2 heads=0 ridge=0 counters=53,2,131,0,0|none
+WINDOW -6139345139156314073 -17 19 active=2 heads=0 ridge=0 counters=43,4,120,2,0|none
+WINDOW -6139345139156314073 19 -17 active=1 heads=0 ridge=0 counters=69,5,168,3,0|none
+WINDOW -6139345139156314073 5454 5454 active=3 heads=0 ridge=0 counters=92,5,161,3,0|none
+WINDOW -6139345139156314073 -5455 -5455 active=4 heads=1 ridge=1 counters=101,6,166,2,0|none
+WINDOW -6139345139156314073 5454 -5455 active=4 heads=0 ridge=0 counters=93,8,162,1,0|none
+WINDOW -6139345139156314073 -5455 5454 active=3 heads=0 ridge=0 counters=81,5,152,2,0|none
+WINDOW -6139345139156314073 1 1 active=4 heads=1 ridge=1 counters=117,7,183,2,0|none
+WINDOW -6139345139156314073 -1 -1 active=6 heads=1 ridge=1 counters=130,11,174,4,0|none
+WINDOW -6139345139156314073 28 -17 active=3 heads=0 ridge=0 counters=103,4,171,0,0|none
+WINDOW -6139345139156314073 -28 17 active=4 heads=1 ridge=1 counters=99,6,163,1,0|none
+CONSUMERS 42 0x1.ep14 -0x1.2p14 lip=Result[raw=0.0, weight=0.0, ridgeCoupledWeight=0.0] thermal=0x1.8e840abe9ffb2p-1 relief=0x0.0p0 aabb=Optional[true] core=0x0.0p0 forward=93,5,163,0,0|4,3,0,0,0,0,3,0,0 reverse=93,5,163,0,0|4,3,0,0,0,0,3,0,0
+CONSUMERS 6542668978087074185 -0x1.eabaafda648f3p14 -0x1.cafb59004a91ep14 lip=Result[raw=0.0, weight=0.0, ridgeCoupledWeight=0.0] thermal=0x1.048d98786a00dp0 relief=0x1.28c8d6576164ap7 aabb=Optional[true] core=0x0.0p0 forward=55,3,147,0,0|5,3,0,0,0,0,3,0,0 reverse=55,3,147,0,0|5,3,0,0,0,0,3,0,0
+CONSUMERS 42 -0x1.ac964c240298p13 -0x1.ef3fab68a81bep14 lip=Result[raw=0.0, weight=0.0, ridgeCoupledWeight=0.0] thermal=0x0.0p0 relief=0x1.6b7bdc85bc54ap6 aabb=Optional[true] core=0x1.dc0787ae69c7ap5 forward=55,2,129,0,0|6,4,0,0,0,1,4,0,1 reverse=55,2,129,0,0|6,4,0,0,0,1,4,0,1
+EMPTY_PROJECTIONS 42 -5 -5 active=2 counters=50,3,139,2,0|none
+EMPTY_FULL 42 -10 0 active=0 counters=466,113,674,27,0|none
+HOTSPOT_WINDOW_LIFECYCLE_PASS mothers=45 originSlots=1125 present=446 retained=137 consumers=3 empty=1 fullEmpty=1 checks=1362

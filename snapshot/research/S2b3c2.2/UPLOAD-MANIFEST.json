@@ -1,0 +1,2278 @@
+{
+  "schema": "tw-private-readonly-increment-preflight-v1",
+  "previousSharedCommit": "404a3fc679240be3f085b0be8ef994f9d56f4ce9",
+  "previousRootTree": "b5b6ab0c380f8195a60d225e6784ea261c01cdab",
+  "previousSnapshotTree": "d58d8ddc5c88ac87339372e2d1b38dfe99aad46d",
+  "mainMustRemain": "d2b2c2b5f3ee495007cd12d5f7af8aeecb865517",
+  "originalArchiveSHA256": "2d62f884ad7504acdf843215c5997038bcb3e812eecd3768c4f3926ef48c323a",
+  "entries": [
+    {
+      "path": "research/S2b3c2.2/AIR-REFERENCE-CONTRACT.zh-CN.md",
+      "bytes": 4162,
+      "sha256": "d7e14a5fd6f848602280fe9a5d26ed3e1a9cb59c1c9acaada49f52feca2d4f55",
+      "gitBlobSha1": "72e2e0ca9fd1e94e2b82396c826d07964484365b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/CLASS-AIR-TRANSITION.tsv",
+      "bytes": 76695,
+      "sha256": "70be92473ac1bfe264ef2eae7a8a01e28ed926a58ca18aa3fbad25241ea3ea7f",
+      "gitBlobSha1": "7d1b45b223f4bc3a662f58e72a427c35fc3dc968",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/CLASS-DRY-TRANSITION.tsv",
+      "bytes": 77432,
+      "sha256": "c2a7486ac30e859f787b5353bc1ad5cbca0fcfba0238f1b138fb6e0249b79266",
+      "gitBlobSha1": "21c463181331406e4d05e6ed56a11a215c8fb6fd",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/DRY-NUMERIC-CONTRACT.zh-CN.md",
+      "bytes": 4549,
+      "sha256": "a3f5e319fd11aebbe711264d00975b540d7feebfa448663ecf472d409feb5be8",
+      "gitBlobSha1": "6bec502dbf34fc87f509eaa631b99ed799924788",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/EXACT-PRIOR-GEOGRAPHY.sha256",
+      "bytes": 2929,
+      "sha256": "a773e74f82ebeffa700c8ebd5c09c47a069c3de105ca5fe9596592281656820d",
+      "gitBlobSha1": "d6a6ca7687e747546fa275fa665f8c2318a480f8",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/METADATA-AIR.json",
+      "bytes": 1531,
+      "sha256": "998f5db0d32058e3e516edc817ab6c1ecac12d7bd00fdfe77bb31eb3740bbd83",
+      "gitBlobSha1": "5e0f81057d6843fd71b6e41b0f05eb03276a67b8",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/METADATA-DRY-TOOL.json",
+      "bytes": 1137,
+      "sha256": "c3dd492e712fad11356c1118b33806ca9214db0c3c87174c63ac5aff205d3bf9",
+      "gitBlobSha1": "6fad5b3e8269eb3e985137a59e9d216ed09c6ed5",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/METADATA-DRY.json",
+      "bytes": 1269,
+      "sha256": "f20f8f7465fc7b9e1d6e4e584cba15709532fac72ca385f4d5d2156469b29180",
+      "gitBlobSha1": "b5dec26ea56dd4c1ed3461c930c15b6ea2a06fca",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/METADATA-UNIFIED.json",
+      "bytes": 1168,
+      "sha256": "1bed72347a4b0095623d3045561c7f294270979dead7cb8fe439f9df8086f983",
+      "gitBlobSha1": "0798b328983a9071dd7afc3a2c9e1ada04d931d0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/ORIGINAL-PACKAGE-SHA256SUMS",
+      "bytes": 76439,
+      "sha256": "26d2aeb4e3e32469145e9e9ba4eabc2eea304ad66708ba108e8d91216b476c10",
+      "gitBlobSha1": "fc95f72b096b3778bb4ec74a93fc3912de727fe0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/OVERLAY-CLASS-SHA256.tsv",
+      "bytes": 2235,
+      "sha256": "85dec52282c16da5debda36ea0b101547626a3880d5c0346b2b8e4a80d9fdc25",
+      "gitBlobSha1": "d0879fa24c4a1a286ba6b40faa21245ed783d6a0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/OVERLAY-SOURCE-SHA256.tsv",
+      "bytes": 347,
+      "sha256": "d26dcb4632bfed4254a2d2466a31c563a323e7babd6305a9dc31692335f9335b",
+      "gitBlobSha1": "12b1a20fcd62d0c217909afeba7406ae80ecad27",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/P2-RAW-EXACT-DRY-REPLAY.tsv",
+      "bytes": 5634,
+      "sha256": "a2a36b4fdffb5d1ac084c49afa7a3aaf7d3f0f0f238d799b12086b7b0ea2950f",
+      "gitBlobSha1": "9b3be10e71f6ba91437a93e7d437a4b91dc4b00a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/P2-RAW-EXACT-REPLAY.tsv",
+      "bytes": 6507,
+      "sha256": "94a16f7206db0a09a9bd62da64ba048d0c2d1cbf735fedb5b13e3d14600853ab",
+      "gitBlobSha1": "5b3b985a2957993713262808165a8eac6a23c46d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/PRIOR-AIR-ACTUAL-EXACT-REPLAY.tsv",
+      "bytes": 58737,
+      "sha256": "b8371d1c3ca35c172297a48c1745f6ca8c358cd25512837acca849f67ca9ae63",
+      "gitBlobSha1": "1f4af87926921ee09f16ec8def41e3b20e05f607",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/PRIOR-DRY-RAW-EVIDENCE-INDEX.tsv",
+      "bytes": 24997,
+      "sha256": "c20dcd4d430300d14a962e395d822228abf4a3a935f48d80994afeaaeceae6c3",
+      "gitBlobSha1": "6f2aa0cf8d7631dfc35171dfcddcce7c3d5dd115",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/PRIOR-P3-21-RAW-EVIDENCE-INDEX.tsv",
+      "bytes": 32690,
+      "sha256": "a90f7da9348a2b0fe66a3d699cadba13d966860b9e728a91474c45d4b005fb73",
+      "gitBlobSha1": "20a5e79bf420eb486e0190c5dbfffbae940788c7",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/PRIOR-RESOURCE-TABLES.txt",
+      "bytes": 161,
+      "sha256": "a3a7c10d4db0bd625d14663f56706914b752a947bd8f7835c828b95fbd3d7735",
+      "gitBlobSha1": "a49dd2639117764f6c9be66c0c7bf72d54026b8f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/RAW-EVIDENCE-INDEX.tsv",
+      "bytes": 86345,
+      "sha256": "4bdad170cb414c79878f237ca908cf38d69f86482f180b14a8efe856eaa9abb9",
+      "gitBlobSha1": "111b39833c143e84e3941c5b2d5f6e421d3b9061",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/README-SHARED-INCREMENT.zh-CN.md",
+      "bytes": 3690,
+      "sha256": "015875d7ec55aa23cf9ba802b00d49d2afa394f5e6f19ba26ddbe03e4f703531",
+      "gitBlobSha1": "17e5a0edcf8e1ea7df09dd9f4a1badcb0f6012c7",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/REPORT-AIR.zh-CN.md",
+      "bytes": 5438,
+      "sha256": "f4a4cbb735e9d9bdd4cf8523888af3e6a50fb8963232d0a76af703c07c2b2095",
+      "gitBlobSha1": "1241e7058a363d291e2baccf1d29bf700b204fd4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/REPORT-DRY-TOOL.zh-CN.md",
+      "bytes": 2750,
+      "sha256": "17ca935ac31169afb4d7f2f9341f48207d14d1682b3cf46108d1a9a72dd4dc1c",
+      "gitBlobSha1": "fdffc3d3d46f0fe1656f74a76d48ea461b6aa9d3",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/REPORT-DRY.zh-CN.md",
+      "bytes": 4813,
+      "sha256": "f26f45fd34692f4cae0f41d7f442cc93c40770ded01da18f18132a0ccfc9f016",
+      "gitBlobSha1": "1a3d773f176f7df50ee0ce87ca7f04ecb88608b0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/REPORT-UNIFIED.zh-CN.md",
+      "bytes": 2790,
+      "sha256": "d63cff7f8ba00b619a4830f3c099257d149a282a3b762ebee1e8e4ce060e35c7",
+      "gitBlobSha1": "49381a7b417566d5e5ade1e5114ee466600da7c4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/REPRODUCE-AIR.sh",
+      "bytes": 10719,
+      "sha256": "cc57f1e487554fc13c8e33aeeb0323d97cfc0df1ffb0155d4ec273ed94ec28bb",
+      "gitBlobSha1": "ec1b55511f2929e9ba131daea4de1848db265a7b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/REPRODUCE-DRY-REGISTERED-BASE.sh",
+      "bytes": 14022,
+      "sha256": "3fa379eb5b163c0e1d5b0a5411c7b6373b0f110685ee8c924e3a952650b4db44",
+      "gitBlobSha1": "ecd71337a8c0aa31ad37cdb8fba1da0f6fcbd794",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/REPRODUCE-DRY-TOOL.sh",
+      "bytes": 2042,
+      "sha256": "91cf5d330198660319f578511650caf8a8cc8f2a0ff32331278eb4ce2ea56c92",
+      "gitBlobSha1": "4ceec3ee33a91f7a154aea6248cf8d1b93f9f03a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/REPRODUCE-DRY-UNIFIED.sh",
+      "bytes": 4141,
+      "sha256": "58809b8b1fe9add3af0ebee02e466ed9368a355fd3b8015250adac77515c53c9",
+      "gitBlobSha1": "5963e78aac21b10e15c3ab77d547cd496805d76d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/REPRODUCE-DRY.sh",
+      "bytes": 13996,
+      "sha256": "aaec48f6233439e19ee9a9857415b8be0c6d4c4c2e73267e67e7846f0f121433",
+      "gitBlobSha1": "b8e0b2372a66a67f7a937b72025221bdcee9f4eb",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/SHARE-DERIVED-EVIDENCE.tsv",
+      "bytes": 360,
+      "sha256": "ef892d2179bc18fa3e7f506d1081661e6ca83184ff930a2e03318ba5cfc6b216",
+      "gitBlobSha1": "56bf0862badde92cf9d34472e6767cd53b6723c9",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/SHARE-EVIDENCE-REFERENCES.tsv",
+      "bytes": 206015,
+      "sha256": "e47aad8a60b7dac1499d7d9df18bf440ebd5a3fc82d9443999ebdb88fae138ee",
+      "gitBlobSha1": "9f3b2ca15ab5bdc506354a20cf8a6d2178f7196b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/SHARE-EXCLUSIONS.tsv",
+      "bytes": 62832,
+      "sha256": "a525bbf22e371b3cf2afbe8900bb29288d6152c136bc6311c677ad217f8ba6a4",
+      "gitBlobSha1": "b9606751be57d608c2966e20aa7409794c6b398c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/SHARE-MANIFEST.tsv",
+      "bytes": 118043,
+      "sha256": "9da41a13e6a85bcd3712dd7a019fe75b33dcb9495cbd119a46231507f3d29091",
+      "gitBlobSha1": "7e74459fab0026e89cc1d55891d4feb0038bb3c8",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/SHARE-METADATA-FILTERS.tsv",
+      "bytes": 1484,
+      "sha256": "7475e78992e0882b73d72760ee009b513143d801e7dc43ce61440d0fd14b2677",
+      "gitBlobSha1": "cac4056dd6e69066d9cf25f936c995e0cfecaef8",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/SHARED-LINEAGE.json",
+      "bytes": 1499,
+      "sha256": "9a0d5855738a7e639088d16e3c8e1b380ed60bb9aa2a1c97160685eb9c22af85",
+      "gitBlobSha1": "8089010fe27daf013db810027fd01dc47dc4606d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/TOOL-P2-EXACT-REPLAY.tsv",
+      "bytes": 5634,
+      "sha256": "a2a36b4fdffb5d1ac084c49afa7a3aaf7d3f0f0f238d799b12086b7b0ea2950f",
+      "gitBlobSha1": "9b3be10e71f6ba91437a93e7d437a4b91dc4b00a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/TOOL-PRIOR-EXACT-REPLAY.tsv",
+      "bytes": 64216,
+      "sha256": "5a69d510eb07711beeda908be4faf69b1eeb269e221673cada11fa67dba9332f",
+      "gitBlobSha1": "dba3cfb91d868d27125c5b274366bf04ad3777ae",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/UNIFIED-DRY-VERIFICATION-CONTRACT.zh-CN.md",
+      "bytes": 5360,
+      "sha256": "5afe14690251534768bbe33af08590ca0d844e708bd4901b713f07205ee45309",
+      "gitBlobSha1": "993c32b3136e5ba90a4dd844d21faa5cc9096073",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/UNIFIED-P2-EXACT-REPLAY.tsv",
+      "bytes": 5634,
+      "sha256": "a2a36b4fdffb5d1ac084c49afa7a3aaf7d3f0f0f238d799b12086b7b0ea2950f",
+      "gitBlobSha1": "9b3be10e71f6ba91437a93e7d437a4b91dc4b00a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/UNIFIED-PRIOR-EXACT-REPLAY.tsv",
+      "bytes": 64216,
+      "sha256": "fb4b20693d0ce4686a4986c8a6b860a339f7db6595b54d25b75ea5d1bb3bb819",
+      "gitBlobSha1": "b8e024a4c9c733eacca98e4648c4a767e61779f3",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/authority/REGISTRATION.json",
+      "bytes": 795,
+      "sha256": "6331f6bb7597d40cdc25bdd045799488eb9af0bf9044d07f237926e63959b6b2",
+      "gitBlobSha1": "095fc27ce729907825e963caf27250f93bf14267",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/authority/base-source.tsv",
+      "bytes": 2297112,
+      "sha256": "cedef9496767fc4afbd93330636736ad664188dc09d1baefaa471bd87624970a",
+      "gitBlobSha1": "893e8417994c4c9ba2fb43873a9063935be60a4f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/authority/generate-registration.py",
+      "bytes": 1499,
+      "sha256": "d0a069a7af37fcd8fc9233fa2796373db542f27e21c511a9a2041a5b0068955f",
+      "gitBlobSha1": "bd801c3ce929bc8cf88f9f6b2346e8adc6e0c40b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/authority/six-source.tsv",
+      "bytes": 2487,
+      "sha256": "eec5f00225951879393495b0ecc136a6548a5e60e28c4ea5566a3fddde06bbc9",
+      "gitBlobSha1": "629a8087b994e4e7b397fbd3e276654811147e91",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/authority/three-source.tsv",
+      "bytes": 1296,
+      "sha256": "975e7783cbdbceb31660dca07ca71d60755040db89b1dcf58675743cb7e8f9cb",
+      "gitBlobSha1": "244a59125b9dd4de42e0c220a68f4c628469b65a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/candidate433-actual-classes.sha256",
+      "bytes": 44841,
+      "sha256": "6746c69b390a392b30121b2e7760fdee73b57af9735ea31334c200b23b6b2bc2",
+      "gitBlobSha1": "cc1157aecf362bfb2ee624078507c3b5787ff2aa",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/candidate437-actual-classes.sha256",
+      "bytes": 45312,
+      "sha256": "9be1f69673cd52270f6134c7a301c6d86ce737d90cc6e92bc78ae1d7d4c11213",
+      "gitBlobSha1": "4a7973e44d26a7bcc20c23ef8901374f5223c6e4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/controls/tw/core/LegacySaturationControl.java",
+      "bytes": 876,
+      "sha256": "d2c110639b77c9c19e422a50e02c13793bca17f066678b7eb7c49ce277f3a0ea",
+      "gitBlobSha1": "948e30cc89839b014c6640f0c1891adbb7cbd969",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/controls/tw/core/LegacySaturationSweep.java",
+      "bytes": 798,
+      "sha256": "c304fe84283b51266a3204394956691dfa7aca0efa9bb5876bdbea26b25b057f",
+      "gitBlobSha1": "99abebd6136af3104bff70e80e5b373c38976b90",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/controls/tw/geo/P3SameJvmIsolationGate.java",
+      "bytes": 2454,
+      "sha256": "ca4e31c7274d298007b09624f0094bd113e257904618e62c6c3d165e4f9f1d16",
+      "gitBlobSha1": "966f7d0e4756ea6167f244e5ad4d4646749871d5",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-controls/LegacyDryBoundaryRed.java",
+      "bytes": 2436,
+      "sha256": "92eb07b5bf3ea1501a8eb022959036e563b9b2e33194647d687b856177fba202",
+      "gitBlobSha1": "e050e34dbbd37410c0aeff882f56f594210188bc",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-controls/RED.stdout",
+      "bytes": 1546,
+      "sha256": "cc26fadc4f669b22e0c27b0e290fb6012bc5f95eead61e374b53b93acbd6edc9",
+      "gitBlobSha1": "97ac2db57f34883c9ae821f5c776066b1ca3b16a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-design/S2b3c2-DESIGN.zh-CN.md",
+      "bytes": 18058,
+      "sha256": "b7d948fbd7fb5574d26b8f6042a74e37d84fed1c9356ea20c7acb92cbb3bb6a3",
+      "gitBlobSha1": "84c24dc9e097a4a7dae52f9511b2d92daafc7517",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-design/SHA256SUMS",
+      "bytes": 728,
+      "sha256": "c553d43aa389e68046b78034c89f959ac87dfdc787eebf7fc78fee97aec68dda",
+      "gitBlobSha1": "72c2fec43dff3b3be08d645a862ae2246ed090e5",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-design/design-expectations/fixed-actual-position-conditional-expectations.tsv",
+      "bytes": 682696,
+      "sha256": "9f4cd09050d795cc4a366213a8f2cb68a7354d60a8d2afe5253d5d463c009324",
+      "gitBlobSha1": "087eff02dcab4c9200df661fd66daabe762392d4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-design/design-expectations/relief-scale-sensitivity.tsv",
+      "bytes": 1123,
+      "sha256": "bdeea75683fcd77692ee46d9c38730f6b4201c6af0f0d75f2e3399e971bb5e3c",
+      "gitBlobSha1": "f0bccf64fc84a2cbf9b598d3c09fae4e0dc677f0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-design/design-expectations/standard-reference-level-controls.tsv",
+      "bytes": 1498,
+      "sha256": "31e1a99792414099c2a7af91b9420410434a33a36e13f9f3e665627d4423faad",
+      "gitBlobSha1": "27078a750c4612b04051109e5fb21e48a635c91d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-design/design-oracle-opt.log",
+      "bytes": 1291,
+      "sha256": "0d50f641cab9df5b2b4edf7eca3920b6519c8f2650ac771c67f158db9e3f9815",
+      "gitBlobSha1": "36d0659656f1feabe0d1dbb5819144924296f34e",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-design/design-oracle.log",
+      "bytes": 1291,
+      "sha256": "0d50f641cab9df5b2b4edf7eca3920b6519c8f2650ac771c67f158db9e3f9815",
+      "gitBlobSha1": "36d0659656f1feabe0d1dbb5819144924296f34e",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-design/preregister_reference.py",
+      "bytes": 5213,
+      "sha256": "7470031a8d9810258171053d417b7bd43ec3cdd3d40c08a32529ee68f1ea3f6a",
+      "gitBlobSha1": "6d6dfddf56877fcccd2c91aabd1114c568dfc1da",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-negative-compile/DryCannotForgeReference.java",
+      "bytes": 191,
+      "sha256": "2d86725c5bb71f27bc94a9d22dba8a4a99618c0128e0e2c1c06b4594f6fd4017",
+      "gitBlobSha1": "c9722aed3290dde0df7b49b3d593ff0b693f6bd0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-negative-compile/DryCannotForgeResult.java",
+      "bytes": 246,
+      "sha256": "3e7476c8c46e2d5feca60bf1562249988315a174fb3efe370fc8f71d1f7e42df",
+      "gitBlobSha1": "80f50316c9d835cf8ce94d475903defabf796c74",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-negative-compile/DryRawBedNotReference.java",
+      "bytes": 337,
+      "sha256": "68fe1643dea7568e2d6b0be5945e633a87aa0ce58812613fbcd99ff8a1fddbe1",
+      "gitBlobSha1": "dbf2de7f57e3292033171d7836f2e03a864992a9",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-negative-compile/DryRawRootNotReference.java",
+      "bytes": 353,
+      "sha256": "f7c6b38e7a2f9c52efdfc4f160bfac178c305b5d9dead68b7445d838f12786f3",
+      "gitBlobSha1": "a395726a77201abe2773acbe7ac4bdc5d883218d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-negative-compile/DryReferenceNotWarmInput.java",
+      "bytes": 226,
+      "sha256": "741cb1745cdb363b4e121560109b46bdc4222d7feb136a3156cfeb07d2dcab2e",
+      "gitBlobSha1": "ac125b1f36bd5b326c6899eaf42acd4b332bf566",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-negative-compile/DryResultNotWarmInput.java",
+      "bytes": 203,
+      "sha256": "953f142c279ac99703c2acd37d3db24b63a2e6e9878bd0f9bc0757b73da3c798",
+      "gitBlobSha1": "83faa304f98b1344644053df36f6d81b4c4738ac",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-tool-controls/DrySubnormalHeightProbe.java",
+      "bytes": 3874,
+      "sha256": "0e62bb6059b34dd6754e311f09c9025a5932be3733aa970ccaeedab30d8a4d25",
+      "gitBlobSha1": "f0a3a98176e94686c4bef51aa8e6e35dc0d812eb",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-tool-controls/verify-dry-before.py",
+      "bytes": 7672,
+      "sha256": "e4d333583bde5395b4becfb076db593496e7ce1ddf5ab3ed19c9e9f35ce4a405",
+      "gitBlobSha1": "b6285c7105ab4a21a35d34023e63cecf2bde7a4c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/dry-tool-controls/verify-tool-mutations.py",
+      "bytes": 5095,
+      "sha256": "c3a38e12d3ad929bbb0e903edd3bede825aaf5b820d8716c77da65a962b8b2ff",
+      "gitBlobSha1": "a6d5fced95d9fbe03c368917742ddf794fef0b93",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/exact-air-source-lock.json",
+      "bytes": 111412,
+      "sha256": "1c3278aafc27bd2b9aebbb18b3587668767111c1f6820b5e5d89d52cb6849d43",
+      "gitBlobSha1": "ccf56cf8e489228dd6f446c6ce35e672c20b2873",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/exact-p2-source-lock.json",
+      "bytes": 109934,
+      "sha256": "690a064aa7473f293461f32767543c259d1c8731d9ceff417973b54e7fec8afe",
+      "gitBlobSha1": "7c4959f66813b769bb1cea0224d1f1ab87dbb61d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/exact-warm-source-lock.json",
+      "bytes": 109060,
+      "sha256": "787b1684876f4bf4efbe74ce1a87d9f68e89cbaf26d8943623ab6ad2d5473c7f",
+      "gitBlobSha1": "fdfe3a821a6c3bb2ccfbf2530ede5bac96c78ad9",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/exact47-source-lock.json",
+      "bytes": 107039,
+      "sha256": "e4188719a336c00c8d907d59338ed5bcd4c9664857329ed0b2235b88fab5752b",
+      "gitBlobSha1": "8d1710521e43eccbd0be1bbae9db34ce37019315",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/independent-design/ORIGINAL-SHA256SUMS",
+      "bytes": 361,
+      "sha256": "264326513c9b4d0384cb00522086fb4c9d0938e48105cfc01953f29cc7916b5f",
+      "gitBlobSha1": "aefbbb0b844883b49f7ff292c3ff50ec811ab01d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/independent-design/S2b3c1-DESIGN.zh-CN.md",
+      "bytes": 13379,
+      "sha256": "481df35481be4865a2b95b243fe8b96375ebb1ced66bbcc37e2e84fef2942e55",
+      "gitBlobSha1": "1ea95df120081d704816318d44e15f5b4e54001e",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/independent-design/planned-air-reference-scope.tsv",
+      "bytes": 38533,
+      "sha256": "17a355e6c78d142162bac1a2d0bbfdfabae522ee90d6be34deb4ae1fb50ab55f",
+      "gitBlobSha1": "7fb0bd874a75cd782d6bf9bb9bc7211a4c5405cb",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/independent-design/scope-actual-evidence.log",
+      "bytes": 2623,
+      "sha256": "87671941548b45f9d36c8560f1a87c051b59bba6b2a82adbbb67bd90354e1095",
+      "gitBlobSha1": "f063d6afecfb60d993f751fa1d964873051015f4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/independent-design/verify_scope.py",
+      "bytes": 8099,
+      "sha256": "dc5d93fd1c317d771fb59df7d11f3dcf4cbd437f4ba9e51d881a9a2e11ffc220",
+      "gitBlobSha1": "29d3a5ddece68fc5cb7d5d47bb610a104a09a205",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/independent-review-controls/CapacityBoundSweep.java",
+      "bytes": 1543,
+      "sha256": "f5f2bb9d9193756cd6c708dedea14e7935cd56dce7c57d94d9d01bc0613c1210",
+      "gitBlobSha1": "67443a5359d730baf3e2a5f74ce8dcd220ed2391",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/independent-review-controls/CapacityBoundaryAudit.java",
+      "bytes": 1693,
+      "sha256": "f22c98fc758cc0d00f8300e191cc32cbfd04be3be8c5a936cd86b90dee9e8a4f",
+      "gitBlobSha1": "56bfde695c5b362020628c0abf1c57472e6e3877",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/independent-review-controls/CodexWarmNumericAudit.java",
+      "bytes": 1614,
+      "sha256": "496592b794808812f332f0848db28d899a81374e69f8a45fbeb6ec90467b901c",
+      "gitBlobSha1": "c5a6f63727b212f43ea78c860a03a7dfa891c149",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/independent-review-controls/ENG-REVIEW.zh-CN.md",
+      "bytes": 18292,
+      "sha256": "4a968cff41f3d10def3c2d749f8b5abc93d67fa63d0660b72c1fbd982dd53fd2",
+      "gitBlobSha1": "ecc2d91ae4e080bdfcadb04c0c2749b447463fe0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/independent-review-controls/GEO-REVIEW.zh-CN.md",
+      "bytes": 13560,
+      "sha256": "835b1f09a0aa9125e9121d6b30d92e10e65e571cb9604d3cfb68cffdc1821732",
+      "gitBlobSha1": "9c154ef5e549f9de53a1eb3df8d6ced437a3dba1",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/independent-review-controls/WarmNumericEdgeGate.java",
+      "bytes": 4956,
+      "sha256": "d6fae4e473a1e2ada8c3a3847f641ddc17716fee6a37cb41491825f446e81e53",
+      "gitBlobSha1": "98cd52e44dc00ae45a10ee471b66e0263c7d27a4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/independent-review-controls/WarmPrecisionSweep.java",
+      "bytes": 2536,
+      "sha256": "0db692be2c41a3ffc59918abb969d6027e4b3dc4a0492b74aa3b3ad75cc589b3",
+      "gitBlobSha1": "c1c7497dd79d551e3bc7d4989a9e90d24a4615ae",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/make-dry-package.py",
+      "bytes": 14905,
+      "sha256": "2a19c13810022ad812d3cf45769ae765ddaf98bddc288a22aaa826df0b9e3232",
+      "gitBlobSha1": "3da66cd3da31d1ac65a5b0c9582e405d6e4f7080",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/make-dry-tool-package.py",
+      "bytes": 10668,
+      "sha256": "05f1a00da7599fc81df0af4a1b7a1571387fabebd31e1d5420ae2374596c97e5",
+      "gitBlobSha1": "9e7052c5c0944b9b2e022a30c5ae0608268e8956",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/make-unified-package.py",
+      "bytes": 11979,
+      "sha256": "b93007b161386249add05f3dc91a63f0f6a3d07df57163fd752023789f5027d9",
+      "gitBlobSha1": "e14a4fd4c40b5afcf61a230c4f733cd5900ba896",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/negative-compile/FakeAirMarineEvidence.java",
+      "bytes": 239,
+      "sha256": "c8a99f971a2b02e2fb19dbe27fb4fedadf932d49498ae88ccd32340cce81bf87",
+      "gitBlobSha1": "fe06d2b1e1c66eb0ffd58a5c2ed3ef073196e7b6",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/negative-compile/RawBedNotActualAir.java",
+      "bytes": 227,
+      "sha256": "6fec7fb8e09a4a9952c7083f1086ec2892e64e25858655a34e8e1786bae2a0ed",
+      "gitBlobSha1": "1192846c3d207f8061e576ced21b2363531e41e4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/negative-compile/RawMarineCellNotProof.java",
+      "bytes": 317,
+      "sha256": "8e1b5c88ca4fd7de33cb13eae98379518fda3488f44326ebf0939d4ed43f4dcf",
+      "gitBlobSha1": "5fff4a3e8124f925146b6b72750df2079f74014b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/oracle/REPORT.zh-CN.md",
+      "bytes": 10758,
+      "sha256": "fada03407b4437cc42fb98880456f820ad6be74c8ebebdb79e1a568e386b5556",
+      "gitBlobSha1": "57e5d4b17a8a31230f3ead0980884c93f37c1985",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/oracle/SHA256SUMS",
+      "bytes": 773,
+      "sha256": "bdaa1449d2d06cac0f4aa85535c0aeb498c62ab901b2a2c80c025a55cdb6f12a",
+      "gitBlobSha1": "88478fabc085e560020a54c7a1c093e95169193e",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/oracle/actual/46-source-lock.json",
+      "bytes": 103316,
+      "sha256": "9df2f50f29fde19f3a9910ad9ea7f5e00ce9b5cc63f00d5f3e50e896a58a0641",
+      "gitBlobSha1": "ff68c7b6ebcde9ef878f65e6915b5671ecef472a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/oracle/actual/47-source-lock.json",
+      "bytes": 107039,
+      "sha256": "e4188719a336c00c8d907d59338ed5bcd4c9664857329ed0b2235b88fab5752b",
+      "gitBlobSha1": "8d1710521e43eccbd0be1bbae9db34ce37019315",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/oracle/actual/root.tsv",
+      "bytes": 177715,
+      "sha256": "a220be333178c6b61546e77661e954640f017a391997c6af44b2adf050278de3",
+      "gitBlobSha1": "de4c5e3c06b4fdafceb52d996d8c2844add7ddbf",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/oracle/actual/thermal.tsv",
+      "bytes": 46629,
+      "sha256": "721178f8d2088789b51b9f89e39178aca614f7cbf970b6868558c6b0ddfcb2dd",
+      "gitBlobSha1": "79aeec526e286b30bd4f55f676f7690ba6ee693a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/oracle/actual/wind.tsv",
+      "bytes": 126973,
+      "sha256": "fdd37173bd319c23596b94b872cebae6b98165faa800c22c8fae4ae4b6d46e08",
+      "gitBlobSha1": "bd89070927635a47b8aece3de724bce522f06963",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/oracle/conditional_oracle.py",
+      "bytes": 7795,
+      "sha256": "435f91dee33118112ba512a6646c20c43b1914c1d6df0b6d27d251d8cff5e2f7",
+      "gitBlobSha1": "45caf8716d32bb79cccd693c98c894dde5af0044",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/oracle/feasibility-opt.log",
+      "bytes": 8596,
+      "sha256": "a107fcafc023ee71c44ca8426314db8bae9980ef98cdb5ae7d385f1e249d2a48",
+      "gitBlobSha1": "1a3142a405c8a7f5413b59a01826ee3a9156c2c0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/oracle/feasibility.log",
+      "bytes": 8596,
+      "sha256": "a107fcafc023ee71c44ca8426314db8bae9980ef98cdb5ae7d385f1e249d2a48",
+      "gitBlobSha1": "1a3142a405c8a7f5413b59a01826ee3a9156c2c0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/overlay/tw/geo/GoldMarineWindFunnelProbe.java",
+      "bytes": 22645,
+      "sha256": "1dd7224c1e22d5aa8c587e98f2ef8f264dd54985aafc4b2af1e12febcf160931",
+      "gitBlobSha1": "226f77adb9b33e028cecdcb685fe86423f88c67d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/overlay/tw/geo/GoldVaporTagProbe.java",
+      "bytes": 37016,
+      "sha256": "d0bf4731e32c0429e92cc82f7aef05fccb1cfcccdc085fa248a18c373346d28f",
+      "gitBlobSha1": "4b647f9207edbb3132c382c0983a7bed74414711",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/0913-original.tsv",
+      "bytes": 16816,
+      "sha256": "712f05c7281b920d5f61b39beeb30997f65f8ea69ee28775bc57023cd2cc1945",
+      "gitBlobSha1": "8504c4c54cc6210422659a6454e531ba6257ffcb",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/0914-original.tsv",
+      "bytes": 8048,
+      "sha256": "07c87a91c376e9125f4003a18dfa9d3651ddead351cbf926e59357f23fc43bed",
+      "gitBlobSha1": "702c26678dd02ab0bfca7654980c8e8d4acd70bb",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/A2-native.tsv",
+      "bytes": 179680,
+      "sha256": "61cc2eca3adfa3ba93bfe8a644e6d5de4c39e7ffd03fa7f5a8b6f89d1041b9fb",
+      "gitBlobSha1": "38242af2192edca8255d21df224bed61b62a2787",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/hotspot-map-native.tsv",
+      "bytes": 308924,
+      "sha256": "39b607574403aad3b48dc66dd0b03ea351b245d4ed824dd4725a7733a9c99d41",
+      "gitBlobSha1": "2ff25241edc4f274bf2e9d9ebd5b3a9445b842bd",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/hotspot-source--6139345139156314073-native.tsv",
+      "bytes": 18168,
+      "sha256": "6e09c62591edc04b79950d536e55de201ba90aa5be3633d050cde231cc3eaa0f",
+      "gitBlobSha1": "80943d917ac05545c4e379411945eaec49b8fa57",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/hotspot-source-42-native.tsv",
+      "bytes": 18295,
+      "sha256": "48dac22e5ea9668193614fee93b307a9b1462c65dae8e8accfecfac521e5f3fa",
+      "gitBlobSha1": "8e2396a956356eea9c8f575a8efb0b8950bccd31",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/hotspot-source-6542668978087074185-native.tsv",
+      "bytes": 18141,
+      "sha256": "b54a9df778f28c98444c8a84169ef02ab2273ee978e24c6bce8cdd898ac39e9e",
+      "gitBlobSha1": "f4542e9687590e3d763aceeff74117fd3a801d15",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/hotspot-static-independent.tsv",
+      "bytes": 35678,
+      "sha256": "b582ed8cd639a770d21cbec64aab56e8b4019b349ac90532416cc1453c5c996e",
+      "gitBlobSha1": "159420ac67f2a4cbe8ffbbe3096bc620d86d133d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/hotspot-v3-actual.log",
+      "bytes": 33370,
+      "sha256": "9d66cb4f480dbb8d3a27eab722d7e73bae1c93fdf40aed8a9c0e61cdb79a4ea0",
+      "gitBlobSha1": "d7b9ae39a9f02cd042c748638f2a036cc3b524be",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/hotspot-window-independent.tsv",
+      "bytes": 54642,
+      "sha256": "9b9495c7bd44f9e0de51bc6b48a7b4a8440c2e09aecdaba6b09d9220eb621998",
+      "gitBlobSha1": "2917e0a9864cb152f3587c09815dae11df67952b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/late-crust-native-217.tsv",
+      "bytes": 141090,
+      "sha256": "3bd4b53812badfa6cdcb22b80677cfa6959e2acdd63e43716ab841292543cda5",
+      "gitBlobSha1": "c759d7debba16c4173ea7e7eccbed0a9cecd88dd",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/late-crust-native-extra27.tsv",
+      "bytes": 16746,
+      "sha256": "f6217a3ad6db50a7ad962ae1d27e5134aa3538d18133fc66b7e2bac3f23aa7e3",
+      "gitBlobSha1": "839fbbc4fd420eba70b153c1a66c594f254372d0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/late-novel-native.tsv",
+      "bytes": 68837,
+      "sha256": "1446834a3327f1455f417e552ce0032913989f6e625315f88f4fdafecd15a6c7",
+      "gitBlobSha1": "1c55054e4cc952fa67079885b8c1008a027998af",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/macro-grid-native.tsv",
+      "bytes": 64882,
+      "sha256": "3daded098440d248f63e0d6066ed67da9e96b8b4eeae49196f7b92c7b4ded021",
+      "gitBlobSha1": "d044cc2ddabcbba6dc304e592e8541705385a410",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/planetary-native.tsv",
+      "bytes": 437591,
+      "sha256": "0409ba73aa7148961684fa0a2d4654da1daba5881776f267197eb3a4d143b9de",
+      "gitBlobSha1": "449fc2c1fcb5e4d0775faed632407380b8eac225",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/rossby-native.tsv",
+      "bytes": 131086,
+      "sha256": "119fef56c470501fc0f16c08f404610e19b57ca6eb3d1907c4ee7cf9c7387696",
+      "gitBlobSha1": "b86d54261a48a90e0496dd58cc59a9b62c7c095e",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/s1a-42-volcano-native.tsv",
+      "bytes": 308924,
+      "sha256": "39b607574403aad3b48dc66dd0b03ea351b245d4ed824dd4725a7733a9c99d41",
+      "gitBlobSha1": "2ff25241edc4f274bf2e9d9ebd5b3a9445b842bd",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/s1a-gold-mountain-native.tsv",
+      "bytes": 392703,
+      "sha256": "59daf3d35563d2f0d4a30e387236d17cb372344caca50def330b7b0d0b5939ac",
+      "gitBlobSha1": "f2ce0343fb387380f0ea99c4569e185848231149",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/s1a-independent-32-v5.tsv",
+      "bytes": 102609,
+      "sha256": "a69e0c20ab97d2ba0c605a717458d25a548ff31824101c2e5fb606643a3e30b9",
+      "gitBlobSha1": "15aa1c185e8e8c10f08f4b3759f15244b08170a0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/s1a-isolated-final-gate.log",
+      "bytes": 1331,
+      "sha256": "146985da3d372a2192a39b372fab2ff9f6803fa2a246336e6e482bfa727a039e",
+      "gitBlobSha1": "a446d1bca914201a9ddde3d2564b6659d55dded8",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/s1a-lowland-32-v5.tsv",
+      "bytes": 94428,
+      "sha256": "ce6c9568dddace70a0b76339b14ce60221b579c70f3bd5aa68cb6353e522bc2f",
+      "gitBlobSha1": "5dc76584e2277cb29ce4298bf38273cca90c82b5",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/s1a-prior-not-bed.java",
+      "bytes": 383,
+      "sha256": "6ef36047c29c79cac7c8f71446f5488ee362ff7096c322dd7777a2f651302b18",
+      "gitBlobSha1": "1b5c00a33ab9d0baa14009333e8c7521cd412cfb",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/s1b1-42-crossing64-p1.tsv",
+      "bytes": 343945,
+      "sha256": "ce92008aa2a6bb0609c3fef8983a53f1b67aa3d7fdc2c79d4a022248e4039e7d",
+      "gitBlobSha1": "456bf8d969a030e9a2f244ab7e050d568de1e76b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/s1b1-gold-center64-p1.tsv",
+      "bytes": 398030,
+      "sha256": "856b60e2d5a3679b0e2e99696118422d5e2a76b5be219b0f89a0d80168734017",
+      "gitBlobSha1": "938f83529b7fd83122d95db7392600be972d4da5",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/s1b1-gold-expanded65-p32.tsv",
+      "bytes": 439162,
+      "sha256": "8028f268e0f0490e82d971f3f71895e9fccc1106f00cc4121e6f45703c2329a3",
+      "gitBlobSha1": "d4b0cff0c95c2778c9fdaeda7822cb2b7863b2fa",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/s1b1-h0-not-prior.java",
+      "bytes": 397,
+      "sha256": "49ccbd795261c5556badfb400300b1dd139292940b0b2d41494f31036bb70f01",
+      "gitBlobSha1": "57379702ccc8c27c1bf670331f88c6543342da52",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/s1b1-isolated-h0-gate.log",
+      "bytes": 3005,
+      "sha256": "2d2486c10470c12d889dea9efe1d9f2114a0026da20ab01b8b7984e4437b8b82",
+      "gitBlobSha1": "83a0a46700a875fb3cf3538a1beff4af334e9d41",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/s2b2d-gold-root-native.tsv",
+      "bytes": 127006,
+      "sha256": "682167f605398dac510e79a945ac97a5ac381f31497f1ddbf0b6f52463c8be87",
+      "gitBlobSha1": "9bf732138beaadda7d2be78af9e031e6a9a12f97",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/s2b2e-gold-prior-overlap.tsv",
+      "bytes": 10906,
+      "sha256": "193628dddf1e6aff0aeae47b1e30cc28619747c224f585957f10e262d6c6fe57",
+      "gitBlobSha1": "239e087ab42516b3d30a30d94814fc6019ec16da",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/stage-combo-native.tsv",
+      "bytes": 19012,
+      "sha256": "787161f52a918dd23f33d6503d877347ee4b53ad5005ad9dc64285a435409081",
+      "gitBlobSha1": "cca5170732a9c1eed97b4a243859274de665201d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/v4-independent-hotspot.log",
+      "bytes": 113,
+      "sha256": "e54229ee4ea142b4a72e24d005591e640934fe3c7bfb107c0505e3b65b8fa5fb",
+      "gitBlobSha1": "cec3210e0eb7edbfeaabe7acd8b618ebfbb84ba6",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/v4-late-crust.log",
+      "bytes": 150,
+      "sha256": "04161aad91f752965256e7f7173226611f5612c8b95a188f461ac19abdbc0248",
+      "gitBlobSha1": "07c4cf080990039cd31526f25d5e2d78f20de3e7",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/v4-late-novel.log",
+      "bytes": 105,
+      "sha256": "2c60ae1e3b0d4a1eec553f3501519e7a2386bf76719d79cc411a93358f142d0a",
+      "gitBlobSha1": "a494877734ee39516eeb7c934fce862c9bb85569",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/v4-memo-graph.log",
+      "bytes": 1537,
+      "sha256": "8205e11cdf93787341da9b7577431705c33d08e8257c7d8246fee5b84adb6da1",
+      "gitBlobSha1": "1cd334d54acd281f89f7f81478eea68eb19e6da9",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/v4-volcanic-memo.log",
+      "bytes": 96,
+      "sha256": "4285011287e1807aaf2cc50197df142259c0ba1d1c2a298c7e136dbb72032eaa",
+      "gitBlobSha1": "3d56d7d287e1924ca07bea35818a5d937da83045",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/v4-volcanic-window.log",
+      "bytes": 136,
+      "sha256": "1530562b68f9bacb99f218494c8f5fdf3f25ceaebff7fd06f3c2df39c0790740",
+      "gitBlobSha1": "aa475612f20bab57803f8847ce6a19be2c05442e",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/v4-window-lifecycle.log",
+      "bytes": 4720,
+      "sha256": "3535bb7cad051ec5aff689355bef0e5390dcec6f39cde8547a98ba35ea3b0803",
+      "gitBlobSha1": "21d1524b43c3b5e3e30b619a906e8f20bd585d6a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/v4-window-residency.log",
+      "bytes": 1333,
+      "sha256": "168e3d25db943e5b9b1275a2dfcbb7220caa1af1b6f01818f2575c6aa122d94e",
+      "gitBlobSha1": "dd0e94d00e05ff50a29d38e02a010f47c2407e0f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/volcanic-arc-ring-native.tsv",
+      "bytes": 19290,
+      "sha256": "e03a2cc371650a7043a2fe37c2bd17ce1967d980a2190b29f346325115906f93",
+      "gitBlobSha1": "0af0d54984cc69b60e7b1b2781c83a0a916d3cc8",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/volcanic-macro-novel-native.tsv",
+      "bytes": 18736,
+      "sha256": "b96979b09d4f2d4c1e13e78e3250d0c4719eab9c69a98fe7e502da5fd4c8c0e2",
+      "gitBlobSha1": "65a0dda220bc1cf8047d40f1f2f840e1d186d1f4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/volcanic-sources-native.log",
+      "bytes": 58171,
+      "sha256": "2e8dd952d602889267e2ff1f1ed5d8a9104c6941f2064dd765ba52e6a70046ee",
+      "gitBlobSha1": "118e7a1b9f31a2aeb98f10d659a2b67d6bf1e80e",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/volcanic-visible-native.tsv",
+      "bytes": 13043,
+      "sha256": "f44728ccd784f73bd72975a3058824bce3dd8dce64424fd1c2d7089cf8516ba4",
+      "gitBlobSha1": "fec9e27d2228a9d27994f6d787a1870e00827354",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/fixtures/wind-native.tsv",
+      "bytes": 60482,
+      "sha256": "a64f1b56672a36799c058a819b9187b52508ca2cf34501c463dfa148215adf15",
+      "gitBlobSha1": "684b77235f6b66c0da08cfdbbccf7991b8c502f6",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/research_entry.py",
+      "bytes": 40369,
+      "sha256": "049961c5a0680dff1ed80ece335252ef5aaf2f11c1ce2c43049f5a0ffc660b83",
+      "gitBlobSha1": "dd354e0beb64233d5376b05e1b6646b28a98cfdf",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/source-lock.json",
+      "bytes": 112778,
+      "sha256": "9ca421c362d6338808a4027f5c2d6d6c0b12893788c51e64c77b7ec4e3ef8e6f",
+      "gitBlobSha1": "6915c4f3e4cd99cf83846d23f6075bea092318ab",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/core/WorldKey.java",
+      "bytes": 422,
+      "sha256": "6da83ae470980ad95592f4bc565f756e7d80b76ab8109ab723f17ec78bb27330",
+      "gitBlobSha1": "eb9197c7632e2aced6394cd900edc579cef095b3",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/core/ZonalForcing.java",
+      "bytes": 13206,
+      "sha256": "09826d0d8c54d8d53e134ec2d61f28544589018ed44c3f4ddd71105765bd5bb6",
+      "gitBlobSha1": "a808bd47bb4cdf3b23bde315b10aee22f0970001",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/ContinentalField.java",
+      "bytes": 9312,
+      "sha256": "77bbd83112af6222293c37d4ab68a10c825d986dd5b21f26879ceccdfe726810",
+      "gitBlobSha1": "50ae7c889c0c686ecd6003c7d51daa878904d4a1",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/CrustBackground.java",
+      "bytes": 11153,
+      "sha256": "83838493c5b13a7824fe606b857aaa77424864b480252e2ffe59c492edae07ff",
+      "gitBlobSha1": "ee63f93ffa6b206c2ff64c62bc5ed1056d74767c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/ElevationSources.java",
+      "bytes": 1615,
+      "sha256": "413c41260a8ed37a898345b182698dab22d5d6b8c7392dd3dce9eabf6d3db400",
+      "gitBlobSha1": "36f12f9d80ec645993117a26f5111d783a1517bd",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/HotspotSource.java",
+      "bytes": 11405,
+      "sha256": "2d6230897a9f11f7e8997a9c418fe51c013aa5564e38d982683b65e8f9ee1aff",
+      "gitBlobSha1": "3d1ceaa85ae1c8804409bbb483c21a8e959873da",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/HotspotThermal.java",
+      "bytes": 2236,
+      "sha256": "07022e3ce6c56d2e2c180e6c6a9b2b3b827166eb9c8862ec723c7cdd886dd88f",
+      "gitBlobSha1": "6e58db311e56feef2fb4da7f9b6600093662dbef",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/IsostaticBase.java",
+      "bytes": 10866,
+      "sha256": "6ad8be5de7151246c36d247947b142ce6c586d3c6b8a6749c62566d47cf24ef6",
+      "gitBlobSha1": "89dc58af07bea180985f2add23e7b11adc0cd742",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/LateCrust.java",
+      "bytes": 7163,
+      "sha256": "7a693c10b28fdad920644d7d252b8da012982367bc943015a94e9f0c41a85954",
+      "gitBlobSha1": "89de73149c6f012a73b6802421d43d9e477219b6",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/LegacySuture.java",
+      "bytes": 894,
+      "sha256": "db6630f1d53d91a80ce1e432cedb86fb0a2e6eb119036cb6837568d908bc47fc",
+      "gitBlobSha1": "a7f9b24c9881999ff474f12934dc35e5dc164cbb",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/MacroGrid4.java",
+      "bytes": 9181,
+      "sha256": "54984686be433012fd92a624645f1a2984f81490512d3e4dc41ba8eedcc570c5",
+      "gitBlobSha1": "1309785c8c285caf52a1da216416ff2175423e6f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/MacroHeight.java",
+      "bytes": 3924,
+      "sha256": "cf8c1f9d702f12c5f2a4e5cd79526ca929eec4eea529e22170a6da5e506e7429",
+      "gitBlobSha1": "19354b6533343053909a7cb2998a5c98b412a7d9",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/MarinePotential.java",
+      "bytes": 23188,
+      "sha256": "c0a31f2d1fbb8411d0cdc4ba89340a5efebf8aef9078c1328de15fee21f931ff",
+      "gitBlobSha1": "7c2e6d08b049a7dedc161298bed92034f1ea842c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/NonVolcanicMacro.java",
+      "bytes": 11126,
+      "sha256": "e91ff1e13262455cce8243effb8c9c093aab776225cfd0630e4843c3e29e6e4d",
+      "gitBlobSha1": "0aaa374201ac6dcf94eca6df67764f8ef5e9fba4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/OceanLip.java",
+      "bytes": 7486,
+      "sha256": "02c719477aa553c52145566b3cbc096cff891fe13c1fce2badaf657c6869d915",
+      "gitBlobSha1": "2c013c66fe81aba49bb1582f42954551636d0d3d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/PairCrust.java",
+      "bytes": 57243,
+      "sha256": "d37bcda4399e6c1bd2db8e5372ad0d13aa0ce610800fc8ddf3a004aed24ce8c2",
+      "gitBlobSha1": "3f7935877cc9c1f2c9b02c464a5e99e7889a8ee2",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/PairTracking.java",
+      "bytes": 3127,
+      "sha256": "cd3b2d360570ea5f72b66ef0b66de426d7e0f278c66c930a8834d55decbf498e",
+      "gitBlobSha1": "d4df02019b1ccfe4f7d1ba0b837e1432d2a5a78f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/PlateGeometry.java",
+      "bytes": 30732,
+      "sha256": "0633fbbabc90dec0a4bd13fb4afc279ec450209d8e5b9d0b08693fb67abf58ed",
+      "gitBlobSha1": "be846956bff2ffe138c4d468794decee01c44048",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/PlateMotion.java",
+      "bytes": 5187,
+      "sha256": "cc4df0d5f70f4688b618006ebf3e95f5b1d028e180061279900b877b5ea2f4b7",
+      "gitBlobSha1": "de459548f11ad97ead7ba8bfe48d583ebba2a600",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/RidgeAge.java",
+      "bytes": 9132,
+      "sha256": "443b9d33f7240d53650b040437f26ee4bbeb3cb53ffa8c136b2f3f0d2ae48529",
+      "gitBlobSha1": "215a2c6f2077da185c404e96a473955f97f0b93c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/SedimentBase.java",
+      "bytes": 4291,
+      "sha256": "e7a2eec8bcdb3880add9ade3137451bddc14232cb1d07a7cdea5068955cccbca",
+      "gitBlobSha1": "5b7171cbc710c2f85d2cfddb6e8747054e972f00",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/TectonicContext.java",
+      "bytes": 30101,
+      "sha256": "f3778d8a9e99f0693dc1d757282f687330f15b01fdea5341d2060d707d3bdbce",
+      "gitBlobSha1": "3f3fd5ab3b9e4828a530f23467ad960f5ae5ace0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/VolcanicCore.java",
+      "bytes": 4640,
+      "sha256": "7cbe9936529aa9b4fea15ff7cca6e34fb663bc33a4ebb9b1e265f4f5c4566624",
+      "gitBlobSha1": "30f796f34193e62f488c0fee3ac2f7a1623b18da",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/VolcanicMemo.java",
+      "bytes": 4193,
+      "sha256": "103a074dcc4d7c84218843ee66f946d1685edde0b5e8cb96731d369f05f34f97",
+      "gitBlobSha1": "ee374182fd67ff88fd083c9f11f1147314e7c039",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/VolcanicRelief.java",
+      "bytes": 21781,
+      "sha256": "07b996502442b44ec5c6ada1cc5e7d14c3d19292b0ddd23b871b4eaf410c842c",
+      "gitBlobSha1": "f9f90ff5cfd827ccc2fd0a10dd8d777b36064270",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/VolcanicSources.java",
+      "bytes": 7689,
+      "sha256": "76589db4ed3234f74b6901f0318a59a9921c7d21c16029c19b04a4001e5accad",
+      "gitBlobSha1": "4ae9ecb91d3330b8e493901f12a5f6d7202afeb5",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/geo/VolcanoBounds.java",
+      "bytes": 4090,
+      "sha256": "f5d03cc1b67bd089f5a74c56d2d5ba752bcc67ce42356d8af854fc4b458a14a0",
+      "gitBlobSha1": "cf28cc6d694dc9b65b681458e5a977d8eec728c7",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/hydro/BasinStorage.java",
+      "bytes": 19994,
+      "sha256": "b488c5d485c303f3ade5ee44565f2639b578826727c1503b0d2fc2ace67e1afe",
+      "gitBlobSha1": "725da1b9cefd7328e64865a5f4587dc76a576a08",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/hydro/SurfaceDrainage.java",
+      "bytes": 14482,
+      "sha256": "4ba995513bce5046e561476dc4092f09e76cdc0edc50f3b282820dfd75a322b4",
+      "gitBlobSha1": "a8641e7a8e7e6a347398024453e99e4a344155d0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/land/CheckpointCodec.java",
+      "bytes": 7001,
+      "sha256": "689ff9845add69896b384515652eb79101fb3c73267df2ac4798b994ecb56002",
+      "gitBlobSha1": "3f9ef64faf3c33b203e49c9492b1e04b0a2f82e8",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/land/CheckpointStore.java",
+      "bytes": 11017,
+      "sha256": "220dbe34053a6bf72839764a8b7e29501a2cc72e47c08a421ff6ec74b39834d1",
+      "gitBlobSha1": "fe376e461050212a6ecbee9600ad3b3dacff2707",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/land/EpochSettlement.java",
+      "bytes": 9601,
+      "sha256": "06cdca28163b8ced4abb608f011c01d1129fbce679ad10ecbd1a52d2f839f5af",
+      "gitBlobSha1": "46ceab163c314e788d80ad6704ec8ec8a355b6bc",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/land/FaceTopology.java",
+      "bytes": 8234,
+      "sha256": "68f7aeb61835008a1963e4087f2193203b176430d63d47e607d3eacb21de2935",
+      "gitBlobSha1": "1e7b04c6cdbc2dd46a4bbb50e84c08734b0de852",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/land/LandResidual.java",
+      "bytes": 38685,
+      "sha256": "c23f2f9d41f0a1d9a5c60c853b0dec400a15adc92997254a5b85b0ce8bf7f0f5",
+      "gitBlobSha1": "94d1cfe323757d736d526cb369e166e04fea3324",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/surface/InitialSurfaceH0.java",
+      "bytes": 8800,
+      "sha256": "0de8a9eab60a4dd04b029f8d0336df41b7ed72ca985972f1b6f1275b644497eb",
+      "gitBlobSha1": "5858319c47f8e679b76f8eeaa6dfa3ac3a46662a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/core/tw/surface/SurfaceContract.java",
+      "bytes": 10957,
+      "sha256": "1aa8a81d4c12b44f3a9f09d6d6a0750c55225907f433d2369d1b5426fdc7fcb3",
+      "gitBlobSha1": "53b4ba7f745ae059faaa7d02794355d5fcd37777",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/research/tw/climate/ConditionalDryReferenceAtmosphere.java",
+      "bytes": 5499,
+      "sha256": "4542c069e0606447c43d3bcd42f2be9638810c37279ec3adc595197ed4f869f5",
+      "gitBlobSha1": "01db1ce924f7f4ff8cb51003c182d8347de1671d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/research/tw/climate/RossbyBackground.java",
+      "bytes": 3119,
+      "sha256": "6d44fca5990debd119ac66016136fd8dce7826e9fc18e044d08be9e2a2c1b653",
+      "gitBlobSha1": "3ba9d9ef9dce2c559c3aa29ea732b68d6c7b6892",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/research/tw/climate/SeasonalWind.java",
+      "bytes": 3962,
+      "sha256": "97205c18614bab48a24d2bd16be6974039e9c9b32204b6764303ae177bfc3be2",
+      "gitBlobSha1": "c6de76a6850d549b5198906f48b585c8b51de242",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/research/tw/core/WarmSaturationCapacity.java",
+      "bytes": 7411,
+      "sha256": "eeafcd4c1d7595fb538d9b481b08925a3f4b689e7dc3c6679b0ac985ef556785",
+      "gitBlobSha1": "0ad9399a1a9fd1d261d967d577080ee4529017dc",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/research/tw/geo/AirReferenceScope.java",
+      "bytes": 12869,
+      "sha256": "0dd6ada8cd1bb1fd0f4a772ffff9e74c719f026c34445cabcb37e760b84f7b51",
+      "gitBlobSha1": "509e14246d1f97c02eb761cf6a02790ddffce43d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/research/tw/geo/BudgetA2Consumer.java",
+      "bytes": 5342,
+      "sha256": "4ca06e8091bc93f20a7f2b585c45d60ed246c4441673e8725cd72e94e4af5a54",
+      "gitBlobSha1": "2743245167b173c92f688e82f09c6476bf7755fe",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/research/tw/geo/ChunkSupportBudget.java",
+      "bytes": 17937,
+      "sha256": "a4e6b8a2608e58d1aca3189cbd4a664687e239bef2d8e07840b28221f9d3e892",
+      "gitBlobSha1": "1c4bbf16fbf7368852795f117b046af0e17c41ea",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/research/tw/geo/ClimateTerrainSupport.java",
+      "bytes": 4800,
+      "sha256": "567565a6161881ee34680470f49b4987cc05561e0c14b53d4afec10c070e4830",
+      "gitBlobSha1": "605fe68bad3789fc4695331a6d42894e17ba208b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/research/tw/geo/PlanetaryBlend.java",
+      "bytes": 2116,
+      "sha256": "06f5f258b6adb32043ad48c5eeba2f2ef93e89eeb4a956cd76186dfaaab877f6",
+      "gitBlobSha1": "ee3643d793216604711e636043cc76ca2e88bd67",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/research/tw/geo/StageCombo115.java",
+      "bytes": 11830,
+      "sha256": "342426b1a132eefbe2ffce91499640836fcfaaf99c3c486123671d3792e12425",
+      "gitBlobSha1": "3e6e47409d9697ac3273399d6c12ed0a158ee093",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/WorldKeyContract.java",
+      "bytes": 2056,
+      "sha256": "9c7374ae5c1adf59dd9d7f7c89bbfb27cac5797e1f1983ba410d2505f215714a",
+      "gitBlobSha1": "864c28758e51ac92d9869783e643a041b4865e6f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/climate/DryReferenceActualGate.java",
+      "bytes": 17127,
+      "sha256": "bee7abfdec71fc684a3cf2734401a6690feb5b50fd11fb6e4cfb2c78b619730a",
+      "gitBlobSha1": "93393f5699fc9302a28fbac94426c592966844b7",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/climate/RossbyActualGate.java",
+      "bytes": 4078,
+      "sha256": "1a432fa1774bc46764f260116abec1ab55eaefd83b00ceffe277178149b9bd8c",
+      "gitBlobSha1": "01debf1bfd3f4edb88f3db9b63563fd033a2e469",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/climate/WindActualGate.java",
+      "bytes": 4229,
+      "sha256": "e172e319ca4f10975b96074df381566040d31bbad5663fd3c6433d50020455d4",
+      "gitBlobSha1": "f896f3c1a272a14cf035337464f70c1ad46ad8a7",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/core/LocalThermalTermsProbe.java",
+      "bytes": 3624,
+      "sha256": "015cbda6cab509a2f3d7664d8400de3ec75811f2f41e825913570608e02266d7",
+      "gitBlobSha1": "9b035a92a4dcb8180ea4730209b836c7d1f9f256",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/core/WarmPrecisionBoundaryGate.java",
+      "bytes": 5548,
+      "sha256": "b51d40face867e2a75a02ba009b37a6e2ac7b333df13a11409b5bffdaa48b508",
+      "gitBlobSha1": "d0ceeb6a063a44432c9b7624d74cab1550f3f939",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/core/WarmSaturationCapacityGate.java",
+      "bytes": 8061,
+      "sha256": "4d56ea3499fb13171ed9b680d82c44dd764bc08d4843d13da345f27c94bbe4d6",
+      "gitBlobSha1": "171135ea8ab2241ba5610597a41b4f824f0345e7",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/AirReferenceActualGate.java",
+      "bytes": 18404,
+      "sha256": "33a183ac30c241fbb39249749f4a8693a06db80994bcf0a4b3ea66adaf2d3845",
+      "gitBlobSha1": "2847f42aaa1f6a55368d3fcb16931eefcb0996c3",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/BudgetExperiment114.java",
+      "bytes": 7507,
+      "sha256": "4b55330b38f201d1af8db786f3ff769b00212bb3ffedbd819b5e0f889fef3e47",
+      "gitBlobSha1": "fdea3e5c2dd730858a0df3224454501dc4c8cb5b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/ClimateSupportActualGate.java",
+      "bytes": 5821,
+      "sha256": "ca9a313a680e13c7c16b10ccc62b493d2219778625d425113cc6772318431c02",
+      "gitBlobSha1": "6f1728283b74f9f5917e8c2a80567cd3522c1ee6",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/CoastalSupportAuthorityGate.java",
+      "bytes": 6326,
+      "sha256": "e68ae3dd6fbfa2cb1be2f8e4070f15e8686bbd9dddce05d1748a6f4c839fd44a",
+      "gitBlobSha1": "ef71f527265b25de2b23a232a05d87b01b592564",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/FullMacroRawGate.java",
+      "bytes": 3206,
+      "sha256": "1c7c3c5d5123671d4edee865bba81a0b167d60580498d5ec0be4aadcb054a7e2",
+      "gitBlobSha1": "283ed9842150a12f7e7f14de1df182c8d9f84e7a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/GoldMarineWindFunnelProbe.java",
+      "bytes": 19269,
+      "sha256": "2529bbb950b1c3239e46c3bf24514c245f7040be4aab41862656445ee24c791c",
+      "gitBlobSha1": "70c745aad210c2a7c2708ec6a8321bcd13c2a51b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/H0ClimateSupportProbe.java",
+      "bytes": 32865,
+      "sha256": "bea20ac28b374ae1febf35b896c708294f187687b252364cc6ab59803c8090fc",
+      "gitBlobSha1": "072a28f56eb68c3444fbd1c9a49b6c24d04fa358",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/HotspotSupportActualGate.java",
+      "bytes": 7101,
+      "sha256": "ce6b05b71ecff5e111caca3c4013b03f025eef5d1cc8bb7a07a4b5aa1ad954a2",
+      "gitBlobSha1": "bdf3b2973443eee181b6dabb5fc79bfc9a1c816f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/HotspotSupportLawGate.java",
+      "bytes": 4912,
+      "sha256": "e1c1e1fd0d1f7e81e95e4d6e5d86424038843f906cdb909078b1050fff800919",
+      "gitBlobSha1": "81952d9433b30b651755782b557f206bbb1a748a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/HotspotWindowLifecycleGate.java",
+      "bytes": 11068,
+      "sha256": "fa47218d13d3dd5602ab3e562d069caf559a05be26e18ab9be9f25d6cde128e3",
+      "gitBlobSha1": "a8e5c616a5517f1ce1dfbdd66f13487445cdd540",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/IndependentHotspotGate.java",
+      "bytes": 4526,
+      "sha256": "dce7666ca8511548eb7530a0136cf18f943711859379d3623e37fda1419b31ca",
+      "gitBlobSha1": "6115d4607540d68fcc7bbb4bdafae816630c7d69",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/LateCrustGate.java",
+      "bytes": 9351,
+      "sha256": "af12d9df18b1d4b186471a83b80acffd99c34612a74e19472044e1176a79ffe9",
+      "gitBlobSha1": "bd89869ec7f8ee85be1f5d3cd5afffaab2e37923",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/LateWindowResidencyGate.java",
+      "bytes": 4165,
+      "sha256": "c3fb9d710b38309ccbf3652e3c7150ad16da53a2e2813bbb1b270b616bee4a69",
+      "gitBlobSha1": "7367a2c95cea54fede991b4e848b983cb4189ee6",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/MacroGridGate.java",
+      "bytes": 2944,
+      "sha256": "4dc90e22c25a6555d6afccb8b5ff12eb8f0750996d22dae73237f6e9fc7dbdd5",
+      "gitBlobSha1": "f26b447c109de6d1cd08a654aad67b47472c35ef",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/MacroInputGate.java",
+      "bytes": 1292,
+      "sha256": "c46a4995e53358f7211cf50c2016e6cfd8fbbc92530d4cc40afb87d59e51c269",
+      "gitBlobSha1": "5744681b1619952b26d25ff764f36afc18b42c8d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/MacroOwnerActualGate.java",
+      "bytes": 9415,
+      "sha256": "20ee29ab45b3b5436d4190220e8cd425c3833b7eb30d1f482fcbcb13d9e44529",
+      "gitBlobSha1": "63414e013c943cf36f9e72c633a8f712ecf5f6c3",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/MarineBasinGeologyProbe.java",
+      "bytes": 18412,
+      "sha256": "93812a3d68b587efb960237182ecad6f803687a96f26f9ffc65ee9c48e223657",
+      "gitBlobSha1": "edddfe99a78d24c971eb2a8654505743675559f4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/MarineDatumTranslationGate.java",
+      "bytes": 17649,
+      "sha256": "d10a695ef38e873bdddda41cfdea44c2346cb3162cf6c15a8bb6a4f376acf942",
+      "gitBlobSha1": "1b72cb5b9bf884438b7dd5a8edd577e0b9533174",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/MarinePartitionRiskGate.java",
+      "bytes": 22291,
+      "sha256": "bd486db74234787f890e0936c490cc7cd068e0fe8170b52090d9bb1ca5ce5410",
+      "gitBlobSha1": "0a352414f8124cf0fdfa57e245e8f44ee2ef333d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/MarinePotentialGate.java",
+      "bytes": 26185,
+      "sha256": "800473958a3e079d11725ca997a05778397ceb4a286da66fa374da2be6237b51",
+      "gitBlobSha1": "b5a745d258012823387654f8b7cd62a1fa4dea66",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/MemoGraphResidencyGate.java",
+      "bytes": 4308,
+      "sha256": "ea4e243a5b275879b337ceb0e0dc09486c5afb943c582b0f3f8ae1037089f6e6",
+      "gitBlobSha1": "1a2daf2247e8ed9c790d614b95c44c02f2d5af1f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/NovelLateGate.java",
+      "bytes": 5525,
+      "sha256": "1d0e5bf54a2950f15dabea432f76e6bb97310b638dc55e1c4c32095d61050ce5",
+      "gitBlobSha1": "5d91cd73961a2ade70222876840f485e8131a9fc",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/NumericReceiptFixture.java",
+      "bytes": 1017,
+      "sha256": "6c44665e274a18999ccd40fdf1fa6cc62258333261ce0314b0c4f037675f82f4",
+      "gitBlobSha1": "f2b4d4ac57b5f5987605d77f34e99f74980a20e5",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/ParentProvenanceActualGate.java",
+      "bytes": 8830,
+      "sha256": "6ac8c8e885c27096da00b95f3e730c7bdba5fe23fb08c35a6507eee6ac9cd7dc",
+      "gitBlobSha1": "13aa23af2a18f2b6ecfd03a662195338069b9698",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/ParentSwapOracle.java",
+      "bytes": 1069,
+      "sha256": "4cdd47ef6521df5a44724973c0b337bd2c2853c98e40c2706e403a1d88acced9",
+      "gitBlobSha1": "96505d75cf76d41e2826f29ff346118eef59d301",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/PlanetaryHaloActualGate.java",
+      "bytes": 7268,
+      "sha256": "31bd00b7db148e5a58ec9868e4f730a656a8e90cec3f27f860c90f2202f64a29",
+      "gitBlobSha1": "6c6aa0095d0e416dca23e600f673fa76028a4f2e",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/PlanetaryReceiptPhysicalDomainGate.java",
+      "bytes": 5508,
+      "sha256": "41e772d01f52ea35555d4b7379d357f0068d4dc32977eefa9e623f4a4711a104",
+      "gitBlobSha1": "a3a1affc83251f451b7f2c10aa7fbbd67ab472c0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/ReceiptHeightDomainCumulativeGate.java",
+      "bytes": 4090,
+      "sha256": "7f1b3e1fd02e1829c3cc1de2a748efbeb94f95e9801c1507d51a6bbf7706c074",
+      "gitBlobSha1": "1f5186ae3c62226009bd48765f68734e76b6a6ef",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/ReceiptLandFractionActualGate.java",
+      "bytes": 4528,
+      "sha256": "37f0472a1227c6cfe00d9686205014ddcf1aaa69637bafe825ec0c367a493a1c",
+      "gitBlobSha1": "49d6679c2b0db533abb0de23d872ec56d52a23a3",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/ReceiptSealActualGate.java",
+      "bytes": 6336,
+      "sha256": "414e5c86bc4f4b3004243043fe215f454a2826769f26b65c8300b4359a93d89f",
+      "gitBlobSha1": "7d405e733b71e7f7a68c9742daf9d6c2dea9d797",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/StageCallbackCloseActualGate.java",
+      "bytes": 2681,
+      "sha256": "f3bc2e7b3d704556a7e0c3353e5e48589a2273d7f95993afcae3ed28f6b18c28",
+      "gitBlobSha1": "d68c8062f30205042f989c616574ce096bdeae17",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/StageOwnerScopeActualGate.java",
+      "bytes": 5388,
+      "sha256": "1c1d736bc1e90dd80092ed12c21a4d22497b446d5e1cd2320e5c258d9c362c6c",
+      "gitBlobSha1": "7b07fb29d4621470d4d9033522f5192ef65ada47",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/ValleySourceMeasurementGate.java",
+      "bytes": 21870,
+      "sha256": "8cc03deaea9eac9741fb5701ef2973954e183df6c1a3ac3e99a18674b92bdba6",
+      "gitBlobSha1": "e59a303348cfa1442edd2985ab52a293d57c72c5",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/VisibleVolcanicGate.java",
+      "bytes": 3212,
+      "sha256": "06366601d75a950460ba5be2922de9ba8f8cae49d25c0b91ccb6eb93a36a2bd2",
+      "gitBlobSha1": "fe1aebb5f4abdc319c4a14481347772f3335ae1c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/VolcanicMemoGate.java",
+      "bytes": 4257,
+      "sha256": "c2d4b5568cfbd4fd5fbcce38212c202696444157683bb6c9cbe22a53ddbee8a0",
+      "gitBlobSha1": "492cfe3799a57bcebeb93a18cf79dff49f7d368e",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/VolcanicSourcesGate.java",
+      "bytes": 3998,
+      "sha256": "c69d98358b33bf37492717da69dc25f47538ccb793bfd4a65aa49d96e1a4bc82",
+      "gitBlobSha1": "04bb098211414bbd55ee522e799e37106b60db09",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/geo/WindowEnvelopeGate.java",
+      "bytes": 5279,
+      "sha256": "11a5969ab47619d4a6123c0ce9fe8ccbb498e4228517c448aa5c83b3b31634b9",
+      "gitBlobSha1": "edc3edf1332fd1a7c6992a5c96d245538ac886e7",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/hydro/BasinStorageGate.java",
+      "bytes": 31649,
+      "sha256": "230903a907adec19d8d967cfdef01b8a8c3979a4ab420c7341f3e3f82051d7c1",
+      "gitBlobSha1": "47c13d819abc76e8168cf601ac6ca34e217bf348",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/hydro/SurfaceDrainageGate.java",
+      "bytes": 33854,
+      "sha256": "3a35e3f6a5ef534540bc4323104a09a0ae474a33a66c0f088fa8affb4b27fce8",
+      "gitBlobSha1": "a04f35aaf2acd6be71f47669a51b86f59162f8c1",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/land/CheckpointOutcomeRecoveryGate.java",
+      "bytes": 13076,
+      "sha256": "471c821d20536a2efa91860fa1e716e6f5af89acb0296a81d4ad6e40c46ce79f",
+      "gitBlobSha1": "c0cb7f929633b9278913475b98af5ed111a56b0c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/land/CheckpointUnixCompatibilityGate.java",
+      "bytes": 12573,
+      "sha256": "b1a0cca8263e94c43cfa17a680bcee3a6eea90be33f69c0065a4e33260756018",
+      "gitBlobSha1": "b462d5bd5aad6f7a38d4b03453da1aeb074d8845",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/land/LandCouplingRisk.java",
+      "bytes": 10788,
+      "sha256": "2d78584b2264c0d438849e2fde93cb13fb7915382c055fa078d006c4762e6ea6",
+      "gitBlobSha1": "88f5ff65503cdd85e64565e90c7f44444fef5390",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/land/SealedSyntheticFixture.java",
+      "bytes": 1606,
+      "sha256": "14624f68cfc8e21c56f80386651aff18fb630da5f4cb5a16003faf9ead490437",
+      "gitBlobSha1": "07a25ce861062dcd4f961fa4adfb1c81d58f1d43",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/land/Slice03Gate.java",
+      "bytes": 15497,
+      "sha256": "f0964fc342c7ab40fe6e0221ba113ca541700bdb531204bfb6cb387c7362b089",
+      "gitBlobSha1": "38a91463a46c028de1127d9fe96193ab054dacb2",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/land/UnixCheckpointProtocolGate.java",
+      "bytes": 3646,
+      "sha256": "8aacd8ce0ec031c89328c6d2b5861eb80e73972e2b2bfbfa37bee85477a95869",
+      "gitBlobSha1": "7cea0595def57207130f44521da04a301f434add",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/surface/InitialSurfaceH0Gate.java",
+      "bytes": 19811,
+      "sha256": "b7731dd09118ec1685e205f7c5a0f2af1a61d0696e43d382cb2743728a10a6ae",
+      "gitBlobSha1": "de0307ec01fa4b51cc0777bfb5a01bea5efe6ff6",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/surface/MountainFootMeasurementGate.java",
+      "bytes": 19732,
+      "sha256": "5e368151dcaa73e8075d7bf89509fe4ac5fbfd67328c00abefd17474613f6cd5",
+      "gitBlobSha1": "18f16976579861f1ce44b0cffd30fd0558823e58",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/payload/src/verification/tw/surface/SurfaceContractGate.java",
+      "bytes": 22560,
+      "sha256": "aedaab0a2421ed577515fd18a45be28a8f68b15ebed0eba367caad3a4add0616",
+      "gitBlobSha1": "c86199197bae88815b015cc59e3bf3391aa40e6f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/0298af67f5166d648815734f8d2f1d3999ed5a48f12a75d56d10fd8c88a419dd",
+      "bytes": 25112,
+      "sha256": "0298af67f5166d648815734f8d2f1d3999ed5a48f12a75d56d10fd8c88a419dd",
+      "gitBlobSha1": "8acb59790175b4eaa0bf132aa2fa6ef1dcf04629",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/04beed9b01860bd4a7bb756129626a8217ef34f63e2c716bdeb1fac88ea792ae",
+      "bytes": 67,
+      "sha256": "04beed9b01860bd4a7bb756129626a8217ef34f63e2c716bdeb1fac88ea792ae",
+      "gitBlobSha1": "8841378073a0bf367011d6e7f8163d4ac846bd66",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/09fd2427c4e6503c31f1270faed8abf7224cbba6676d4bd1ef97a8ef20243ef6",
+      "bytes": 70,
+      "sha256": "09fd2427c4e6503c31f1270faed8abf7224cbba6676d4bd1ef97a8ef20243ef6",
+      "gitBlobSha1": "189da67bbc1bb32542d4f650f4c1674a9ba60771",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/0dfadaef30a8eb6ca8399ac5745651636ba8fc91b7ee20bab671c4ed6b4c963d",
+      "bytes": 118,
+      "sha256": "0dfadaef30a8eb6ca8399ac5745651636ba8fc91b7ee20bab671c4ed6b4c963d",
+      "gitBlobSha1": "f25df9576d902ffff1ff808d2664301c79fa925c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/0ef456a6489d43c1ccd04a98298c44ffe365b0f75fd2919e63dd0569c6179614",
+      "bytes": 48,
+      "sha256": "0ef456a6489d43c1ccd04a98298c44ffe365b0f75fd2919e63dd0569c6179614",
+      "gitBlobSha1": "a8c16bbc9b60ef446676655531f5857687984eb4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/14c0209cca42517ba24aa666eb02784797b9b2d5801bc5cb76d717882bcdbcbb",
+      "bytes": 69,
+      "sha256": "14c0209cca42517ba24aa666eb02784797b9b2d5801bc5cb76d717882bcdbcbb",
+      "gitBlobSha1": "164b4f8ecd5ae5ac38c61c26057c7d88f91233c4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/1bfab384c62567e68aebd276020ee2ed6bd803837ddb161160202435976e1046",
+      "bytes": 476,
+      "sha256": "1bfab384c62567e68aebd276020ee2ed6bd803837ddb161160202435976e1046",
+      "gitBlobSha1": "a6a8b82fd64a9a4506621ee833ecad495693d92b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/20cae35279eed07faf00fd63be3def5f5019d37a039c885a71c539653b00d6c3",
+      "bytes": 791,
+      "sha256": "20cae35279eed07faf00fd63be3def5f5019d37a039c885a71c539653b00d6c3",
+      "gitBlobSha1": "7ebe5ed0de17763ab471c3a0ff8fa37dac908704",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/28cc75f19b43dc41667a7266ea7746763094dfe3143d01d4f14a30a4ac2b10db",
+      "bytes": 107,
+      "sha256": "28cc75f19b43dc41667a7266ea7746763094dfe3143d01d4f14a30a4ac2b10db",
+      "gitBlobSha1": "442cb3f35488283940c9352245bff0e5189938be",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/2d908dc7a2c4ffbde8a3ec43a6a176e9ca8da6723fe7a16121aa007ba8c7ea9f",
+      "bytes": 119,
+      "sha256": "2d908dc7a2c4ffbde8a3ec43a6a176e9ca8da6723fe7a16121aa007ba8c7ea9f",
+      "gitBlobSha1": "7264661f9e8395600c7813cd8e8b50930cc3cb01",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/2da0a6e2fb8ba27c7fb75dc0c813fcc44a1b398947769157b99dc191b4449fe4",
+      "bytes": 791,
+      "sha256": "2da0a6e2fb8ba27c7fb75dc0c813fcc44a1b398947769157b99dc191b4449fe4",
+      "gitBlobSha1": "6f58dfdbf07a52a5757ade3ab326f2838e19926a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/2ee5c619728617f7529b2d41258c0bd95ac9de00b5030d0041dd1adfc11fd2b2",
+      "bytes": 58,
+      "sha256": "2ee5c619728617f7529b2d41258c0bd95ac9de00b5030d0041dd1adfc11fd2b2",
+      "gitBlobSha1": "cbf8fba669b02c6b174329d1b6852efe25f7fe87",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/3275b1cea93d000c541f3a3aa0b8b6fd7869ac44dcf4d0e18580c184c62af2ef",
+      "bytes": 1329,
+      "sha256": "3275b1cea93d000c541f3a3aa0b8b6fd7869ac44dcf4d0e18580c184c62af2ef",
+      "gitBlobSha1": "b6e6c0f676f17bfe7ec1a934ba649f6687e685c8",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/3b92d25a5cf2450ef1c42556fe9b3aee72b96979b9dcb0ebedbf1703ca3a040c",
+      "bytes": 57,
+      "sha256": "3b92d25a5cf2450ef1c42556fe9b3aee72b96979b9dcb0ebedbf1703ca3a040c",
+      "gitBlobSha1": "449d148ebce0dce71dd88adda4197167f928f0e1",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/3efca1304220e07739d48d9a4a4370a851bc5c75a192308dda70ae0ebdfe3c96",
+      "bytes": 62,
+      "sha256": "3efca1304220e07739d48d9a4a4370a851bc5c75a192308dda70ae0ebdfe3c96",
+      "gitBlobSha1": "8753ea115b4f9ed68d7bf08a351cf98b8d02a0cc",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/411dca6a9e61e03b0b630e66ae2f3a7fb47fad6b06d47e48b334bf9e536eaeac",
+      "bytes": 790,
+      "sha256": "411dca6a9e61e03b0b630e66ae2f3a7fb47fad6b06d47e48b334bf9e536eaeac",
+      "gitBlobSha1": "4d01ccea2287f155af1386dfd378399bb34fe977",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/47b6fc8bffaa7c15b0fd9f3fdd1e6bdfab58ecff89d5b021fb1600f0a20bd0cb",
+      "bytes": 465,
+      "sha256": "47b6fc8bffaa7c15b0fd9f3fdd1e6bdfab58ecff89d5b021fb1600f0a20bd0cb",
+      "gitBlobSha1": "98f0124a19937212241007fe9de9caf3b4fffbc6",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/5687fc115faa542374174731793fad71ce323289f0ffb99557a12d2f0e69ae74",
+      "bytes": 453,
+      "sha256": "5687fc115faa542374174731793fad71ce323289f0ffb99557a12d2f0e69ae74",
+      "gitBlobSha1": "58858a2b2f8251e0a7ea15157e582afef21d7760",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/5707b8ac76976184027aba122d84989efb938d8c075ed3f1274d5100fb73ca7c",
+      "bytes": 149,
+      "sha256": "5707b8ac76976184027aba122d84989efb938d8c075ed3f1274d5100fb73ca7c",
+      "gitBlobSha1": "777c29c53212647e5e30318a72c7395d5a62f28f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/5eb1455499c94f21191a3195d01f073b795cc8d93f9a0d6b18f683d231d3586b",
+      "bytes": 117,
+      "sha256": "5eb1455499c94f21191a3195d01f073b795cc8d93f9a0d6b18f683d231d3586b",
+      "gitBlobSha1": "048e5c975f775ea70ee87cb0ee9693f22a50e5db",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/62cb967be8f79893502ef94c785869735059c86e7b16d111570bcb49d5547549",
+      "bytes": 77,
+      "sha256": "62cb967be8f79893502ef94c785869735059c86e7b16d111570bcb49d5547549",
+      "gitBlobSha1": "1fa22020c1974c010e50f9413f1cd2baab9ba194",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/64ec26b5db0cb9506621690a202927aafc962b60efcd16f2a6abe0ec178461f9",
+      "bytes": 108,
+      "sha256": "64ec26b5db0cb9506621690a202927aafc962b60efcd16f2a6abe0ec178461f9",
+      "gitBlobSha1": "1c57c7c0f71eca3c0c344198f1cbd86b642cb06f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/700ae3bc58fafe046663d8e1b37aa85315b0c1cfadde31e9005df9bf63073f34",
+      "bytes": 118,
+      "sha256": "700ae3bc58fafe046663d8e1b37aa85315b0c1cfadde31e9005df9bf63073f34",
+      "gitBlobSha1": "55dd57a07785ad833160e90884dcfba890fb174f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/7346f092b99516d33c65ec3bf8a9bc255acc1a13be51469f2188a69bfa9c951c",
+      "bytes": 108,
+      "sha256": "7346f092b99516d33c65ec3bf8a9bc255acc1a13be51469f2188a69bfa9c951c",
+      "gitBlobSha1": "46a2a14ef43ee108d5bf8fd8bea794593cc0f751",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/7b440ad6e45ad3bee9008f05d57f56523b6ef0d90d7c284e779e75d15a035a40",
+      "bytes": 70,
+      "sha256": "7b440ad6e45ad3bee9008f05d57f56523b6ef0d90d7c284e779e75d15a035a40",
+      "gitBlobSha1": "c1f13a5ab2d9c843e7b01e645a9814bad1366fed",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/7c91a5b12f007ab77416a5152df83c76068c996734a2548037c59e1af925dade",
+      "bytes": 65,
+      "sha256": "7c91a5b12f007ab77416a5152df83c76068c996734a2548037c59e1af925dade",
+      "gitBlobSha1": "36e4a32ad1aefdf5feed515bee9d559eb9a98e92",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/7ea6be711f03f7920b5ced4f5adc5d54fa4e2fbb6e585ad5293f07e48208fda2",
+      "bytes": 70,
+      "sha256": "7ea6be711f03f7920b5ced4f5adc5d54fa4e2fbb6e585ad5293f07e48208fda2",
+      "gitBlobSha1": "7dbeb0b8babc7ae2cefb573c1068c116e1b9de68",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/803b8dea0e5ff51a510a9549b6f4a1c7b5d9f6b71c8472f410d31c9a3118fb01",
+      "bytes": 2808,
+      "sha256": "803b8dea0e5ff51a510a9549b6f4a1c7b5d9f6b71c8472f410d31c9a3118fb01",
+      "gitBlobSha1": "c34d98d9ffd765f04afd2c0be68d95e3f7599fbe",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/85b630f61cd3bb2c4fb0ff6dd770c9d71eafd582343f59d9d4211fc2a4e410ae",
+      "bytes": 107,
+      "sha256": "85b630f61cd3bb2c4fb0ff6dd770c9d71eafd582343f59d9d4211fc2a4e410ae",
+      "gitBlobSha1": "79def826fcc79943e4734dd5be4af78794fc1e05",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/8b8093d68be4a7d2ca77c1a261b9a7db9f8fecc9fc4cac62b0e77980ec21b87c",
+      "bytes": 106,
+      "sha256": "8b8093d68be4a7d2ca77c1a261b9a7db9f8fecc9fc4cac62b0e77980ec21b87c",
+      "gitBlobSha1": "1b145f58362e3c9ae2f0a131223ff9cc1082b506",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/95feedbfef5f2aa25abf4985ce65835fa6ad6792f783bd9de815cc6dd25dd3f4",
+      "bytes": 107,
+      "sha256": "95feedbfef5f2aa25abf4985ce65835fa6ad6792f783bd9de815cc6dd25dd3f4",
+      "gitBlobSha1": "30cd6a0032d722f81a3ed77523cf761d4cc4a0e0",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/9bdfbbdbf16663fb5c45adae8d89a294da5c7abd0bdaf4353abad1a56df5cd60",
+      "bytes": 16838,
+      "sha256": "9bdfbbdbf16663fb5c45adae8d89a294da5c7abd0bdaf4353abad1a56df5cd60",
+      "gitBlobSha1": "ef1161809b5ff15c57452a9f375132086334824f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/a65d801fdb9720904a1a9ed8c91e7e84c709b118155fb8f39a895ebbdd82701b",
+      "bytes": 8050,
+      "sha256": "a65d801fdb9720904a1a9ed8c91e7e84c709b118155fb8f39a895ebbdd82701b",
+      "gitBlobSha1": "095f3212ec84b033e5eac072c6d319afaf5b7e97",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/a8f7564e77b907f2bcd80d578514bd30f0121319746038565a32f618965fa016",
+      "bytes": 546,
+      "sha256": "a8f7564e77b907f2bcd80d578514bd30f0121319746038565a32f618965fa016",
+      "gitBlobSha1": "6ca6cc5e0e4bfb4944e3d2f5893793ae8d1266cd",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/b090979ddaf455d2ab0ecf5de5e5feb37fa27ca5c304ab0935761f33ef89d75b",
+      "bytes": 858,
+      "sha256": "b090979ddaf455d2ab0ecf5de5e5feb37fa27ca5c304ab0935761f33ef89d75b",
+      "gitBlobSha1": "39474f1017e3e20d77b55d8d33b91fe794a12b2b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/bc53b19a424fd05a90e048e8de5bb8a6b4d66c937e97dc6dfe33d627a6a13308",
+      "bytes": 65,
+      "sha256": "bc53b19a424fd05a90e048e8de5bb8a6b4d66c937e97dc6dfe33d627a6a13308",
+      "gitBlobSha1": "8e5d72bee6dd6b63f86a438dc25f8153595d8e0f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/c8897eaebc10595de8f92a8fe9e9bd54e80b7c20eadfa664aac2d927fa99b9d2",
+      "bytes": 119,
+      "sha256": "c8897eaebc10595de8f92a8fe9e9bd54e80b7c20eadfa664aac2d927fa99b9d2",
+      "gitBlobSha1": "e7032815439c47e6064310a71ee919e331ff4f1a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/c8b06849672efa750907cbadf128c7108c9e72f6989ae0c889308799c71cdf71",
+      "bytes": 61,
+      "sha256": "c8b06849672efa750907cbadf128c7108c9e72f6989ae0c889308799c71cdf71",
+      "gitBlobSha1": "4d40e0d99ff898c1bba6510399d09cc499346d50",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/d23fa7f12f87db88e59e82255aaec90996e33f19316dde6dfea4f9b3f4156367",
+      "bytes": 70,
+      "sha256": "d23fa7f12f87db88e59e82255aaec90996e33f19316dde6dfea4f9b3f4156367",
+      "gitBlobSha1": "e67b6ad53baed3e2688afe89ae9adeced5eab1ce",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/d5df01d71d78a0b79fff7b4f9582d88f92fa2cf440e908288076f50e86da7c2e",
+      "bytes": 451,
+      "sha256": "d5df01d71d78a0b79fff7b4f9582d88f92fa2cf440e908288076f50e86da7c2e",
+      "gitBlobSha1": "560348d63942f8588d266d80928d811135f6810d",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/d96b6bf6f7aabd27ae8a22b1604cb2a0324f115fb098977dea15af8c281528e1",
+      "bytes": 56,
+      "sha256": "d96b6bf6f7aabd27ae8a22b1604cb2a0324f115fb098977dea15af8c281528e1",
+      "gitBlobSha1": "fb45ae1671d554b684086f3bf1aacdd1c0044337",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/de5412af2a78c91e48bc5be66e3b3edd5eaec1f12d4f8855447d2ee2937c5714",
+      "bytes": 119,
+      "sha256": "de5412af2a78c91e48bc5be66e3b3edd5eaec1f12d4f8855447d2ee2937c5714",
+      "gitBlobSha1": "d0d6422dbef660eb3bc5153f185ccd96a71577f8",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/e0e9aadae9aac03ef87db482e1b708900ae81baf57adfc7758b6cb9d745caf68",
+      "bytes": 791,
+      "sha256": "e0e9aadae9aac03ef87db482e1b708900ae81baf57adfc7758b6cb9d745caf68",
+      "gitBlobSha1": "6396fd82c7f964b33451c73c3d9d673b079a0e2b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/e1ba34217623b76b9909fd51e7a9891f838ec8b9283361c738112db2db0c62f8",
+      "bytes": 61,
+      "sha256": "e1ba34217623b76b9909fd51e7a9891f838ec8b9283361c738112db2db0c62f8",
+      "gitBlobSha1": "972b07d7583bfc8c12af0e4c790b829f15bdfec8",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlobSha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/raw-by-sha/e43e1ee6aea0b9628c61eb9f795c1968f66804b1ae010488b68cffc76455eb97",
+      "bytes": 790,
+      "sha256": "e43e1ee6aea0b9628c61eb9f795c1968f66804b1ae010488b68cffc76455eb97",
+      "gitBlobSha1": "d6475b80f9c025926237939cc4b13e59833be19f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/reference/air-c1.tsv",
+      "bytes": 463232,
+      "sha256": "f27b5307d35925c0bc66a9fd349b2f088d478ca98ac515674aa00cd6325f709e",
+      "gitBlobSha1": "eaf907fabcb9b5dbd073061c3e715d3f1594b3c5",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/reference/root.tsv",
+      "bytes": 177715,
+      "sha256": "a220be333178c6b61546e77661e954640f017a391997c6af44b2adf050278de3",
+      "gitBlobSha1": "de4c5e3c06b4fdafceb52d996d8c2844add7ddbf",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/reference/s2b3a.tsv",
+      "bytes": 2745922,
+      "sha256": "a38bf96c3d6fcbe770afd2a5beb9e5a9c07fb99a65cbd85f15c117e12b5c59e7",
+      "gitBlobSha1": "b0c6a3b3ec0f1fb7a3d33ec5e99f43f0fee5cfc9",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/reference/source-lock.json",
+      "bytes": 107039,
+      "sha256": "e4188719a336c00c8d907d59338ed5bcd4c9664857329ed0b2235b88fab5752b",
+      "gitBlobSha1": "8d1710521e43eccbd0be1bbae9db34ce37019315",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/reference/thermal.tsv",
+      "bytes": 46629,
+      "sha256": "721178f8d2088789b51b9f89e39178aca614f7cbf970b6868558c6b0ddfcb2dd",
+      "gitBlobSha1": "79aeec526e286b30bd4f55f676f7690ba6ee693a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/reference/wind.tsv",
+      "bytes": 126973,
+      "sha256": "fdd37173bd319c23596b94b872cebae6b98165faa800c22c8fae4ae4b6d46e08",
+      "gitBlobSha1": "bd89070927635a47b8aece3de724bce522f06963",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/run-air.py",
+      "bytes": 1230,
+      "sha256": "f8acfb40490c4819ea243cb98caa1d71b66e89967d35991ef647fc6c24b5dbfd",
+      "gitBlobSha1": "84e803ff0ecf70df75de2d0dd67b85c18d316946",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/run-dry.py",
+      "bytes": 1048,
+      "sha256": "6d387412833be6c16afd246138c71d6a7c941113bedab0788eaac2378b568c59",
+      "gitBlobSha1": "9f8351c65a30062e4f3e276faf275c0eb2f56990",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/run-overlay.py",
+      "bytes": 2326,
+      "sha256": "be65a6f3a1abcf6b373ba1486d7bd3610249fdc8f204b1e89a8ff87ede675bfb",
+      "gitBlobSha1": "3fce84c63f98dd6f19623999d616b1511e035571",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/shared-evidence/FULL-UNIFIED-ACTUAL-PASS-EXTRACT.txt",
+      "bytes": 1300,
+      "sha256": "79989b8563919093c8356b16677539c55cebe6cf82d6374b0e552b90024c80af",
+      "gitBlobSha1": "f33701330f2ac6736ca584cfb596b2bbc536bffa",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/stage-dry-lock.py",
+      "bytes": 3980,
+      "sha256": "52181899b6e1d34cf4b53f858dda3075c510c9ff1e5d615247ba4dcfb0308554",
+      "gitBlobSha1": "50780988c11802d9676ea064ff23435314cf81b7",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/unified-controls/AdjacentNormalBoundary.java",
+      "bytes": 3514,
+      "sha256": "0e924f61bcc6fca8afd9f43af1b2e8d11755a4adf234887d9f32e5a8b78282a9",
+      "gitBlobSha1": "ae6624ff4e5ab3b752032dcac65ae16e1b327f59",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/unified-controls/Astra-REVIEW.zh-CN.md",
+      "bytes": 5915,
+      "sha256": "866ff560045142cbb9d4aa49cce27c41769c8e29ae3047d272a7b7bdec6a57f1",
+      "gitBlobSha1": "8ad5cf595b39ab66ba5589a0e139192fd64101cf",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/unified-controls/Astra-actual-one.stdout",
+      "bytes": 510,
+      "sha256": "d90e372d08f33bb0a4c9895176d463709fb5c4ec318065407079069dcc75ffa9",
+      "gitBlobSha1": "fcc8fa73df517faae72f25f20442a7ee35c72899",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/unified-controls/Eng-REVIEW.zh-CN.md",
+      "bytes": 11058,
+      "sha256": "f1a60a693c26b706fa970e7f60050fc278eaff6416e74ddd3635f8369cf076bd",
+      "gitBlobSha1": "78d9eed2232e73c15d3f0c32aaae0e4839bb65c5",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/unified-controls/base-actual.stdout",
+      "bytes": 3115485,
+      "sha256": "2a7127af3fbc55d8d6351974d51bcf90f32e00a2169267ec66bf8973ccf9bbc9",
+      "gitBlobSha1": "7228467f9803c665d25817b2073f44db6f536a0a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/unified-controls/independent-six-actual.stdout",
+      "bytes": 3048,
+      "sha256": "4920f8468a40b16385438c7f8ae7fb3f34dbfe2e371699a3f71b8ec3fb24d39e",
+      "gitBlobSha1": "f44866272931a3ec86094b6f2981272953828a61",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/unified-controls/three-actual.stdout",
+      "bytes": 1563,
+      "sha256": "02f7e072b58d7af23998bc476edd9631eb93a338110845da28d921fda9a332c5",
+      "gitBlobSha1": "2929c29d3718f5ad58d6689914721a40635e1a49",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/unified-controls/verify-dry-21-before.py",
+      "bytes": 10107,
+      "sha256": "536a6e721ff87778005d7ccfe9942769ce369ceffb3e69b9e324fe4956f1b5c9",
+      "gitBlobSha1": "b149a9582490aa65526538777e8d925a2e40054b",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/unified-controls/verify-unified-mutations.py",
+      "bytes": 8878,
+      "sha256": "1de3df34406f002229e18d8ae30901ae472586a4ec7b9f02e37313bf2e2ac739",
+      "gitBlobSha1": "833542ebfe59b4dbb4e49804a24308a34bbc9d8c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/verify-air.py",
+      "bytes": 11458,
+      "sha256": "823d95c4e50486e3fb84ef1b980e1cae28537c48d3bf4a4551806dba4b195c89",
+      "gitBlobSha1": "cc08a406e0bcba730fbe90c3467719505f515765",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/verify-dry.py",
+      "bytes": 14166,
+      "sha256": "50d4e8ecb79c4711a0ff12697af51ce64993648a5c3395ca7bf54a23949d09ce",
+      "gitBlobSha1": "427efe918133890d769b00f4fbf662e399890eb3",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/verify-p2-old-classes.py",
+      "bytes": 1391,
+      "sha256": "b58f017d1f53f1e40d7e165e87ed9ac87c2388f0e210e0bed702b6b499bebc06",
+      "gitBlobSha1": "9fb75b76cf558fc5e2c0720defa8172d2f853183",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/verify-packets.py",
+      "bytes": 11044,
+      "sha256": "c1f1acd60b818a61818016e306104ec0a00b3c17c0fd9ba7f55cc3191ba175dd",
+      "gitBlobSha1": "bbd351894c9163da14fb02956ebb97cae43eeaf8",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/verify-precision.py",
+      "bytes": 12742,
+      "sha256": "a6dca6f7b9edd0634082405a152ec596d8e2f72ff62809604841767ed35c75da",
+      "gitBlobSha1": "e853572d65b64fd91a9f74a81d4e9ca48e8be5c1",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/verify-warm.py",
+      "bytes": 6931,
+      "sha256": "d2392590ba91f2016ad0754c73362e56050205aedbf62723d7488a7592f4ac0f",
+      "gitBlobSha1": "525f6ec9416f2c7be9a0676979f162abfa0f73ae",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/verify_overlay.py",
+      "bytes": 3404,
+      "sha256": "d07cc83b1643c07255ff93d606280d215bb972cf53a165ab3b7bd4f3fe8dbb0f",
+      "gitBlobSha1": "09f5aeb84b408278917ae64e369e1dea4440a56a",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/verify_overlay_negative.py",
+      "bytes": 2483,
+      "sha256": "5a92c5b87e847763ddf1f5ad4fdb21f5bc2ea2eb1cb4619d5a5f36d26302144c",
+      "gitBlobSha1": "03bcda9c8a6d3f0988a96a7fd07f615eb1cf0432",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3c2.2/warm-before/WarmSaturationCapacity.java",
+      "bytes": 5490,
+      "sha256": "c4911e88f438ca553204ed901f63c71516a13a59c8117e6560074fe28458113b",
+      "gitBlobSha1": "04af1d0cf9e01cd1fdfd2ad0bb84e27d64728f0a",
+      "mode": "100644"
+    }
+  ]
+}

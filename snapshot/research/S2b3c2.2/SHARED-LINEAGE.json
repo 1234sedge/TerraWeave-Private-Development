@@ -1,0 +1,20 @@
+{
+  "candidateState": "HOLD / tool-only .2.2 author-run evidence frozen, independent follow-up in progress; this safety preflight does not approve publication",
+  "classWitnessSHA256": "9be1f69673cd52270f6134c7a301c6d86ce737d90cc6e92bc78ae1d7d4c11213",
+  "currentOriginalArchiveBytes": 3084479,
+  "currentOriginalArchiveSHA256": "2d62f884ad7504acdf843215c5997038bcb3e812eecd3768c4f3926ef48c323a",
+  "localGitBundleSHA256": "a5b50c6349fc79c3a281dbc443e6d1cfbff3640c3432bc559803bd08470395cd",
+  "localGitCommit": "02d90ae61cdd623514692485db580074fa76ade3",
+  "mainMustRemain": "d2b2c2b5f3ee495007cd12d5f7af8aeecb865517",
+  "previousApprovedSharedBranch": "shared-readonly-20270101-a47-s2b3c1",
+  "previousDryArchiveSHA256": "db763cefae6dd3a971a00d597382124a51fb9a7f1455489039c8e416a174ce1b",
+  "previousRootTree": "b5b6ab0c380f8195a60d225e6784ea261c01cdab",
+  "previousSharedCommit": "404a3fc679240be3f085b0be8ef994f9d56f4ce9",
+  "previousSharedStageArchiveSHA256": "ea551f5b925140588828110dec810ab63ba6979916154056e69e686fc4e272b6",
+  "previousSnapshotTree": "d58d8ddc5c88ac87339372e2d1b38dfe99aad46d",
+  "previousUploadManifestBlob": "f66a3346399396be3a36aff8a1f9fe52ba947bfe",
+  "priorTool21ArchiveSHA256": "00b09d3252474d6ea6be224c4cfb5e71ad9fdd3233f2c50e95ee1bb8e0c6835e",
+  "priorTool21StagingNeverPublished": true,
+  "scope": "proposed isolated incremental read-only snapshot; not published or merged",
+  "sourceLockSHA256": "9ca421c362d6338808a4027f5c2d6d6c0b12893788c51e64c77b7ec4e3ef8e6f"
+}

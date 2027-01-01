@@ -1,0 +1,2 @@
+stage	actualPriorCalls	wallNs	currentThreadCpuNs	heapUsedBeforeBytes	heapUsedAfterBytes
+actual-fixed-25x25	625	470158928	464397785	55502504	91154088

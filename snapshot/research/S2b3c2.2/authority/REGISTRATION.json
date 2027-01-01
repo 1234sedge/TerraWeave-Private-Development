@@ -1,0 +1,20 @@
+{
+  "base": {
+    "projectionSHA256": "cedef9496767fc4afbd93330636736ad664188dc09d1baefaa471bd87624970a",
+    "rows": 6157,
+    "source": "base-actual.stdout",
+    "trustedOriginalRawSHA256": "2a7127af3fbc55d8d6351974d51bcf90f32e00a2169267ec66bf8973ccf9bbc9"
+  },
+  "six": {
+    "projectionSHA256": "eec5f00225951879393495b0ecc136a6548a5e60e28c4ea5566a3fddde06bbc9",
+    "rows": 6,
+    "source": "independent-six-actual.stdout",
+    "trustedOriginalRawSHA256": "4920f8468a40b16385438c7f8ae7fb3f34dbfe2e371699a3f71b8ec3fb24d39e"
+  },
+  "three": {
+    "projectionSHA256": "975e7783cbdbceb31660dca07ca71d60755040db89b1dcf58675743cb7e8f9cb",
+    "rows": 3,
+    "source": "three-actual.stdout",
+    "trustedOriginalRawSHA256": "02f7e072b58d7af23998bc476edd9631eb93a338110845da28d921fda9a332c5"
+  }
+}

@@ -1,0 +1,44 @@
+SHA root.tsv a220be333178c6b61546e77661e954640f017a391997c6af44b2adf050278de3
+SHA wind.tsv fdd37173bd319c23596b94b872cebae6b98165faa800c22c8fae4ae4b6d46e08
+SHA thermal.tsv 721178f8d2088789b51b9f89e39178aca614f7cbf970b6868558c6b0ddfcb2dd
+SHA 47-source-lock.json e4188719a336c00c8d907d59338ed5bcd4c9664857329ed0b2235b88fab5752b
+SHA 46-source-lock.json 9df2f50f29fde19f3a9910ad9ea7f5e00ce9b5cc63f00d5f3e50e896a58a0641
+ACTUAL_SOURCE_UNION 337+321 -1 =657 -0x1.6e7b5360c3d0cp+5
+EXACT_AREAS {(84, -38): 64, (84, -37): 72, (85, -38): 72, (85, -37): 81}
+PREEXISTING_ROUTE short5 1 sequence ((85, -38), (84, -38), (83, -38)) openNext (83, -39) exitX 21415.434088877868 21433.115411326657 exitZ -9728.0 -9728.0 parametricBlocks 417.4156148797449 429.3616497381529
+HYPOTHETICAL short5 1 s 1 seconds 600 tagInputKg 72 tagUnresolvedExteriorKg 72 tagRetainedKg 0 dryInputKg 7200 dryExteriorKg 7200 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 1 s 1 seconds 6000 tagInputKg 72 tagUnresolvedExteriorKg 72 tagRetainedKg 0 dryInputKg 7200 dryExteriorKg 7200 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 1 s 12 seconds 600 tagInputKg 10368 tagUnresolvedExteriorKg 0 tagRetainedKg 10368 dryInputKg 1036800 dryExteriorKg 0 dryRetainedKg 1036800 insideByParent {(83, -38): 72} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 1 s 12 seconds 6000 tagInputKg 10368 tagUnresolvedExteriorKg 10368 tagRetainedKg 0 dryInputKg 1036800 dryExteriorKg 1036800 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 1 s 16 seconds 600 tagInputKg 18432 tagUnresolvedExteriorKg 0 tagRetainedKg 18432 dryInputKg 1843200 dryExteriorKg 0 dryRetainedKg 1843200 insideByParent {(84, -38): 72} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 1 s 16 seconds 6000 tagInputKg 18432 tagUnresolvedExteriorKg 18432 tagRetainedKg 0 dryInputKg 1843200 dryExteriorKg 1843200 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 1 s 22 seconds 600 tagInputKg 34848 tagUnresolvedExteriorKg 0 tagRetainedKg 34848 dryInputKg 3484800 dryExteriorKg 0 dryRetainedKg 3484800 insideByParent {(84, -38): 72} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 1 s 22 seconds 6000 tagInputKg 34848 tagUnresolvedExteriorKg 34848 tagRetainedKg 0 dryInputKg 3484800 dryExteriorKg 3484800 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+PREEXISTING_ROUTE short5 -1 sequence ((85, -38), (84, -38), (83, -38)) openNext (83, -39) exitX 21443.90260516567 21460.252331853113 exitZ -9728.0 -9728.0 parametricBlocks 395.76131895121705 407.0162465005805
+HYPOTHETICAL short5 -1 s 1 seconds 600 tagInputKg 72 tagUnresolvedExteriorKg 72 tagRetainedKg 0 dryInputKg 7200 dryExteriorKg 7200 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 -1 s 1 seconds 6000 tagInputKg 72 tagUnresolvedExteriorKg 72 tagRetainedKg 0 dryInputKg 7200 dryExteriorKg 7200 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 -1 s 12 seconds 600 tagInputKg 10368 tagUnresolvedExteriorKg 3888 tagRetainedKg 6480 dryInputKg 1036800 dryExteriorKg 388800 dryRetainedKg 648000 insideByParent {(83, -38): 45} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 -1 s 12 seconds 6000 tagInputKg 10368 tagUnresolvedExteriorKg 10368 tagRetainedKg 0 dryInputKg 1036800 dryExteriorKg 1036800 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 -1 s 16 seconds 600 tagInputKg 18432 tagUnresolvedExteriorKg 0 tagRetainedKg 18432 dryInputKg 1843200 dryExteriorKg 0 dryRetainedKg 1843200 insideByParent {(84, -38): 72} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 -1 s 16 seconds 6000 tagInputKg 18432 tagUnresolvedExteriorKg 18432 tagRetainedKg 0 dryInputKg 1843200 dryExteriorKg 1843200 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 -1 s 22 seconds 600 tagInputKg 34848 tagUnresolvedExteriorKg 0 tagRetainedKg 34848 dryInputKg 3484800 dryExteriorKg 0 dryRetainedKg 3484800 insideByParent {(84, -38): 72} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL short5 -1 s 22 seconds 6000 tagInputKg 34848 tagUnresolvedExteriorKg 34848 tagRetainedKg 0 dryInputKg 3484800 dryExteriorKg 3484800 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+PREEXISTING_ROUTE expanded33 1 sequence ((85, -38), (84, -38), (83, -38), (83, -39), (82, -39), (82, -40), (81, -40), (81, -41), (80, -41), (80, -42)) openNext (79, -42) exitX 20480.0 20480.0 exitZ -10655.877300340991 -10644.012048758626 parametricBlocks 1746.5451766164742 1756.5925360677113
+HYPOTHETICAL expanded33 1 s 1 seconds 600 tagInputKg 72 tagUnresolvedExteriorKg 72 tagRetainedKg 0 dryInputKg 7200 dryExteriorKg 7200 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 1 s 1 seconds 6000 tagInputKg 72 tagUnresolvedExteriorKg 72 tagRetainedKg 0 dryInputKg 7200 dryExteriorKg 7200 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 1 s 12 seconds 600 tagInputKg 10368 tagUnresolvedExteriorKg 0 tagRetainedKg 10368 dryInputKg 1036800 dryExteriorKg 0 dryRetainedKg 1036800 insideByParent {(83, -38): 72} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 1 s 12 seconds 6000 tagInputKg 10368 tagUnresolvedExteriorKg 10368 tagRetainedKg 0 dryInputKg 1036800 dryExteriorKg 1036800 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 1 s 16 seconds 600 tagInputKg 18432 tagUnresolvedExteriorKg 0 tagRetainedKg 18432 dryInputKg 1843200 dryExteriorKg 0 dryRetainedKg 1843200 insideByParent {(84, -38): 72} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 1 s 16 seconds 6000 tagInputKg 18432 tagUnresolvedExteriorKg 18432 tagRetainedKg 0 dryInputKg 1843200 dryExteriorKg 1843200 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 1 s 22 seconds 600 tagInputKg 34848 tagUnresolvedExteriorKg 0 tagRetainedKg 34848 dryInputKg 3484800 dryExteriorKg 0 dryRetainedKg 3484800 insideByParent {(84, -38): 72} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 1 s 22 seconds 6000 tagInputKg 34848 tagUnresolvedExteriorKg 34848 tagRetainedKg 0 dryInputKg 3484800 dryExteriorKg 3484800 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+PREEXISTING_ROUTE expanded33 -1 sequence ((85, -38), (84, -38), (83, -38), (83, -39), (82, -39), (82, -40), (81, -40), (81, -41), (81, -42), (80, -42)) openNext (79, -42) exitX 20480.0 20480.0 exitZ -10697.238028812562 -10686.470600611168 parametricBlocks 1775.6157203255807 1785.898385170467
+HYPOTHETICAL expanded33 -1 s 1 seconds 600 tagInputKg 72 tagUnresolvedExteriorKg 72 tagRetainedKg 0 dryInputKg 7200 dryExteriorKg 7200 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 -1 s 1 seconds 6000 tagInputKg 72 tagUnresolvedExteriorKg 72 tagRetainedKg 0 dryInputKg 7200 dryExteriorKg 7200 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 -1 s 12 seconds 600 tagInputKg 10368 tagUnresolvedExteriorKg 0 tagRetainedKg 10368 dryInputKg 1036800 dryExteriorKg 0 dryRetainedKg 1036800 insideByParent {(83, -39): 27, (83, -38): 45} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 -1 s 12 seconds 6000 tagInputKg 10368 tagUnresolvedExteriorKg 10368 tagRetainedKg 0 dryInputKg 1036800 dryExteriorKg 1036800 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 -1 s 16 seconds 600 tagInputKg 18432 tagUnresolvedExteriorKg 0 tagRetainedKg 18432 dryInputKg 1843200 dryExteriorKg 0 dryRetainedKg 1843200 insideByParent {(84, -38): 72} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 -1 s 16 seconds 6000 tagInputKg 18432 tagUnresolvedExteriorKg 18432 tagRetainedKg 0 dryInputKg 1843200 dryExteriorKg 1843200 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 -1 s 22 seconds 600 tagInputKg 34848 tagUnresolvedExteriorKg 0 tagRetainedKg 34848 dryInputKg 3484800 dryExteriorKg 0 dryRetainedKg 3484800 insideByParent {(84, -38): 72} actualTotalHumidity_T_p_P=UNKNOWN
+HYPOTHETICAL expanded33 -1 s 22 seconds 6000 tagInputKg 34848 tagUnresolvedExteriorKg 34848 tagRetainedKg 0 dryInputKg 3484800 dryExteriorKg 3484800 dryRetainedKg 0 insideByParent {} actualTotalHumidity_T_p_P=UNKNOWN
+PASS READ_ONLY_NUMERICAL_FEASIBILITY; conditional source only; no rain, no actual evaporation, no new research implementation

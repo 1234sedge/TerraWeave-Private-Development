@@ -1,0 +1,6 @@
+TRUE_ADJACENT	63	1	false	0x1.ffffffffffffep-1022	0x1.fcp5	0x0.fffffffffffffp-1022	NA
+TRUE_ADJACENT	63	1	true	0x1.0p-1021	0x1.fcp5	0x1.0p-1022	0x1.0p-1022
+TRUE_ADJACENT	-41	2	false	0x1.ffffffffffffep-1021	-0x1.46p5	0x0.fffffffffffffp-1022	NA
+TRUE_ADJACENT	-41	2	true	0x1.0p-1020	-0x1.46p5	0x1.0p-1022	0x1.0p-1022
+TRUE_ADJACENT	4159	3	false	0x1.ffffffffffffep-1020	0x1.03f2p12	0x0.fffffffffffffp-1022	NA
+TRUE_ADJACENT	4159	3	true	0x1.0p-1019	0x1.03f2p12	0x1.0p-1022	0x1.0p-1022
