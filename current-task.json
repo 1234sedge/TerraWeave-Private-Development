@@ -4,18 +4,18 @@
   "repository_id": 1520521938,
   "pull_request_number": 4,
   "repository_base_sha": "d2b2c2b5f3ee495007cd12d5f7af8aeecb865517",
-  "previous_inbox_commit": "7a68ba53013ea06a406447bbf06dac52d8cfae5b",
-  "previous_terminal_receipt_comment_id": 8284905967,
-  "previous_status": "ORIGINAL_READBACK_AND_MOBILE_PROFILE_UPDATED_PASS",
+  "previous_inbox_commit": "ff91615b991b2b971b8a085d2e6940f4ed2b989e",
+  "previous_terminal_receipt_comment_id": 8285260947,
+  "previous_status": "PROTOTYPES_COMPLETE_RESEARCH_ONLY",
   "coordinator": "computer-dot",
   "recipient": "mobile-dot",
   "state": "READY",
   "task": {
-    "task_id": "TW-PROTOTYPE-007",
-    "instance_id": "TW-PROTOTYPE-007-20270102-07",
-    "nonce": "TW-PROTOTYPE-007-20270102-CREATIVE-CODE-J",
-    "name": "三项创新地理机制独立可运行原型开发",
-    "authorization": "项目负责人2027-01-02 00:04–00:06明确要求手机多项较难开创性任务、协助代码开发并直接使用已共享完整源码；电脑端唯一S2b3c.2作者仍正在开发，故本批授权独立临时实验工程编写原创可测试原型，不授权修改TerraWeave候选/主工程源码或Git远程源码。",
+    "task_id": "TW-PROTOTYPE-008",
+    "instance_id": "TW-PROTOTYPE-008-20270102-08",
+    "nonce": "TW-PROTOTYPE-008-20270102-ROOT-REPAIR-K",
+    "name": "三项原创代码原型根因修正与跨层权威验证",
+    "authorization": "项目负责人2027-01-02 00:04–00:05已授权连续派单并开展原创代码开发、手机批次全终态后再派。007三包已全完成并回传，电脑独立重跑及反例已确认。此批仅修订手机自己独立临时研究原型和测试，不改TerraWeave正式工程或候选源码，不移交写权。",
     "snapshot": {
       "repository": "1234sedge/TerraWeave-Private-Development",
       "branch": "shared-readonly-20270101-a47-s2b3c1",
@@ -24,11 +24,27 @@
       "manifest": "snapshot/UPLOAD-MANIFEST.json",
       "manifest_blob": "f66a3346399396be3a36aff8a1f9fe52ba947bfe"
     },
-    "scope": "先实际读取指定冻结源码/原测试，按真实机制提出开创性方案；在自己云电脑创建与TerraWeave工作区完全分离的临时实验目录，允许编写独立原创Java21/Python标准库小原型及自动化测试，绝不修改/复制为候选主工程分支。不承诺生产级接入，所有合成结果明示。三个独立工作包可由手机自行安排子Agent并行，最终一次完整终态回执。不得创建第二个活跃TerraWeave源码修改者。",
+    "prior_prototype": {
+      "comment_id": 8285260947,
+      "permalink": "https://github.com/1234sedge/TerraWeave-Private-Development/pull/4#issuecomment-8285260947",
+      "A": {
+        "path": "tw007a.py",
+        "sha256": "30895ebf40818caa35334da7a313ea42645a68de01c60ac8dd70de9a75f1eb00"
+      },
+      "B": {
+        "path": "mass_ledger.py",
+        "sha256": "c0ff846b8918282d21d1bb94defa1f197e98d7215bb60ec05b69ecdc40d575ce"
+      },
+      "C": {
+        "path": "tw007_c.py",
+        "sha256": "92b0ed265228806ef45c2bd71234f62c4fd34cd5a1a9671854c8d8dea45238af"
+      }
+    },
+    "scope": "先原三脚本SHA一致，独立复现以下计算反例，记录红测；从统一身份/拓扑/收据/层级权威根因设计修正，避免逐例硬编码，不制造第二套TW生产地理。保持原有正/负测试，修订自己分离临时实验代码并实际验证正向/反例/普通及优化模式；限制规模，真实结果不得冒充TW功能。每包可独立由手机子Agent开展。",
     "work_packages": [
       {
         "id": "A",
-        "name": "跨区域开放流域：保守水量与洼地边界原型",
+        "name": "开放流域守恒、跨epoch防重、洼地严格拓扑",
         "source_files": [
           {
             "path": "snapshot/research/S2b3c1/payload/src/core/tw/geo/MarinePotential.java",
@@ -61,15 +77,20 @@
             "sha256": "3a35e3f6a5ef534540bc4323104a09a0ae474a33a66c0f088fa8affb4b27fce8"
           }
         ],
+        "confirmed_findings": [
+          "原A67–87固定TOKEN没有绑定冻结stock/bed/epoch/完整world+revision；重复用上一轮收据在新库存结算，{7,6,3}→{6,7,4}，错误两次入账。",
+          "原A50–58床(-1,0):0,(0,0):5,(1,0):0，左外口0，鞍点anchor=(0,0)=spill=5却给capacity10，把两个严格低于5分离盆地混合；原TW BasinStorage105/118已要求anchor严格低于水头，不能退化。",
+          "原A11整体坐标+0.5会被接纳；unknown仍返回数字final+unknown列表，不可发布为完整合法水文；normalize两侧子面同总量[0,7]和[3,4]却不具有逐子面一致；A86裸assert在-O/-OO消失。"
+        ],
         "requirements": [
-          "先按实际源码明确哪些输入是有限闭域、何种低点/海洋潜势不是实际出流；找出将开放边界当无流/海洋、分割面重复收据及外部入流漏计的实际风险，给具体文件方法和行证据，不将未实现功能写成现存bug。",
-          "原创独立小网格原型（不复刻另一套生产水文）：给出显式OPEN/CLOSED/UNKNOWN边界和unique共享面ID，确定性优先溢流或有限拓扑路由，水量单一收支，未知出口保持未决。示例格子8×8或更小，含负绝对坐标、跨分区入流、整面/分面、湖盆/洼地溢流阈、边界未决、重复收据拒绝。先列至少一个刻意错误实现的反例，再真实跑修正模型；固定种子、顺逆序或拓扑枚举，逐项水量守恒、库存非负、判定不伪造。",
-          "说明候选如何复用SurfaceDrainage/BasinStorage/MarinePotential，哪些字段需要未来真实雨/径流/地下水才能接入，不能把本合成流量当TW真实水文。"
+          "以同一不可变WorldKey/规则修订/绝对域/epoch/冻结库存床签发收据，绑定唯一物理面及两端，拒旧epoch重复/不同世界/重复或相冲突子面，不能只用字符串常量或总量等同。若重放仅在明确纯函数同输入重现，不能声称持久事务；绝不开第二套生产水文。",
+          "严格整数绝对坐标（拒bool/float）、从几何导出预期共享面覆盖，分区等价+严格水位连通；已知/未知边界区分条件局部账与完整可结算资格。用显式不受优化影响的检查（测试自身unittest框架）。",
+          "先实际复现上述红控，后修复；保留旧9项测试，新增跨世界/epoch、同子面但值相冲突、anchor=spill、缺边界/非整坐标、unknown不发布及排列测试，普通/-OO行为一致。明确原TW没有这些toy漏洞，说明复用真实BasinStorage/SurfaceDrainage。"
         ]
       },
       {
         "id": "B",
-        "name": "岩性风化—土层—搬运沉积：统一质量收支研究原型",
+        "name": "物料质量账的权威几何、类型与交易证明",
         "source_files": [
           {
             "path": "snapshot/research/S2b3c1/payload/src/core/tw/geo/SedimentBase.java",
@@ -112,15 +133,20 @@
             "sha256": "2d78584b2264c0d438849e2fde93cb13fb7915382c055fa078d006c4762e6ea6"
           }
         ],
+        "confirmed_findings": [
+          "原B60–74只信任任意字符串face key及提交的topology，删除A-C及其pieces仍closed通过且C=0；同一A-B物理面复制改名alias，通过并令B/C从4.5/4.5变6/3，尽管总量守恒。",
+          "原B17–18 audit只验epoch/key，伪造NO_OWNER→A负质量(-100,999)实际通过；跨world/revision同epoch收据逐字段相同。",
+          "float rate .5和float lo/hi可接受，最终mass为float却守恒PASS，违反精确有理数表示。"
+        ],
         "requirements": [
-          "结合实际LandResidual以world³体积结算、绝对CellKey、face及Epoch接收的已有机制，明确岩性/母质密度、孔隙率、体积与固体质量单位，区分基岩datum、活动层与沉积物。论证现有体积账可复用或需何种最小扩展；不能以假密度让固体质量凭空增减。",
-          "原创独立小型保守多物料/质量转换模型：以整数/Decimal或有理数表示并标注单位，风化是基岩→活动层，坡面面传递是一借一贷，输出/输入显式唯一receipt，允许密度/孔隙率不相同。至少两岩性、粗细格面拆分、开闭边界、重复收据、负库存、多个供体竞争、100/1000步守恒与排列等价；展示错误模式和真实PASS。",
-          "不生成假真实土壤/侵蚀/水文，明确哪些物料参数来自科学公开文献、哪些纯合成实验。只在源证据支持时提出一个下一代S3集成接口或最小修改建议，不改LandResidual等原源码。"
+          "从绝对半开CellKey/几何域导出每条期待物理面及边界，拒遗漏/别名重复/分段不匹配，统一canonical面ID。复用的真实TW FaceTopology/EpochSettlement思路，原型只做最小独立验证、不复制生产框架。",
+          "以world/revision/epoch/冻结库存身份和物料种类构成收据；独立审核收据端点/所有权/方向/非负质量/逐物种贷借，不能只查epoch；严格量纲和Fraction/Decimal合法输入，拒float/bool、NaN/非法密度孔隙率。明确有限试验，不宣真实土层或持久跨JVM安全。",
+          "前述红控全部实际复现，保留旧5测试与100/1000步顺逆等价，再加入新异世界/拓扑遗漏/别名/伪造/类型边界反例，普通/-OO均真实运行。"
         ]
       },
       {
         "id": "C",
-        "name": "生态材质与LOD的单一环境权威：生存可用原型",
+        "name": "同源生态与层级LOD的守恒统计/严格空间资格",
         "source_files": [
           {
             "path": "snapshot/research/S2b3c1/payload/src/core/tw/core/WorldKey.java",
@@ -158,15 +184,19 @@
             "sha256": "0dd6ada8cd1bb1fd0f4a772ffff9e74c719f026c34445cabcb37e760b84f7b51"
           }
         ],
+        "confirmed_findings": [
+          "若按子LOD winner装作等面积叶块，8列冰3/草5应草，子层winner草/冰后错误成冰；累计各材质权重/直方图则3/5，层级合并必须结合律，不能winner覆盖。",
+          "未声明预期tile footprint，缺失原tile的完整小子矩形可被接受；bool/float坐标与int可哈希等同，float种子/空规则/版本/外部维度可通过；超大整型高程触发OverflowError。"
+        ],
         "requirements": [
-          "实际读取S4/M1c生态材质交接(snapshot/handoff/TerraWeave-S4-M1c-Ecology-Materials-Visual-Handoff.zh-CN.md)与相关源文件。区分当前条件H0/气候代理、真实终局Hn/水热/土壤尚未知；不能假装已有生态与材质生产引擎。",
-          "原创独立纯函数原型：输入带world/revision/absolute column/提供者可信状态的环境记录，输出明确候选生态/材质及可放置资格；缺地表/实际水热/土层任何必要权威保持UNKNOWN/NOT_MODELED，禁止伪造植物或块。用合成原版风格候选湿地、草地、林地、干草原、冰雪、裸岩和水底，明确资源掉落/原版群系与材质不被随意覆盖。LOD仅派生同一真实候选材料身份，禁止独立重新计算气候；给跨种子/近远景/冰雪变绿/边界聚簇/缺值/确定性等反例及实际测试。",
-          "就原版风格与实际生存体验给具体验收矩阵、明确3阶段候选→真实块→LOD，不注册方块、不改游戏资源或启动服务器。提出可在未来获得真实环境权威后独立接入的最小合同。"
+          "保持生态候选→实际可验证方块→LOD统计分离。只做合成最小合同：明确绝对半开tile预期总面积和分割覆盖，检查完整/无重叠/同world+规则+revision+坐标+数据尺度，采用可加权材质统计汇总直到最终取winner，确保递归层级/顺逆/分区的结合性。真实不透明/透明水面等未建模应未知，不按静态表伪装正式。",
+          "严格输入身份/整数类型/有限范围和数值异常处理，不因字面自称trusted而变成生产证据；禁止空身份/复用外维度、不明确的footprint。对冰雪、草、混合、边界、跨seed/重复/未知/透明材质均做反例，拒则失败关闭。",
+          "保留旧8/冰雪负控，实际复现8列子winner错误、tile缺失/混合身份/超大值等红控，再验证修正版的层级hist面积一致、全量leaf oracle及随机分区置换，普通/-OO相同。不要机械引入大量材料或实现生产生态。"
         ]
       }
     ],
-    "deliverable": "每包提交实际原文件读取路径+Blob/SHA证据、研究新方案及替代、完整可运行的自创小原型代码+独立测试命令与真实输出/失败记录、脚本SHA256、明确合成/真实/未验、复杂度和下一步接入。三个原型代码文件各建议≤150行，汇总评论控制在30KB以内，代码可复制复现；仅允许在一次授权私有PR终态回执中包含自创实验代码，不复制原项目源码/凭证/个人数据，不推远端分支。若权限/运行受限明示UNVERIFIED，不编造。手机Codex不额外调用。",
-    "receipt_marker": "TW-PROTOTYPE-007-ACK",
+    "deliverable": "三个工作包先分别给红测证据，再实际修订完整独立原型代码和真实测试。请保留原001–007结果，不覆盖原本。汇总1条私有终态评论给每个小脚本完整可复制LF、SHA256、测试命令/真实退出码、正反项统计、风险/未验及能否采用；尽量≤30KB，若必要可适当超30KB但不超过GitHub评论限制，禁止复制TW生产代码、远程分支/主线/权限修改、第三方凭证或外传。仅当A/B/C都终态才回执。",
+    "receipt_marker": "TW-PROTOTYPE-008-ACK",
     "receipt_fields": [
       "task_id",
       "instance_id",
@@ -184,7 +214,7 @@
       "handoff_epoch",
       "missing_or_unverified"
     ],
-    "receipt_rule": "本批仅在A/B/C全部完成或明确终态受阻后发送一次汇总终态评论，实际运行/源读证据与原型代码分开；标记PROTOTYPES_COMPLETE_RESEARCH_ONLY或明确阻塞。无项目源码写权。不要只报计划。"
+    "receipt_rule": "只允许一次全批终态评论，真实原型修订代码和新SHA、红绿实证、普通/-OO及原测试保留，分别注明实际未验。当前不批准任何TW源码写权或发布。"
   },
   "protocol_commit": "a6ca9a11bb98ddde0cc73e9e6f818650602a2e95",
   "source_write_granted": false,
