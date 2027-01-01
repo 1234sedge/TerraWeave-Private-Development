@@ -1,0 +1,200 @@
+{
+  "schema": "tw-private-readonly-wip-source-delta-v1",
+  "status": "STOPPED_WIP_HOLD_NOT_ACCEPTED",
+  "priorSharedCommit": "404a3fc679240be3f085b0be8ef994f9d56f4ce9",
+  "previousRootTree": "b5b6ab0c380f8195a60d225e6784ea261c01cdab",
+  "mainMustRemain": "d2b2c2b5f3ee495007cd12d5f7af8aeecb865517",
+  "requiredFullDry22ArchiveSHA256": "2d62f884ad7504acdf843215c5997038bcb3e812eecd3768c4f3926ef48c323a",
+  "sourceWIPArchiveSHA256": "7953995bc117a53d3be6491eb64a112f0dffaec13d5b10684821feb16d1a1f00",
+  "entries": [
+    {
+      "path": "research/S2b3d1a-WIP/CLASS-TOA-TRANSITION.tsv",
+      "bytes": 77936,
+      "sha256": "e9f1776c43db82dc7859d2bc1c5b7b84ebf82a635b69e6a0f94fc4e8e46852a6",
+      "gitBlobSha1": "6b779f3831cfe9d4c9c3e5b575cd9e2af7397082",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/HANDOFF.zh-CN.md",
+      "bytes": 8084,
+      "sha256": "9feef43ce87a426239c1d73e6934abb7dd96ff8f0bc6f5ae32d99e342d9cf8f8",
+      "gitBlobSha1": "b1c07dbab6f77776dd33b002b871913efedcf02f",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/README-SHARED-WIP.zh-CN.md",
+      "bytes": 1201,
+      "sha256": "13a0ce810dd2cc785196c3194f3a7ddbabf830a4be5f047d56cdc374a9ad4d15",
+      "gitBlobSha1": "d1460a7cb6b1876f48e6d7245b8211990aec85ff",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/SOURCE-MANIFEST.tsv",
+      "bytes": 3897,
+      "sha256": "2442b5d1caefdef16e506ae0bdc40c6102811214a5ae4d03fc7201ebdc620a66",
+      "gitBlobSha1": "edf60aafe7bf1c606e6c20fea897f0cdd1769794",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/STATUS.json",
+      "bytes": 826,
+      "sha256": "3ae34daee52b02d8d28d981420f82fa225afb58f1b1c3c2b009edb087d91a1f9",
+      "gitBlobSha1": "00486c87dc52669663cb00dd20829242c13b4b95",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/ZonalForcing.diff",
+      "bytes": 3026,
+      "sha256": "f4a5f79b972a59f58482241b6c4614c39950e5ce84a7293ade72643f74acdfd4",
+      "gitBlobSha1": "fc59366d1bf4c4ec030719a09c05f4eb85e0de2c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/actual/class-transition.log",
+      "bytes": 264,
+      "sha256": "87ca9832d6286820c82b38c090f61c95d01039408b462ce4dd7b8a94f21690a7",
+      "gitBlobSha1": "47c45662916832d3af0342bea994d4ac06ddc067",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/actual/new-initial-TOA.resource.json",
+      "bytes": 66,
+      "sha256": "2afa70d5b60993b73b6fdcf3547a2479c3d484dfae055a4b9276d6bafe71afec",
+      "gitBlobSha1": "e2dea92440a1aa57838f5d769daf758640eda484",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/actual/new-initial-TOA.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "gitBlobSha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/actual/new-initial-TOA.stdout",
+      "bytes": 824595,
+      "sha256": "0ec7bc08a1555cec83f7aa97989984bc6d47fad1f9a99a69abe31b124fb518f7",
+      "gitBlobSha1": "40a7d3466af63947d1fb72123f49c1dea6113c26",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/actual/new-legacy-zonal.stdout",
+      "bytes": 104,
+      "sha256": "63745021906ed343b2e69eb3ae9c5da74bbda8e176d7cf8be982fca220763b22",
+      "gitBlobSha1": "e0721365609c7e345ad0ed599fe0e905c2a03b70",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/actual/old-47.resource.json",
+      "bytes": 66,
+      "sha256": "ba497c97b492ab28667c20f979db66e7a8c61a2146dfce219f984fc58b5511c9",
+      "gitBlobSha1": "b39be42628ecad5a12f6f4b0aa59eb8a8da78809",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/actual/old-API-red.stderr",
+      "bytes": 203,
+      "sha256": "19caec34584b97355e75b2e2e53e37fcbfc7ca6088b1fed2d5c2f5158dac5808",
+      "gitBlobSha1": "64644e68f3279229d4114dbc192d9c913349f49c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/actual/old-legacy-zonal.stdout",
+      "bytes": 104,
+      "sha256": "63745021906ed343b2e69eb3ae9c5da74bbda8e176d7cf8be982fca220763b22",
+      "gitBlobSha1": "e0721365609c7e345ad0ed599fe0e905c2a03b70",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/candidate439-actual-classes.sha256",
+      "bytes": 45524,
+      "sha256": "1c75eff7b476d17c608f3794c8c8a5bc1ca5e489b82828a40cbc95c6c7ace945",
+      "gitBlobSha1": "b102d33a9a895a64b0dc98d427e25583504f5f5c",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/exact-dry22-source-lock.json",
+      "bytes": 112778,
+      "sha256": "9ca421c362d6338808a4027f5c2d6d6c0b12893788c51e64c77b7ec4e3ef8e6f",
+      "gitBlobSha1": "6915c4f3e4cd99cf83846d23f6075bea092318ab",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/payload/source-lock.json",
+      "bytes": 113643,
+      "sha256": "0c6159c562bd2290db68b9c39130321e46af4c241933ac72d9faa953017c5fb2",
+      "gitBlobSha1": "b60d2f47a0b69ac1f1dbfe7d755ef7c58c3f16a6",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/payload/src/core/tw/core/ZonalForcing.java",
+      "bytes": 14974,
+      "sha256": "34d67899700ddaf22a04463aaad5d587af83e2e76f4f44089f86f2bbf6ba67a9",
+      "gitBlobSha1": "0b975758bebc74c2b1161a9205c9d2799f101427",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/payload/src/verification/tw/core/SolarForcingActualGate.java",
+      "bytes": 14797,
+      "sha256": "e830df128635d5bddc564e74f68b79abd3870e0780e8de759ea96add337b42aa",
+      "gitBlobSha1": "678b5e8aeebe66248c687372f2358183926727d4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/solar-controls/BeforeApiRed.java",
+      "bytes": 259,
+      "sha256": "9779e389cb9bbe912a7dcbe2adbd200b01d146a61fe3e04e9d695c540803f8d6",
+      "gitBlobSha1": "96abaf3229207a8187382210116ed6502c7b67c4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/solar-controls/LegacyZonalReplay.java",
+      "bytes": 2387,
+      "sha256": "bb802312ea8831c70c061aace9a7a7c766fbb88b63c83ffd6bd5c15e05a6229f",
+      "gitBlobSha1": "fba9f0dea36aed6497dc5f88244e71021e6ebda4",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/solar-design/S2b3d1-THERMAL-BOUNDARY-DESIGN.zh-CN.md",
+      "bytes": 28081,
+      "sha256": "96253e13615aac0280957b5fbe798fc4d7e62941d66fc8fc671a7b0ba3e6e858",
+      "gitBlobSha1": "f93e21360bc219182e20819e39945375003e8d9e",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/solar-design/expectations/legacy-grid-33-parent-24-phase-expected.tsv",
+      "bytes": 99617,
+      "sha256": "e997e6574ca16904c43cad1394da51b4e9dabfc13eb43504abd2256ebb67a128",
+      "gitBlobSha1": "da324354d70e930ae9cddeeeb4f6e177d8b1b054",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/solar-design/expectations/legacy-grid-root-17-z-24-phase-expected.tsv",
+      "bytes": 44034,
+      "sha256": "0c6ceb02f516cf85f0c36500fb7b79267551092fc0eb97f94a14d5259e742d3e",
+      "gitBlobSha1": "5a67f8ed6651357c8a7c97cec1de8559bd517815",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/solar-design/expectations/solar-scalar-latitude-controls.tsv",
+      "bytes": 1858,
+      "sha256": "b77fb9ea1f18a3c20695f6024d94ece6ab7fe3c9a680cc6d5c75adc0b3929002",
+      "gitBlobSha1": "6019acd28b885126409772532ee01972c61babae",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/solar-design/inspect_thermal_support.py",
+      "bytes": 13283,
+      "sha256": "510e5659302bb3bf9ce7ba2f21fdaaef6db4e6980b47798ce5987c17487b418b",
+      "gitBlobSha1": "0341cd05dc3bcb92855bf0ed8247ab00d202b6db",
+      "mode": "100644"
+    },
+    {
+      "path": "research/S2b3d1a-WIP/stage-toa-lock.py",
+      "bytes": 4427,
+      "sha256": "e577cd3fe9dd85be1fbc40bdb3f71e3e21eac7d3824d385a798f38b0ee3db15c",
+      "gitBlobSha1": "01e92eeacd2e66b517ac6241228cf9e00b8ed55f",
+      "mode": "100644"
+    }
+  ]
+}

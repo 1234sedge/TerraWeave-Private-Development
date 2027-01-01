@@ -1,0 +1,20 @@
+{
+  "status": "HANDOFF_PENDING_RECEIVER_CONFIRMATION",
+  "task": "TW-HANDOFF-010",
+  "handoff_sequence": 202701020123,
+  "source_writer": "NONE_UNTIL_RECEIVER_VERIFIES",
+  "sender": "computer-dot",
+  "recipient": "mobile-dot",
+  "requester_authorization": "2027-01-02T01:22:46+08:00 项目负责人明确授权电脑端今天结束、剩余任务交手机",
+  "scope": "mobile isolated research candidate only; no main or protocol changes, no production saves, no merge/release; verify first",
+  "computer_writer_stopped": true,
+  "java_running": false,
+  "approved_research_commit": "8a637e4db1d394668d152ce17554f99b5e63a8cb",
+  "solar_wip_original_sha256": "7953995bc117a53d3be6491eb64a112f0dffaec13d5b10684821feb16d1a1f00",
+  "solar_wip_source_zip_sha256": "52251c566f3281e5dea0318ecdbe8a5d9b03426c80808d594477f90e759017d1",
+  "solar_source_lock_sha256": "0c6159c562bd2290db68b9c39130321e46af4c241933ac72d9faa953017c5fb2",
+  "baseline_safe_zip_sha256": "03b31d2f9ea8df6ba147069e172da472766fa0d95ff45df2e48bc87c901479ed",
+  "design_zip_sha256": "a6ccb370db593d768b064eb0640357a33cc90ac021b5c662b7f5c2592182192a",
+  "active_task": "S2b3c.3 / Solar WIP complete clean verification",
+  "source_write_gate": "Only after recipient verifies source-lock and records acceptance; sole mobile writer thereafter"
+}

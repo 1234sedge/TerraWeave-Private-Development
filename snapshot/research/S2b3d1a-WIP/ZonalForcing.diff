@@ -1,0 +1,54 @@
+--- a/payload/src/core/tw/core/ZonalForcing.java
++++ b/payload/src/core/tw/core/ZonalForcing.java
+@@ -16,6 +16,9 @@
+     private static final double[] EBM_TZONAL = new double[257];
+     private static final double[] EBM_QABS1 = new double[257];
+     private static final double[] EBM_SABS = new double[257];
++    // The original qDay inputs, before legacy absorption and harmonic fit.
++    // Class initialization is the only writer; the arrays never escape.
++    private static final double[][] TOA_DAILY_W_M2 = new double[24][257];
+     private static final double LAT_CAP_G0 = 0.75 * (Math.asin(0.83) / 1.5707963267948966) + 0.2075;
+     private static final double LAT_CAP_M0 = 0.477464829275686 / Math.sqrt(0.31110000000000004) + 0.25;
+     private static final double LAT_CAP_DG = 1.0 - LAT_CAP_G0;
+@@ -63,6 +66,33 @@
+                 latitudePrecipG(g), wind[0], wind[1]);
+     }
+ 
++    /**
++     * Model daily-average incoming top-of-atmosphere shortwave, W/m²,
++     * on a horizontal area. Same folded latitude and original EBM source
++     * grid; 24 local seasonal slots (0 warm solstice, 12 cold solstice).
++     * This is not surface/net radiation, actual local air temperature,
++     * a global calendar, or a duration-integrated energy amount.
++     * z is the existing horizontal MODEL coordinate, not world blocks.
++     */
++    public static double dailyMeanToaWm2AtModelZ(long seed, double z, int localSlot) {
++        if (!Double.isFinite(z)) throw new IllegalArgumentException("finite model z");
++        return dailyMeanToaWm2AtLatitudeFraction(
++                geoLat01(latitude01AtPhase(z, latitudePhase(seed))), localSlot);
++    }
++
++    static double dailyMeanToaWm2AtLatitudeFraction(double g, int localSlot) {
++        if (!Double.isFinite(g) || g < 0.0 || g > 1.0
++                || localSlot < 0 || localSlot >= TOA_DAILY_W_M2.length)
++            throw new IllegalArgumentException("latitude / local seasonal slot");
++        double q = interpLut(TOA_DAILY_W_M2[localSlot], g);
++        // Original near-pole/equinox trigonometry can leave a tiny negative
++        // roundoff (observed ~-2.3e-14 W/m²). Only the physical new query
++        // canonicalizes that residual: the old EBM receives the raw qDay.
++        if (!Double.isFinite(q) || q < -1.0e-10)
++            throw new IllegalStateException("invalid model daily TOA input");
++        return Math.max(0.0, q);
++    }
++
+     /** Original seasonal amplitude kernel given *actual* supplied
+      * continentality, not a substitute for terrain-aware continentality. */
+     public static double seasonalAmplitudeC(double g, double continentality) {
+@@ -146,6 +176,7 @@
+                 double cosH0 = Math.max(-1.0, Math.min(1.0, -tanP * tanD));
+                 double h0 = Math.acos(cosH0);
+                 double qDay = 433.2197550961391 * (h0 * sinP * sinD + cosP * cosD * Math.sin(h0));
++                TOA_DAILY_W_M2[m][i] = qDay;
+                 sumQ += qDay;
+                 sumQ1 += qDay * Math.cos(lam);
+             }

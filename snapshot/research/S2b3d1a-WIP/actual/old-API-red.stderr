@@ -1,0 +1,2 @@
+BeforeApiRed.java:4:54: compiler.err.cant.resolve.location.args: kindname.method, dailyMeanToaWm2AtModelZ, , long,double,int, (compiler.misc.location: kindname.class, tw.core.ZonalForcing, null)
+1 error

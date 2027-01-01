@@ -1,0 +1,21 @@
+{
+  "activeJavaProcessesOwnedByThisTask": 0,
+  "actualClassWitnessSHA256": "1c75eff7b476d17c608f3794c8c8a5bc1ca5e489b82828a40cbc95c6c7ace945",
+  "actualClasses": 439,
+  "actualWeather": "UNKNOWN",
+  "changedCoreSources": 1,
+  "fixtureCount": 43,
+  "game": "NOT_RUN",
+  "git": "UNMODIFIED",
+  "independentScientificOracleAndABIReview": "NOT_RUN",
+  "newFull47_11_P2_P3_Air_Dry": "NOT_RUN",
+  "newTargetedActualTOA": "PASS_4751035_CHECKS_18_REJECTS",
+  "newVerificationSources": 1,
+  "old47Real": "PASS",
+  "original22SHA256": "2d62f884ad7504acdf843215c5997038bcb3e812eecd3768c4f3926ef48c323a",
+  "previousClassesIdentical": 435,
+  "sourceCount": 102,
+  "sourceLockSHA256": "0c6159c562bd2290db68b9c39130321e46af4c241933ac72d9faa953017c5fb2",
+  "sourceWriterStopped": true,
+  "status": "STOPPED_WIP_RESEARCH_HOLD_NOT_ACCEPTED"
+}
