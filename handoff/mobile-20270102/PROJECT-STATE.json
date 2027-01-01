@@ -1,12 +1,12 @@
 {
-  "status": "HANDOFF_PENDING_RECEIVER_CONFIRMATION",
+  "status": "HANDOFF_ACTIVE_MOBILE_CANDIDATE_ONLY",
   "task": "TW-HANDOFF-010",
   "handoff_sequence": 202701020123,
-  "source_writer": "NONE_UNTIL_RECEIVER_VERIFIES",
+  "source_writer": "mobile-dot",
   "sender": "computer-dot",
   "recipient": "mobile-dot",
   "requester_authorization": "2027-01-02T01:22:46+08:00 项目负责人明确授权电脑端今天结束、剩余任务交手机",
-  "scope": "mobile isolated research candidate only; no main or protocol changes, no production saves, no merge/release; verify first",
+  "scope": "Sole mobile-dot writer on its own isolated research candidate, sequential queue only. Save sanitized candidate on separate private feature/mobile-* or experiment/mobile-* branch if needed. No main, original frozen snapshots, protocol, production saves, game installation, merge, formal release, or permission expansion. Major architecture, scale, and compatibility decisions require owner approval.",
   "computer_writer_stopped": true,
   "java_running": false,
   "approved_research_commit": "8a637e4db1d394668d152ce17554f99b5e63a8cb",
@@ -16,5 +16,15 @@
   "baseline_safe_zip_sha256": "03b31d2f9ea8df6ba147069e172da472766fa0d95ff45df2e48bc87c901479ed",
   "design_zip_sha256": "a6ccb370db593d768b064eb0640357a33cc90ac021b5c662b7f5c2592182192a",
   "active_task": "S2b3c.3 / Solar WIP complete clean verification",
-  "source_write_gate": "Only after recipient verifies source-lock and records acceptance; sole mobile writer thereafter"
+  "source_write_gate": "Receipt confirms frozen source-lock and all three archives. Mobile must read this fixed activation state and verify exact epoch before first candidate write; computer remains stopped.",
+  "source_write_granted": true,
+  "accepted_receipt_comment_id": 8286971714,
+  "accepted_receipt_event_id": "5088c42c-060a-11f2-93ff-cf6a0b704cc7",
+  "accepted_receipt_received_utc": "2027-01-01T17:39:38.102Z",
+  "accepted_utc": "2027-01-01T17:40:26.304Z",
+  "handoff_frozen_commit": "ce3cea3b42c09b03b82a89075733fe12afe376d8",
+  "handoff_frozen_tree": "c9a07f362299237553df1b56927f7e4bba179b5d",
+  "queue_path": "handoff/mobile-20270102/REMAINING-TASK-QUEUE.zh-CN.md",
+  "receipt_status": "HANDOFF_READY; 3 ZIPs, 514 entries hashed; 102 Java and 43 fixtures verified; 439 historical class witness rows only, fresh build and gates pending",
+  "original_artifacts_untouched": true
 }
