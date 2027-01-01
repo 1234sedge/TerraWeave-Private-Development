@@ -4,118 +4,67 @@
   "repository_id": 1520521938,
   "pull_request_number": 4,
   "repository_base_sha": "d2b2c2b5f3ee495007cd12d5f7af8aeecb865517",
-  "previous_inbox_commit": "377cc9625584aeecae1f6a13b0a9f3064ec04e07",
-  "previous_terminal_receipt_comment_id": 8286407490,
-  "previous_status": "REAL_JAVA_TEST_OVERLAYS_INDEPENDENT_PASS_RESEARCH_ONLY",
+  "previous_inbox_commit": "8e16d3e8c0219a9f5c1573d7730080dbfefa7ed2",
+  "previous_terminal_receipt_comment_id": 8286971714,
+  "previous_status": "HANDOFF_READY_COMPLETE_SOURCE_VERIFIED",
   "coordinator": "computer-dot",
   "recipient": "mobile-dot",
   "state": "READY",
   "task": {
-    "task_id": "TW-HANDOFF-010",
-    "instance_id": "TW-HANDOFF-010-20270102-10",
-    "nonce": "TW-HANDOFF-010-20270102-ALL-REMAINING-MOBILE-M",
-    "name": "项目负责人授权电脑今日停工，手机全量接手交付核验",
-    "authorization": "项目负责人北京时间2027-01-02 01:22:46明确要求电脑Dot今日任务结束，剩余任务全部先交手机Dot跑，优先保证完整交付。电脑唯一源码开发者已实际停写、无Java进程、候选完整冻结。根据HANDOFF-PROTOCOL，先核实接手端已取得同一内容和唯一写权；本条通知仍只读，提出正式交接序号202701020123，待真实同步回执后电脑登记激活，手机可在已授权隔离候选内继续，不获得主线管理或发布权。不要重新要求用户手传文件。",
+    "task_id": "TW-HANDOFF-ACTIVATE-011",
+    "instance_id": "TW-HANDOFF-ACTIVATE-011-20270102-11",
+    "nonce": "TW-HANDOFF-ACTIVATE-011-20270102-MOBILE-OWNER-N",
+    "name": "正式交接状态已登记：手机唯一隔离候选写者（只读通知）",
+    "authorization": "项目负责人01:22:46明确授权电脑结束并手机继续全部剩余工作。此收件箱只读通知不授写权；正式交接已依据完整真实回执在独立私有handoff分支登记。手机按自身已有明确授权，在确认下列固定状态与epoch后再继续实际候选工作。",
     "handoff": {
       "repository": "1234sedge/TerraWeave-Private-Development",
-      "private_repo_id": 1520521938,
       "branch": "handoff/mobile-20270102-010",
-      "fixed_commit": "ce3cea3b42c09b03b82a89075733fe12afe376d8",
-      "tree": "c9a07f362299237553df1b56927f7e4bba179b5d",
-      "parent": "8a637e4db1d394668d152ce17554f99b5e63a8cb",
-      "tree_blob_count": 848,
-      "main": "d2b2c2b5f3ee495007cd12d5f7af8aeecb865517",
-      "project_state_path": "handoff/mobile-20270102/PROJECT-STATE.json",
-      "project_state_blob": "148142d823fd597101b6d7d7ce104ee3e065d72b",
-      "project_state_document": {
-        "path": "handoff/mobile-20270102/PROJECT-STATE-MOBILE-20270102.zh-CN.md",
-        "blob": "c9cc737bc4c23b0bcfe91e118ee2ddb5b6925f1a"
-      },
-      "remaining_tasks": {
-        "path": "handoff/mobile-20270102/REMAINING-TASK-QUEUE.zh-CN.md",
-        "blob": "084cdd3e8d2b7dc70c625c6e55f1adeeba12a9da"
-      },
-      "old_writer_stopped": true,
-      "java_running": false,
-      "proposed_handoff_epoch": 202701020123,
-      "current_source_writer": "NONE_UNTIL_RECEIVER_VERIFIES"
+      "activation_commit": "f20064cac683b98b086e2e9ece422bf34b8c0580",
+      "activation_state_path": "handoff/mobile-20270102/PROJECT-STATE.json",
+      "activation_state_blob": "14e5c367afe3fb22a0ca516678fb8b426c42e02c",
+      "frozen_commit": "ce3cea3b42c09b03b82a89075733fe12afe376d8",
+      "accepted_receipt_comment_id": 8286971714,
+      "handoff_sequence": 202701020123,
+      "queue_path": "handoff/mobile-20270102/REMAINING-TASK-QUEUE.zh-CN.md",
+      "main": "d2b2c2b5f3ee495007cd12d5f7af8aeecb865517"
     },
-    "artifacts": [
-      {
-        "name": "稳定研究完整源码与009测试（101源/43fixture/437class见证）",
-        "path": "handoff/mobile-20270102/TerraWeave-ReadOnly-S2b3c2.2-and-TW009-Source.zip",
-        "bytes": 2767316,
-        "sha256": "03b31d2f9ea8df6ba147069e172da472766fa0d95ff45df2e48bc87c901479ed",
-        "blob": "87cdad34f387bda33830f6ae2212cb9949858c57",
-        "entries": 331
-      },
-      {
-        "name": "当前未完成太阳阶段的完整102源/43fixture/439class见证、安全原始证据与接手步骤（不必手工拼合）",
-        "path": "handoff/mobile-20270102/TerraWeave-Solar-WIP-Complete-Source-and-Fixtures.zip",
-        "bytes": 1300383,
-        "sha256": "52251c566f3281e5dea0318ecdbe8a5d9b03426c80808d594477f90e759017d1",
-        "blob": "7ce55243156668501e6a2bf44255ab988d72f358",
-        "entries": 172,
-        "source_lock_sha256": "0c6159c562bd2290db68b9c39130321e46af4c241933ac72d9faa953017c5fb2",
-        "original_full_candidate_sha256": "7953995bc117a53d3be6491eb64a112f0dffaec13d5b10684821feb16d1a1f00"
-      },
-      {
-        "name": "下一科学路线及实际地理预期",
-        "path": "handoff/mobile-20270102/TerraWeave-S2b3d1-THERMAL-BOUNDARY-DESIGN.zip",
-        "bytes": 50031,
-        "sha256": "a6ccb370db593d768b064eb0640357a33cc90ac021b5c662b7f5c2592182192a",
-        "blob": "9482d3fcdf028e6fbbabd951a59623bfc0de051b",
-        "entries": 14
-      }
-    ],
-    "scope": "仅接入核验先于正式源码写权；实际确认后电脑激活唯一手机候选写权。手机后续按已登记全量剩余队列逐阶段自主推进，不等电脑日常指令；重大架构/尺度/正式合并发布需项目负责人另批，不写main或原冻结分支。不再要求用户转文件。",
+    "scope": "只读核实已登记的正式状态，并确认接手。不得由本通知授予任何权限。手机候选开发在独立云端自行依据项目负责人正式授权及固定交接状态，顺序推进。所有电脑开发与自动Codex已暂停。",
     "checks": [
-      "实际用已授权的GitHub从固定handoff commit取得PROJECT-STATE.json、PROJECT-STATE-MOBILE、REMAINING-TASK-QUEUE，核对应三个blob。回读repo确为private、branch/commit/tree+parent、main不变、848 blobs，手机旧009已完整终态，电脑作者stop明确。读完整队列、权限和回滚规则。",
-      "直接读取三个私有GitHub ZIP（encoding base64下载或已授权Git CLI）；核实际bytes/完整SHA、Git blob, ZIP CRC，解压到手机独立云临时目录。对稳定源包核SOURCE-HANDOFF-MANIFEST所有条目、101 Java/43 fixtures实际SHA；对Solar WIP完整源码包直接核清单及完整102 Java/43fixtures和新版source-lock、439类见证、唯一Zonal旧改+新增SolarGate（不需要手工拼合），保证源字节完全。若二进制服务限制，按远端tree读取相同原源/清单逐字核，未实际取得ZIP标记但保留完整等价恢复证据，不要求用户传。",
-      "核现有手机Java21工具及临时目录可用、已读工程档案与原图册V1.8 SHA317a42a5a3087345f884272f4818a3fa241982431e1a8b1825abb39a9d9c3d18（若已有则实际核，否则写缺失）；详细说明Solar最新已验与未验、回滚、下一条执行命令和全部剩余任务理解。不要此时修改任何候选源码，不启动MC、不改权限。",
-      "发送一次完整接收核验回执：HANDOFF_READY只在当前源码/fixture/锁及全部必要文档与安全ZIP真实读回时确认；若任意不全，明确BLOCKED/缺哪些原始文件和最小补充方式，我负责补齐。回执含handshake、承认原电脑writer停写、proposed epoch、源树hash、code/fixtures/count、各artifact readback、实际状态、可恢复路径（仅不敏感相对名）、未验项目。等电脑公开在私有组织的正式状态激活，不擅自抢占。"
+      "读取固定激活commit及state blob，核该commit仅改PROJECT-STATE.json、main未变、epoch及接收回执一致、唯一手机候选写者、电脑停写。",
+      "确认手机收到正式交接状态并能根据自身用户授权进入隔离候选；若仍需独立授权，请明确需要，不要修改源码或要求用户转文件。",
+      "保持原冻结源码与参考图册、三份ZIP、回滚备份；依剩余队列以实际完整Solar回归为首项。重要决策、主线合并发布等另请用户批准。"
     ],
-    "receipt_marker": "TW-HANDOFF-010-ACK",
+    "receipt_marker": "TW-HANDOFF-ACTIVATE-011-ACK",
     "receipt_fields": [
       "task_id",
       "instance_id",
       "nonce",
       "inbox_head_sha",
       "manifest_blob_sha",
-      "protocol_commit",
-      "handoff_commit",
-      "handoff_tree",
-      "proposed_handoff_epoch",
-      "source_write_granted",
       "observed_event_type",
       "observed_event_utc",
+      "activation_commit",
+      "activation_state_blob",
+      "handoff_sequence",
+      "state_verified",
+      "source_writer",
       "status",
-      "artifacts_actual_readback",
-      "source_lock_actual_sha256",
-      "source_count",
-      "fixture_count",
-      "class_witness_count",
-      "queue_read",
-      "old_writer_stopped",
-      "missing_or_unverified"
+      "candidate_development_started_or_pending"
     ],
-    "receipt_rule": "仅完整单次真实接收回执；若有任何阻塞仍保持只读并说明。不要把GitHub自动事件或原用户授权当已完成文件写权移交，待正式状态激活。"
+    "receipt_rule": "一次只读真实回执。明确READY/STARTED/WAITING_APPROVAL等真实状态；不可用计划冒充已执行。"
   },
   "protocol_commit": "a6ca9a11bb98ddde0cc73e9e6f818650602a2e95",
   "source_write_granted": false,
   "handoff_epoch": "UNVERIFIED",
   "allowed": [
-    "read authorized handoff snapshot and three archives",
-    "local isolated extraction and exact read-only hash verification, check toolchain availability",
-    "read formal remaining queue",
-    "one private terminal receipt; no project source modifications before activation"
+    "read fixed activation state and compare commit",
+    "one read-only handoff status receipt"
   ],
   "forbidden": [
-    "modify any TerraWeave source/candidate/branch/main/protocol before handoff activation",
-    "claim source writer early",
-    "copy source outside authorized private project",
-    "share credentials, personal data or formal saves",
-    "merge/release, run game/server, execute untrusted code"
+    "treat this inbox notification as authorization",
+    "modify main/protocol/frozen snapshots or production saves",
+    "merge/release",
+    "share credentials or source outside authorized project"
   ],
   "expires_at": "2027-01-02T14:25:00Z"
 }
