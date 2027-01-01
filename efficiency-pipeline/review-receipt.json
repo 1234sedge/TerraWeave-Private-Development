@@ -1,0 +1,12 @@
+{
+  "candidate_lock": "b3c5746e9daf638477f574adb5dcfb7061bca40cd898fdd0b5400922299b69c3",
+  "disposition": "SCOPED_PASS_WHOLE_HOLD",
+  "evidence": "pilot-review/TerraWeave-S2b3d2a-Independent-Final-Review-Evidence-HOLD.zip",
+  "parent_lock": "b3b1dc2ccacbdb899cfbcc938a79e95b3f1756493966899c7a70589e0457be8b",
+  "provenance": "ROOT_TRANSCRIBED_INDEPENDENT_AGENT_RECEIPT_NOT_SIGNATURE",
+  "reviewer": "real_thermal_model_review",
+  "schema": 1,
+  "sha256": "b773e0b453e3ec62aed618c587a0e6b0d19ce70b04353585d4a2da11417c0053",
+  "task": "TW-MOBILE-S2b3d2a-PIPELINE-REPLAY",
+  "writer": "pilot_impl"
+}

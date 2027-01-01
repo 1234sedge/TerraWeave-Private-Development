@@ -1,0 +1,17 @@
+{
+  "adapter": "s2b3d2a-pilot",
+  "authorization": "2027-01-02T02:25+08:00_OWNER_APPROVED_FINITE_RESEARCH_ONLY",
+  "candidate": "pilot-root/payload",
+  "designer": "real_thermal_energy",
+  "geography": "thermal-root/geography-28.tsv",
+  "parent": "thermal-root/payload",
+  "profile": "pilot-stage/PROFILE-v1.md",
+  "review_receipt": "efficiency-pipeline/review-receipt.json",
+  "reviewer": "real_thermal_model_review",
+  "root_ref": "TW010/stable/extracted/snapshot/research/S2b3c2.2/reference/root.tsv",
+  "schema": 1,
+  "scope": "TWO_ADDED_RESEARCH_AND_VERIFICATION_SOURCES_ONLY",
+  "task": "TW-MOBILE-S2b3d2a-PIPELINE-REPLAY",
+  "wind_ref": "TW010/stable/extracted/snapshot/research/S2b3c2.2/reference/wind.tsv",
+  "writer": "pilot_impl"
+}
