@@ -1,0 +1,4 @@
+healthy callbacks=9 sameDirections=true
+closeAt=1 callbacks=1 status=IllegalStateException unchanged=true windLandDelta=0 windRossbyDelta=0 rossbyDelta=0 blockedDelta=0
+closeAt=9 callbacks=9 status=IllegalStateException unchanged=true windLandDelta=0 windRossbyDelta=0 rossbyDelta=0 blockedDelta=0
+STAGE_CALLBACK_GATE checks=20 violations=0

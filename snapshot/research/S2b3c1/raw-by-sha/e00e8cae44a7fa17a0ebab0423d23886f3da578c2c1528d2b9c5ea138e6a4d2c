@@ -1,0 +1,22 @@
+REJECT unsettled local 256 sources with no state change
+REJECT swap two genuine parents in one job with no state change
+REJECT B1/B2 lookup uses exact parent with no state change
+REJECT unrequested planetary role coordinate with no state change
+REJECT unrequested raw256 coordinate with no state change
+REJECT missing parent with no state change
+REJECT unrequested extra parent with no state change
+REJECT unrequested chunk with no state change
+REJECT unrequested macro column with no state change
+REJECT diagnostic cached parent relabel with no state change
+REJECT diagnostic raw source overwrite with no state change
+REJECT foreign world component WorldKey[identity=different-world, seed=42, dimension=overworld, rules=A2c provenance] with no state change
+REJECT foreign B1/B2 provenance WorldKey[identity=different-world, seed=42, dimension=overworld, rules=A2c provenance] with no state change
+REJECT foreign world component WorldKey[identity=parent-witness, seed=42, dimension=overworld-changed, rules=A2c provenance] with no state change
+REJECT foreign B1/B2 provenance WorldKey[identity=parent-witness, seed=42, dimension=overworld-changed, rules=A2c provenance] with no state change
+REJECT foreign world component WorldKey[identity=parent-witness, seed=42, dimension=overworld, rules=A2c provenance-changed] with no state change
+REJECT foreign B1/B2 provenance WorldKey[identity=parent-witness, seed=42, dimension=overworld, rules=A2c provenance-changed] with no state change
+REJECT foreign world component WorldKey[identity=parent-witness, seed=43, dimension=overworld, rules=A2c provenance] with no state change
+REJECT foreign B1/B2 provenance WorldKey[identity=parent-witness, seed=43, dimension=overworld, rules=A2c provenance] with no state change
+REJECT other simultaneous job with equal WorldKey with no state change
+REJECT retired job result in restarted job with no state change
+PASS actual parental provenance: 89 checks, 30 explicit negative rejections; same-job source hashes preserved, no GAME/FULL

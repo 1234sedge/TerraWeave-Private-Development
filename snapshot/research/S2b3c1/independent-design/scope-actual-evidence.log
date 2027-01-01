@@ -1,0 +1,18 @@
+frozen wind fdd37173bd319c23596b94b872cebae6b98165faa800c22c8fae4ae4b6d46e08
+frozen root a220be333178c6b61546e77661e954640f017a391997c6af44b2adf050278de3
+frozen s2b3a a38bf96c3d6fcbe770afd2a5beb9e5a9c07fb99a65cbd85f15c117e12b5c59e7
+frozen thermal 721178f8d2088789b51b9f89e39178aca614f7cbf970b6868558c6b0ddfcb2dd
+patch fine 289 broad 49 overlap 1 root union 337 wind parents 33 overlap 0 GOLD union 370
+finite conditional only 289 unresolved 84 actual water/actual air unknown 373
+root range -47.32509393177675 -44.288900813681266 source 72 actual positive faces 544 extent open
+true margin [((-9280, -6175), 61.138022805717), ((-9280, -6174), 62.997136450687286), ((-9280, -6173), 64.96278519295045)] partition SHA a32ef284ad07a1a4f9e0ae6d2e046cbacb6253a65c07976cb104000e4d43b43f
+route parent range -45.34637721000644 -23.330593936672514 actual T/p unknown
+above datum centers [((80, -45), 84.4473661155338), ((81, -45), 86.99710598965295), ((82, -45), 87.73714018166189), ((83, -45), 82.46985283290057), ((81, -44), 66.52004638587545), ((82, -44), 87.29760249315547), ((83, -44), 80.43121960905515), ((81, -38), 141.02742738490113)]
+future unique high (81, -38) four plateau [(20800, -9664), (20800, -9536), (20928, -9664), (20928, -9536)] 20 local continent support [(20544, -9664), (20544, -9536), (20672, -9664), (20672, -9536), (20800, -9920), (20800, -9792), (20800, -9664), (20800, -9536), (20800, -9408), (20800, -9280), (20928, -9920), (20928, -9792), (20928, -9664), (20928, -9536), (20928, -9408), (20928, -9280), (21056, -9664), (21056, -9536), (21184, -9664), (21184, -9536)]
+conditional position scenario only 1 airY 65.0 physical altitude 2m; false bed altitude -108.81021762464124 counterfactual pressure Pa 102646.0610240686
+conditional position scenario only 12 airY 63.166666666666664 physical altitude 2m; false bed altitude -1305.7226114956948 counterfactual pressure Pa 118365.38704334837
+conditional position scenario only 16 airY 63.125 physical altitude 2m; false bed altitude -1740.9634819942598 counterfactual pressure Pa 124660.08707677777
+conditional position scenario only 22 airY 63.09090909090909 physical altitude 2m; false bed altitude -2393.824787742107 counterfactual pressure Pa 134735.3270795173
+ACTUAL_PRESSURE_AND_AIR_UNKNOWN; no numerical pressure output authorized
+old actual 37 height authority errors if replaced; max (7, 6542668978087074185, 208.66144162360104, 272.62314397390816) abs delta 63.96170235030712
+PLANNED_GEOMETRY_SCOPE_ONLY_PASS 373 17a355e6c78d142162bac1a2d0bbfdfabae522ee90d6be34deb4ae1fb50ab55f no runtime, candidate source changes or atmosphere implementation

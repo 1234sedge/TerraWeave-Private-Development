@@ -1,0 +1,1 @@
+HOTSPOT_LAW_PASS synthetic=29160 native=147 descriptorDistinct=63 branches={caldera_0=13, caldera_1=16, caldera_2=9, land_cone=26, ocean_island=63, ocean_old=20} checks=263472; cones-caldera numeric-only; independent V3 literals

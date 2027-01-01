@@ -1,0 +1,32 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '1.0.24'
+}
+group = 'com.terraweave.aprime.q1'
+version = '0.0.47-q1.research'
+base.archivesName = 'TerraWeave-Aprime-47-Q1-Diagnostic-NOT-PLAYABLE'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge {
+    version = '21.1.268'
+    parchment {
+        minecraftVersion = '1.21.1'
+        mappingsVersion = '2024.11.17'
+    }
+}
+repositories { mavenCentral() }
+// Single canonical 47 source tree; no duplicate Q1 core checkout.
+sourceSets.main.java.srcDir('../payload/src/core')
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release.set(21)
+    options.debugOptions.debugLevel = 'source,lines'
+    options.compilerArgs += ['-proc:none', '-implicit:none']
+}
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+jar {
+    manifest.attributes('Implementation-Title': 'TerraWeave A-prime Q1 diagnostic only',
+                        'Implementation-Version': project.version)
+}

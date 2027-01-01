@@ -1,0 +1,12 @@
+FIXED_WINDOW valley-north8 total=1083 new=774 unknown=0
+FIXED_WINDOW valley-south8 total=1083 new=823 unknown=0
+FIXED_WINDOW peak-west1 total=1089 new=922 unknown=0
+REPLAY unique=48 previouslyNew=19 previouslyReused=29 actual=192 identical
+RAW_SOURCE anchors=15 alignedExact=15 scalarLedgers=135 pairRows=102 plateRows=76 same-call proxies only
+S1B2B_VALLEY_SOURCE_PASS new=2519 totalUnique=44486 repeat=192 rawAnchors=15 checks=145038; no certified mountain foot, no new source authority or generator change
+EVIDENCE actual-h0-additions.tsv ab1269911ed5e370dcff901f93e29319e6bfba3b125c84c7211567acd7388ddb
+EVIDENCE sampling-ledger.tsv 23beb1ad2ac70fb7e21282da12059a9e695778559968f2c1d50d0b40b24eca91
+EVIDENCE fixed-replays.tsv d23f494906ca6a40bb798dc31393fcfc44d3804af64a64573a16ba29a6922d08
+EVIDENCE source-ledger.tsv 6d61391b862edb5acbb212814538ca1d54c1bddfd98694f922f03b11009f2a29
+EVIDENCE pair-terms.tsv 165f2d342408dd83516d07824ac41d89096faf671e52c4c6777cdec11ff7387d
+EVIDENCE plate-contributions.tsv a272ef58396647d4a44100f59b3321ac7b9d78b40e8d8ef951894851a2d16333

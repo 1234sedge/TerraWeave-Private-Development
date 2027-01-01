@@ -1,0 +1,18 @@
+raw256 NaN REJECTED at construction
+raw256 +Infinity REJECTED at construction
+raw256 -Infinity REJECTED at construction
+missing cell REJECTED at construction
+extra cell REJECTED at construction
+missing parent REJECTED at construction
+extra parent REJECTED at construction
+landFrac NaN REJECTED at construction
+landFrac +Infinity REJECTED at construction
+landFrac >1 REJECTED at construction
+landFrac <0 REJECTED at construction
+missing planetary triple REJECTED at construction
+null world REJECTED at construction
+null chunk REJECTED at construction
+wrong stage REJECTED at construction
+null stage REJECTED at construction
+finite same-key scalar accepted only by private numeric fixture; publication cannot take it
+RECEIPT_SEAL_GATE checks=28 violations=0

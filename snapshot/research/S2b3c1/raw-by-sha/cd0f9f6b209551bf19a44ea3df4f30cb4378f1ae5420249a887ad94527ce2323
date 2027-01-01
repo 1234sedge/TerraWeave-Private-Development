@@ -1,0 +1,14 @@
+REJECT duplicate logical across roles duplicate logical Java source tw/core/WorldKey.java
+REJECT orphan bytecode witness orphan class oracle tw/geo/Unrelated.class
+REJECT missing top-level class witness class oracle lacks logical Java outer class
+REJECT traversing source location bad relative path: '../outside.java'
+REJECT duplicate fixture duplicate fixture A2-native.tsv
+REJECT duplicate JSON key duplicate JSON key schema
+PORTABLE_STAGING_FIXTURE actual payload SHA-checked inputs; synthetic same-content alternate; no historical path claims
+STAGED 99 unique sources; 43 fixtures; prior choices checked, no class binaries copied
+REJECT wrong winner SHA/no fallback source or fixture SHA mismatch selected/src/core/tw/core/WorldKey.java
+REJECT staged changed source staged SHA mismatch src/core/tw/core/WorldKey.java
+REJECT staged missing source missing/extra staged source/fixture ['src/core/tw/core/WorldKey.java']
+REJECT staged extra source missing/extra staged source/fixture ['src/research/Unexpected.java']
+REJECT staged changed native fixture staged SHA mismatch fixtures/A2-native.tsv
+STATIC_NEGATIVES_PASS 11 compiler not exercised; actual payload verified, historical external paths not required

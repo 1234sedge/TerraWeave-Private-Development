@@ -1,0 +1,56 @@
+{
+  "actualBothSHA": "a32ef284ad07a1a4f9e0ae6d2e046cbacb6253a65c07976cb104000e4d43b43f",
+  "actualGOLDOriginalFaces": 544,
+  "actualGOLDPatch": 289,
+  "actualGOLDSourceUnique": 337,
+  "actualWater": "UNKNOWN",
+  "budgets": [
+    1,
+    128,
+    289
+  ],
+  "checksEachRun": 7013,
+  "compiledClasses": 402,
+  "coreChanges": 0,
+  "coreClasses": 255,
+  "coreSources": 36,
+  "crossDomainAuthority": "NOT_IMPLEMENTED",
+  "cuts": [
+    {
+      "exteriorAfterUnion": 68,
+      "left": 136,
+      "physicalCutFaces": 17,
+      "right": 153,
+      "rightX0": 21760
+    },
+    {
+      "exteriorAfterUnion": 68,
+      "left": 153,
+      "physicalCutFaces": 17,
+      "right": 136,
+      "rightX0": 21761
+    }
+  ],
+  "engineeringBaseline": 85,
+  "entrySHA": "71b289643822fb05fff2babec224789e93b3d7a17b484d7bdb28747822e949c7",
+  "existingRealMarginColumns": 3,
+  "expectedRejectionsEachRun": 23,
+  "expectedTypeNegatives": 2,
+  "fixtures": 43,
+  "gatesPassed": 46,
+  "globalMarineCompleteness": "NOT_WITNESSED",
+  "newActualWorldColumns": 0,
+  "newScore": "no increase from validation alone",
+  "newVerificationClasses": 5,
+  "newVerificationSources": 1,
+  "oldClassesByteIdentical": 397,
+  "oldSourcesByteIdentical": 90,
+  "sourceCount": 91,
+  "sourceLockSHA": "9df2f50f29fde19f3a9910ad9ea7f5e00ce9b5cc63f00d5f3e50e896a58a0641",
+  "stage": "S2 finite real marine source reassembly and thin-opening risk gate",
+  "staticNegatives": 11,
+  "status": "SPECIALIZED_RESEARCH_PASS_OVERALL_HOLD",
+  "technicalDebtBaseline": 15,
+  "vaporMerge": "PAUSED_NOT_MERGED",
+  "verificationResearchClasses": 147
+}

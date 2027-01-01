@@ -1,0 +1,61 @@
+{
+  "external_archives": {
+    "46": {
+      "bytes": 3385272,
+      "library_file_id": "[PRIVATE_ARCHIVE_REFERENCE_USE_SHA256]",
+      "sha256": "32595cb7e7ab05a342ac73749e4e14f849c488821a09ffbd0989dc3c8f7538af"
+    },
+    "47": {
+      "bytes": 3476947,
+      "library_file_id": "[PRIVATE_ARCHIVE_REFERENCE_USE_SHA256]",
+      "sha256": "9d4ff124beb6d7a0f026774e6b1ce7acf6455571415a98e183b9a6e21a8a6de8"
+    },
+    "Linux46-red": {
+      "library_file_id": "[PRIVATE_ARCHIVE_REFERENCE_USE_SHA256]",
+      "sha256": "a3a7b92bd3919be7f33e67627bb793c7b92ea0c09426eef7ad8d5c29838b51b5"
+    },
+    "Q1": {
+      "bytes": 896339,
+      "diagnostic_jar_sha256": "e14473ae708e65e618f9c2272c9ae4316f32e28ad2f2799ecaf2fa099c81fb16",
+      "library_file_id": "[PRIVATE_ARCHIVE_REFERENCE_USE_SHA256]",
+      "sha256": "a7cedef47079cf45e4955772d495a85a49d6af7485be41fa83b1e4bba6aebece"
+    },
+    "R11s": {
+      "jar_sha256": "f25dc6e8b60b2559f00f274793d5b9d91bf4b9ae0d19381b8b655a0363454482",
+      "source_archive_sha256": "bd035e8f0363307cf1d231a71a684e285c41ed1328babfaf07644c3fb2b9a169"
+    },
+    "R12": {
+      "full_archive_sha256": "a5f4ff689633fe6b0088f088017d674675afc7fb501af38c3e31035f776054ac",
+      "jar_sha256": "7de67a7392eb090ec634c4d66a04e83e5395cc020b0918235ef6ac363378562d",
+      "source_archive_sha256": "e4f6f6d47fb311c03b3ecb95d37265c86871431120a086f984b9059afd7d3d47"
+    },
+    "Windows-checkpoint-v3b": {
+      "bytes": 154058,
+      "library_file_id": "[PRIVATE_ARCHIVE_REFERENCE_USE_SHA256]",
+      "sha256": "0deaebc44b5ff4a3f8be022d599147cba24463d618a91bc963aa982a448ff8f2"
+    }
+  },
+  "initial_commit": "d3298f4cf2e1fda6e6a07ac95a62722a1da74245",
+  "mapped_dependencies_sha256": {
+    "neoforge-21.1.268-minecraft-merged.jar": "f920ac29c36e6d8f6e2c7edffdb340cbe91cd4d892d8d14eaf53494672afec9e",
+    "neoforge-21.1.268-minecraft-resources-aka-client-extra.jar": "8e9cf6f4b6eafb1c6bf745a67a61dd1736f31865cad409e5b2bec918667dab5e",
+    "neoforge-21.1.268-minecraft-sources.jar": "3e41d1041cf3220b631b6459ede67fc911443f46a5b2c1ef7193fabcac51b5e4",
+    "neoforge-21.1.268-minecraft.jar": "cc662c36703b9e0d505c7b40e85350489b6618d17d6a106e164564861da17f2e"
+  },
+  "note": "External evidence and dependency binaries must remain outside Git. No remote upload or installation authorized by this local record.",
+  "original_import_manifest_sha256": "654059a912f96831437c2021d85ccbb73c739f6c35deddedd0672ecdf5103e09",
+  "payload_source_lock_sha256": "e4188719a336c00c8d907d59338ed5bcd4c9664857329ed0b2235b88fab5752b",
+  "schema": "tw-local-artifacts-v1",
+  "status": "HOLD / Q1 diagnosis only",
+  "toolchain": {
+    "gradle": "8.9",
+    "gradle_distribution_sha256": "d725d707bfabd4dfdc958c624003b3c80accc03f7037b5122c4b1d0ef15cecab",
+    "java": "21.0.13.1+2",
+    "minecraft": "1.21.1",
+    "moddev": "1.0.24",
+    "neoforge": "21.1.268",
+    "parchment": "2024.11.17",
+    "windows_jna_platform_sha256": "ae4caceb3840730c2537f9b7fb55a01baba580286b4122951488bcee558c2449",
+    "windows_jna_sha256": "34ed1e1f27fa896bca50dbc4e99cf3732967cec387a7a0d5e3486c09673fe8c6"
+  }
+}

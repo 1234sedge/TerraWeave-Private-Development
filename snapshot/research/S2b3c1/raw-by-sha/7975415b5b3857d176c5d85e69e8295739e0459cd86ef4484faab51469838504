@@ -1,0 +1,11 @@
+OVERLAY_LOCK_PASS source 2 exact paths and bytes, prior baseline and pinned manifest verified
+OVERLAY_LOCK_REJECT missing/extra overlay source ['tw/geo/GoldMarineWindFunnelProbe.java']
+OVERLAY_LOCK_REJECT missing/extra overlay source ['tw/geo/P3UnusedExtra.java']
+OVERLAY_LOCK_REJECT overlay SHA mismatch tw/geo/GoldMarineWindFunnelProbe.java
+OVERLAY_LOCK_REJECT pinned manifest SHA mismatch source
+OVERLAY_LOCK_PASS class 17 exact paths and bytes, prior baseline and pinned manifest verified
+OVERLAY_LOCK_REJECT missing/extra overlay class ['tw/geo/GoldMarineWindFunnelProbe$BoundDirection.class']
+OVERLAY_LOCK_REJECT missing/extra overlay class ['tw/geo/P3UnusedExtra.class']
+OVERLAY_LOCK_REJECT overlay SHA mismatch tw/geo/GoldMarineWindFunnelProbe$BoundDirection.class
+OVERLAY_LOCK_REJECT pinned manifest SHA mismatch class
+P3_OVERLAY_NEGATIVES_PASS 8 (source/class missing, extra, changed, pinned lock mutation), positive=2, Python -OO

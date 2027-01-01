@@ -1,0 +1,7 @@
+region	goldSeed	seed	pitch	points	openPerimeter	strictUnique	strictNoDescent	strictTies	plateausRanked	sameIntegerAlongStrict	lowerIntegerAlongStrict	noIntegerDescentAll	olduseFlatIntegerAlt	diagonals	noWeakIntegerFaceBridge	noWeakContinuousFaceBridge	strictTraceReachesPerimeter	strictTraceInteriorStops	strictDistinctTargets	strictLongestPath	hypotheticalRaisedPoints	maxHypotheticalRise	declaredOutlets	water
+s1b1-gold-center64-p1	1	6542668978087074185	1	4096	252	3844	0	0	0	3277	567	3270	7	3699	0	0	3844	0	123	62	0	0x0.0p0	0	UNKNOWN
+s1b1-42-crossing64-p1	0	42	1	4096	252	3844	0	0	0	1	3843	0	1	1768	0	0	3844	0	104	62	0	0x0.0p0	0	UNKNOWN
+s1a-lowland-32-v5	1	6542668978087074185	1	1024	124	900	0	0	0	858	42	855	3	564	0	0	900	0	29	30	0	0x0.0p0	0	UNKNOWN
+s1a-independent-32-v5	0	-6139345139156314073	1	1024	124	900	0	0	0	863	37	863	0	740	0	0	900	0	62	30	0	0x0.0p0	0	UNKNOWN
+42-volcano	0	42	4	4225	256	3962	7	0	0	98	3864	94	11	1629	2	5	2505	1457	144	53	51	0x1.748297d8622ap2	0	UNKNOWN
+gold-mountain	1	6542668978087074185	16	4225	256	3969	0	0	0	246	3723	201	45	2314	0	0	3969	0	192	50	0	0x0.0p0	0	UNKNOWN

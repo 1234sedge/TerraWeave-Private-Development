@@ -1,0 +1,69 @@
+{
+  "coreInputs": [
+    {
+      "path": "src/core/tw/core/WorldKey.java",
+      "sha256": "6da83ae470980ad95592f4bc565f756e7d80b76ab8109ab723f17ec78bb27330"
+    },
+    {
+      "path": "src/core/tw/land/LandResidual.java",
+      "sha256": "c23f2f9d41f0a1d9a5c60c853b0dec400a15adc92997254a5b85b0ce8bf7f0f5"
+    },
+    {
+      "path": "src/core/tw/land/FaceTopology.java",
+      "sha256": "68f7aeb61835008a1963e4087f2193203b176430d63d47e607d3eacb21de2935"
+    },
+    {
+      "path": "src/core/tw/land/EpochSettlement.java",
+      "sha256": "06cdca28163b8ced4abb608f011c01d1129fbce679ad10ecbd1a52d2f839f5af"
+    },
+    {
+      "path": "src/core/tw/land/CheckpointCodec.java",
+      "sha256": "689ff9845add69896b384515652eb79101fb3c73267df2ac4798b994ecb56002"
+    },
+    {
+      "path": "src/core/tw/land/CheckpointStore.java",
+      "sha256": "220dbe34053a6bf72839764a8b7e29501a2cc72e47c08a421ff6ec74b39834d1"
+    }
+  ],
+  "format": "tw-optional-checkpoint-v1",
+  "javaMajor": 21,
+  "jnaPlatformSHA": "ae4caceb3840730c2537f9b7fb55a01baba580286b4122951488bcee558c2449",
+  "jnaSHA": "34ed1e1f27fa896bca50dbc4e99cf3732967cec387a7a0d5e3486c09673fe8c6",
+  "noJnaMarker": "NO_JNA_SAFE_REJECT assertions=2",
+  "oldVerificationInputs": [
+    {
+      "path": "src/verification/tw/land/SealedSyntheticFixture.java",
+      "sha256": "14624f68cfc8e21c56f80386651aff18fb630da5f4cb5a16003faf9ead490437"
+    },
+    {
+      "path": "src/verification/tw/land/Slice03Gate.java",
+      "sha256": "f0964fc342c7ab40fe6e0221ba113ca541700bdb531204bfb6cb387c7362b089"
+    }
+  ],
+  "originalWindowsV3BEvidenceSHA": "0deaebc44b5ff4a3f8be022d599147cba24463d618a91bc963aa982a448ff8f2",
+  "payloadSourceLockSHA": "e4188719a336c00c8d907d59338ed5bcd4c9664857329ed0b2235b88fab5752b",
+  "platformInputs": [
+    {
+      "path": "src/platform/tw/land/WindowsCheckpointStores.java",
+      "sha256": "36bf6a15dc2cb779282dd0eb88d0c81c41fa603155ce0b38206288a961078ac6"
+    }
+  ],
+  "testedStandaloneWindowsProfile": "Windows fixed local NTFS x64, JDK21.0.13.1+2, exact JNA 5.14.0 (b0), trusted dedicated directory and cooperating callers; no NeoForge loader proof",
+  "windowsExistenceMarker": "WINDOWS_EXISTENCE_V3B_PASS assertions=",
+  "windowsGateMarker": "WINDOWS_CHECKPOINT_CANDIDATE_PASS assertions=",
+  "windowsProtocolMarker": "WINDOWS_PROTOCOL_V3_GREEN assertions=37",
+  "windowsVerificationInputs": [
+    {
+      "path": "src/verification/tw/land/WindowsCheckpointGate.java",
+      "sha256": "dc9014ac3f6c16226daff2bf9be02af361816432c3b35629fd6a40ffc74fcfb6"
+    },
+    {
+      "path": "src/verification/tw/land/WindowsCheckpointProtocolGate.java",
+      "sha256": "4f114c2eaed079a0892ba716ebc44142c6be09a660c016370598d92bcb55ba65"
+    },
+    {
+      "path": "src/verification/tw/land/WindowsCheckpointExistenceGate.java",
+      "sha256": "9003ed89acaef1900df72a55d05db477eb58d1422a3c044ab0df1f1710253b2f"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Q1/47 local outputs only; frozen native inputs under payload/fixtures are tracked.
+**/.gradle/
+**/build/
+**/run/
+**/runs/
+**/__pycache__/
+*.class
+*.jar
+!q1/gradle/wrapper/gradle-wrapper.jar
+*.zip
+*.tar.xz
+*.bundle
+/q1/evidence/*
+!/q1/evidence/classpath.init.gradle
+/optional-windows/repro-*/
+/saves/
+/world/
+/world_nether/
+/world_the_end/
+/out/
+/logs/

@@ -1,0 +1,14 @@
+actual all-high gaussian: Triple[land=1.0, elevation=380.99999999999994, depth=0.0], elevationBoundULP=-1.0
+actual all-low gaussian:  Triple[land=0.0, elevation=0.0, depth=119.00000000000003], depthBoundULP=2.0
+actual 540 blended patterns maxE=0x1.7cfffffffffffp8 (-1.0 ULP), maxD=0x1.dc00000000002p6 (2.0 ULP), maxJointE=2.842170943040401E-14, maxJointD=3.552713678800501E-14
+invalid elevation +MAX REJECTED outside physical planetary support domain
+invalid depth +MAX REJECTED outside physical planetary support domain
+invalid elevation clearly above 381 REJECTED outside physical planetary support domain
+invalid depth clearly above 119 REJECTED outside physical planetary support domain
+invalid all sea with positive elevation REJECTED outside physical planetary support domain
+invalid all land with positive ocean depth REJECTED outside physical planetary support domain
+invalid half land with excess elevation REJECTED outside physical planetary support domain
+invalid half land with excess depth REJECTED outside physical planetary support domain
+invalid all land with zero elevation REJECTED outside physical planetary support domain
+invalid all sea with zero depth REJECTED outside physical planetary support domain
+PLANETARY_PHYSICAL_GATE checks=2716 violations=0

@@ -1,0 +1,4 @@
+region	x0	x1	z0	z1	step	requestedWindowPoints	reusedUnique	newActual	newResolved	newUnavailable
+valley-north8	21120	21568	-8832	-8688	8	1083	309	774	774	0
+valley-south8	21120	21568	-8336	-8192	8	1083	260	823	823	0
+peak-west1	20040	20072	-8560	-8528	1	1089	167	922	922	0

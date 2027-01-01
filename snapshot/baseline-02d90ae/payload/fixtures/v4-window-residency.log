@@ -1,0 +1,7 @@
+seed=6542668978087074185 workload=active n=256 observedWindowChanges=1 sameWindowAtBoundary=255 noWindow=0 peakUniqueStations=1 peakListRefs=2 peakChainCenters=6 peakFine=121 peakMotion=20 peakContinental=169
+seed=6542668978087074185 workload=scatter n=256 observedWindowChanges=122 sameWindowAtBoundary=132 noWindow=2 peakUniqueStations=2 peakListRefs=3 peakChainCenters=12 peakFine=1017 peakMotion=1023 peakContinental=1011
+seed=42 workload=active n=256 observedWindowChanges=1 sameWindowAtBoundary=255 noWindow=0 peakUniqueStations=1 peakListRefs=2 peakChainCenters=6 peakFine=126 peakMotion=18 peakContinental=169
+seed=42 workload=scatter n=256 observedWindowChanges=104 sameWindowAtBoundary=151 noWindow=1 peakUniqueStations=2 peakListRefs=3 peakChainCenters=12 peakFine=1018 peakMotion=1017 peakContinental=1013
+seed=-6139345139156314073 workload=active n=256 observedWindowChanges=1 sameWindowAtBoundary=255 noWindow=0 peakUniqueStations=0 peakListRefs=0 peakChainCenters=0 peakFine=132 peakMotion=20 peakContinental=156
+seed=-6139345139156314073 workload=scatter n=256 observedWindowChanges=121 sameWindowAtBoundary=133 noWindow=2 peakUniqueStations=2 peakListRefs=3 peakChainCenters=12 peakFine=1010 peakMotion=1024 peakContinental=1024
+PASS late window owner/residency checks=5527; counts do not measure full retained heap

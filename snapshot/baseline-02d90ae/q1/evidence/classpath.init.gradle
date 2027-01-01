@@ -1,0 +1,26 @@
+import java.security.MessageDigest
+gradle.projectsEvaluated {
+    def p = gradle.rootProject
+    p.tasks.named("compileJava") {
+        doFirst {
+            def rows = []
+            def digest = { File f ->
+                def md = MessageDigest.getInstance("SHA-256")
+                f.withInputStream { input ->
+                     byte[] buf = new byte[65536]
+                     for (int n; (n = input.read(buf)) > 0;) md.update(buf,0,n)
+                }
+                md.digest().encodeHex().toString()
+            }
+            classpath.files.sort { a,b -> a.name <=> b.name ?: a.absolutePath <=> b.absolutePath }.each { File f ->
+                if (!f.isFile()) throw new GradleException("Unexpected non-file compile classpath entry: " + f.name)
+                def lower=f.name.toLowerCase(Locale.ROOT)
+                if (lower.contains("terraweave") || lower.contains("wegener"))
+                    throw new GradleException("Legacy TerraWeave binary must not appear on Q1 classpath: " + f.name)
+                rows << (digest(f)+"\t"+f.length()+"\t"+f.name)
+            }
+            new File(p.projectDir,"evidence/actual-compile-classpath.tsv").setText(rows.join("\n")+"\n","UTF-8")
+            logger.lifecycle("Q1_COMPILE_CLASSPATH_ENTRIES="+rows.size())
+        }
+    }
+}

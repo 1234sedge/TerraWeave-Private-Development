@@ -1,0 +1,19 @@
+actual raw256 range [-21.992346,9.656555], count=16
+direct existing cap(-1e9)=-0x1.cp5 cap(1e9)=0x1.bbffffffffffdp8
+valid H=-0x1.cp5 ACCEPTED rows=256
+valid H=-0x1.bffffffffffffp5 ACCEPTED rows=256
+valid H=-0x1.cp5 ACCEPTED rows=256
+valid H=0x0.0p0 ACCEPTED rows=256
+valid H=-0x1.5fe0a66ac0fbap4 ACCEPTED rows=256
+valid H=0x1.35028010ccb62p3 ACCEPTED rows=256
+valid H=0x1.bbffffffffffdp8 ACCEPTED rows=256
+valid H=0x1.bbfffffffffffp8 ACCEPTED rows=256
+valid H=0x1.bcp8 ACCEPTED rows=256
+invalid H=0x1.fffffffffffffp1023 REJECTED outside capped macro receipt height domain
+invalid H=-0x1.fffffffffffffp1023 REJECTED outside capped macro receipt height domain
+invalid H=-0x1.c000000000001p5 REJECTED outside capped macro receipt height domain
+invalid H=0x1.bc00000000001p8 REJECTED outside capped macro receipt height domain
+invalid H=NaN REJECTED outside capped macro receipt height domain
+invalid H=Infinity REJECTED outside capped macro receipt height domain
+invalid H=-Infinity REJECTED outside capped macro receipt height domain
+HEIGHT_DOMAIN_GATE checks=2324 violations=0

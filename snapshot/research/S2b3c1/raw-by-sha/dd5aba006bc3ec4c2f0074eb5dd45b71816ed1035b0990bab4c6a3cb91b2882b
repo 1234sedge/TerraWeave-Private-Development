@@ -1,0 +1,14 @@
+valid actual ACCEPTED rows=256 parents=[0.0, 0.0, 0.0, 0.0]
+valid uniform H=-56.0 ACCEPTED rows=256 parents=[0.0, 0.0, 0.0, 0.0]
+valid uniform H=40.0 ACCEPTED rows=256 parents=[0.0, 0.0, 0.0, 0.0]
+valid uniform H=60.0 ACCEPTED rows=256 parents=[0.0, 0.0, 0.0, 0.0]
+valid uniform H=63.0 ACCEPTED rows=256 parents=[0.5, 0.5, 0.5, 0.5]
+valid uniform H=66.0 ACCEPTED rows=256 parents=[1.0, 1.0, 1.0, 1.0]
+valid uniform H=80.0 ACCEPTED rows=256 parents=[1.0, 1.0, 1.0, 1.0]
+valid uniform H=444.0 ACCEPTED rows=256 parents=[1.0, 1.0, 1.0, 1.0]
+valid transition ACCEPTED rows=256 parents=[0.3101851851851852, 0.3101851851851852, 0.5648148148148149, 0.5648148148148149]
+invalid all40 but land=1 REJECTED local land fraction disagrees with settled cells
+invalid all80 but land=0 REJECTED local land fraction disagrees with settled cells
+invalid transition parent one ULP stale REJECTED local land fraction disagrees with settled cells
+valid same-key changed but internally consistent ACCEPTED rows=256 parents=[0.0, 0.0, 0.0, 0.0]
+LAND_FRACTION_GATE checks=55 violations=0

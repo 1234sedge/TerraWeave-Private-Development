@@ -1,0 +1,6 @@
+REJECTED point model mismatch
+REJECTED point NaN
+REJECTED AABB extreme
+REJECTED AABB nextUp
+REJECTED AABB reverse
+PASS green accepted=0 rejected=5

@@ -1,0 +1,15 @@
+active unplanned raw256 IllegalArgumentException unchanged=true raw256Delta=0 raw1024Delta=0 rossbyDelta=0 blockedDelta=0
+active unplanned planet AssertionError unchanged=true raw256Delta=0 raw1024Delta=0 rossbyDelta=0 blockedDelta=0
+active unplanned rossby AssertionError unchanged=true raw256Delta=0 raw1024Delta=0 rossbyDelta=0 blockedDelta=0
+active unplanned wind AssertionError unchanged=true raw256Delta=0 raw1024Delta=0 rossbyDelta=0 blockedDelta=0
+active wrong macro chunk IllegalArgumentException unchanged=true raw256Delta=0 raw1024Delta=0 rossbyDelta=0 blockedDelta=0
+H	6542668978087074185	78b711f9977cd35c831d2a3eb0c4e33cac9632c866be04201ede17243510f458	0
+closed low-latitude Rossby IllegalStateException unchanged=true raw256Delta=0 raw1024Delta=0 rossbyDelta=0 blockedDelta=0
+closed wind IllegalStateException unchanged=true raw256Delta=0 raw1024Delta=0 rossbyDelta=0 blockedDelta=0
+closed planet IllegalStateException unchanged=true raw256Delta=0 raw1024Delta=0 rossbyDelta=0 blockedDelta=0
+closed raw256 IllegalStateException unchanged=true raw256Delta=0 raw1024Delta=0 rossbyDelta=0 blockedDelta=0
+closed cap IllegalStateException unchanged=true raw256Delta=0 raw1024Delta=0 rossbyDelta=0 blockedDelta=0
+closed wrong macro chunk IllegalStateException unchanged=true raw256Delta=0 raw1024Delta=0 rossbyDelta=0 blockedDelta=0
+closed remote planet IllegalStateException unchanged=true raw256Delta=0 raw1024Delta=0 rossbyDelta=0 blockedDelta=0
+closed remote rossby IllegalStateException unchanged=true raw256Delta=0 raw1024Delta=0 rossbyDelta=0 blockedDelta=0
+STAGE_OWNER_GATE checks=35 violations=0

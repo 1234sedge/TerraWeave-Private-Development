@@ -1,0 +1,2 @@
+RawBedNotActualAir.java:4:29: compiler.err.cant.apply.symbol: kindname.method, sample, tw.surface.InitialSurfaceH0.Mapping,java.util.List<tw.surface.SurfaceContract.Column>, tw.surface.InitialSurfaceH0.Mapping,java.util.List<tw.surface.SurfaceContract.BedCandidate>, kindname.class, tw.geo.AirReferenceScope, (compiler.misc.no.conforming.assignment.exists: (compiler.misc.incompatible.bounds: E, (compiler.misc.eq.bounds: tw.surface.SurfaceContract.Column), (compiler.misc.lower.bounds: tw.surface.SurfaceContract.BedCandidate)))
+1 error

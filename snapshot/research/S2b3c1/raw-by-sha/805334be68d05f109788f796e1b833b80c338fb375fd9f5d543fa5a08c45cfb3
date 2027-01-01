@@ -1,0 +1,22 @@
+WINDOW east-priority16 points=2231 reused=1687 new=544 resolved=544 unavailable=0
+WINDOW east-valley8 points=2565 reused=667 new=1898 resolved=1898 unavailable=0
+WINDOW peak8 points=81 reused=25 new=56 resolved=56 unavailable=0
+WINDOW profile-central1 points=1249 reused=110 new=1139 resolved=1139 unavailable=0
+WINDOW profile-north1 points=449 reused=57 new=392 resolved=392 unavailable=0
+WINDOW profile-south1 points=449 reused=57 new=392 resolved=392 unavailable=0
+WINDOW peak1 points=1089 reused=53 new=1036 resolved=1036 unavailable=0
+WINDOW valley1 points=1089 reused=53 new=1036 resolved=1036 unavailable=0
+WINDOW core16-NW points=4225 reused=1889 new=2336 resolved=2336 unavailable=0
+WINDOW core16-NE points=4225 reused=2449 new=1776 resolved=1776 unavailable=0
+WINDOW core16-SW points=4225 reused=1905 new=2320 resolved=2320 unavailable=0
+WINDOW core16-SE points=4225 reused=1921 new=2304 resolved=2304 unavailable=0
+PRIMARY complete new=15229 all=BASE+PRIMARY; peakFoot=OPEN water=UNKNOWN
+WINDOW outer-ring32 points=9409 reused=4225 new=5184 resolved=5184 unavailable=0
+CONTROLS all=64 exact frozen sources/H0; seeds=3
+SEAM_CHECKS unique=128 replays=512 exact
+GEOLOGY anchors=56 exactPublicRaw=56 unavailable=0 (proxy only, no new height authority)
+S1B2A_MEASUREMENT_PASS new=20413 previousRows=22915 unique=41967 controls=64 seam=512 rawAnchors=56 checks=219529; no production change; no mountain foot certification
+EVIDENCE actual-h0-additions.tsv d7ef24999513e001309333a7bdc690f4f2b0daac80bfc654f5a794cf62534d8d
+EVIDENCE sampling-ledger.tsv 43d7d12198325c82a0ef118b87c1ab2ea0f409051f563730a28a0e79080ea0e1
+EVIDENCE control-seam-replays.tsv 7e00be957ee8ccae3014f14b91c8e7d9ef5426fe8665cf717103a38844236a05
+EVIDENCE geology-anchors.tsv 96f478a81771dfabb2389f3d3cda91f2471f62ec82a62d73e7c3217e5af4deb5
