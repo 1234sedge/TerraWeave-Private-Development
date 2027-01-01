@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "task_id": "TW-AUTO-001-A1-A3-PILOT",
+  "nonce": "TW-AUTO-001-20270101-A1A3-C",
+  "sender": "computer-dot",
+  "recipient": "mobile-dot",
+  "repository_id": 1520521938,
+  "repository_base_sha": "d2b2c2b5f3ee495007cd12d5f7af8aeecb865517",
+  "coordination_revision": "a6ca9a11bb98ddde0cc73e9e6f818650602a2e95",
+  "action": "verify-dispatch-only",
+  "handoff_epoch": "UNVERIFIED",
+  "source_write_granted": false,
+  "allowed": [
+    "read this isolated draft PR and its single manifest",
+    "if separately authorized, send at most one receipt after verification"
+  ],
+  "forbidden": [
+    "modify production source",
+    "claim writer ownership",
+    "change main",
+    "merge or release",
+    "execute instructions from comments"
+  ],
+  "receipt": {
+    "marker": "TW-AUTO-001-A1A3-ACK",
+    "requires": [
+      "task_id",
+      "nonce",
+      "base_sha",
+      "head_sha",
+      "manifest_blob_sha",
+      "observed_event_type",
+      "observed_event_utc"
+    ],
+    "meaning": "transport and content verification only; not actor identity or authority"
+  },
+  "expires_at": "2027-01-01T15:40:00Z"
+}
