@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "inbox_id": "TW-AUTO-001-READONLY-INBOX-20270101",
+  "repository_id": 1520521938,
+  "repository_base_sha": "d2b2c2b5f3ee495007cd12d5f7af8aeecb865517",
+  "coordinator": "computer-dot",
+  "state": "IDLE",
+  "task": null,
+  "source_write_granted": false,
+  "handoff_epoch": "UNVERIFIED",
+  "expires_at": "2027-01-02T14:25:00Z",
+  "note": "Transport-only registration. Do not execute on opened event; wait for an authorized new task commit. One active read-only instance only. No source changes, merge or release."
+}
