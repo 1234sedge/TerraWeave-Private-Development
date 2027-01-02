@@ -1,0 +1,129 @@
+phase03-integration-study/design/CoreWindowWitness.java:2: error: package tw.core does not exist
+import tw.core.WorldKey;
+              ^
+phase03-integration-study/design/CoreWindowWitness.java:3: error: package tw.core does not exist
+import tw.core.HillResearchRule;
+              ^
+phase03-integration-study/design/CoreWindowWitness.java:4: error: package tw.geo does not exist
+import tw.geo.AirReferenceScope;
+             ^
+phase03-integration-study/design/CoreWindowWitness.java:5: error: package tw.surface does not exist
+import tw.surface.InitialSurfaceH0;
+                 ^
+phase03-integration-study/design/CoreWindowWitness.java:6: error: package tw.surface does not exist
+import static tw.surface.SurfaceContract.*;
+                        ^
+phase03-integration-study/design/CoreWindowWitness.java:7: error: package tw.hydro.SurfaceDrainage does not exist
+import tw.hydro.SurfaceDrainage.Grid;
+                               ^
+phase03-integration-study/design/CoreWindowWitness.java:8: error: package tw.experiment does not exist
+import tw.experiment.H3AssumedRunoff;
+                    ^
+phase03-integration-study/design/CoreWindowWitness.java:9: error: package tw.experiment does not exist
+import tw.experiment.E1AssumedSlopeTransport;
+                    ^
+phase03-integration-study/design/CoreWindowWitness.java:13: error: cannot find symbol
+  for(Class<?> c:List.of(WorldKey.class,HillResearchRule.class,AirReferenceScope.class,H3AssumedRunoff.class,E1AssumedSlopeTransport.class)){
+                         ^
+  symbol:   class WorldKey
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:13: error: cannot find symbol
+  for(Class<?> c:List.of(WorldKey.class,HillResearchRule.class,AirReferenceScope.class,H3AssumedRunoff.class,E1AssumedSlopeTransport.class)){
+                                        ^
+  symbol:   class HillResearchRule
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:13: error: cannot find symbol
+  for(Class<?> c:List.of(WorldKey.class,HillResearchRule.class,AirReferenceScope.class,H3AssumedRunoff.class,E1AssumedSlopeTransport.class)){
+                                                               ^
+  symbol:   class AirReferenceScope
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:13: error: cannot find symbol
+  for(Class<?> c:List.of(WorldKey.class,HillResearchRule.class,AirReferenceScope.class,H3AssumedRunoff.class,E1AssumedSlopeTransport.class)){
+                                                                                       ^
+  symbol:   class H3AssumedRunoff
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:13: error: cannot find symbol
+  for(Class<?> c:List.of(WorldKey.class,HillResearchRule.class,AirReferenceScope.class,H3AssumedRunoff.class,E1AssumedSlopeTransport.class)){
+                                                                                                             ^
+  symbol:   class E1AssumedSlopeTransport
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:15: error: cannot find symbol
+   if(!url.equals(WorldKey.class.getProtectionDomain().getCodeSource().getLocation()))throw new AssertionError("classpath shadow "+c);
+                  ^
+  symbol:   class WorldKey
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:19: error: cannot find symbol
+   var g=seed==42?new Grid(-9308,-6128,25,25,1):new Grid(20860,-9604,9,9,1);
+                      ^
+  symbol:   class Grid
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:19: error: cannot find symbol
+   var g=seed==42?new Grid(-9308,-6128,25,25,1):new Grid(20860,-9604,9,9,1);
+                                                    ^
+  symbol:   class Grid
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:20: error: cannot find symbol
+   var old=new WorldKey("09-public-macro-map",seed,"overworld","reference");var candidate=HillResearchRule.candidateWorld(old);
+               ^
+  symbol:   class WorldKey
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:20: error: cannot find symbol
+   var old=new WorldKey("09-public-macro-map",seed,"overworld","reference");var candidate=HillResearchRule.candidateWorld(old);
+                                                                                          ^
+  symbol:   variable HillResearchRule
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:21: error: cannot find symbol
+   var cols=new ArrayList<Column>();for(int i=0;i<g.size();i++)cols.add(g.column(i));
+                          ^
+  symbol:   class Column
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:22: error: cannot find symbol
+   var s=new ArrayList<AirReferenceScope>();
+                       ^
+  symbol:   class AirReferenceScope
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:24: error: cannot find symbol
+    var p=new VerticalProfile(w,"S1a-test-overworld-v1",-64,320,63);
+              ^
+  symbol:   class VerticalProfile
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:25: error: package InitialSurfaceH0 does not exist
+    var mapping=new InitialSurfaceH0.Mapping(p,0,160,64,304);
+                                    ^
+phase03-integration-study/design/CoreWindowWitness.java:26: error: cannot find symbol
+    var h=AirReferenceScope.sample(mapping,cols);s.add(h);
+          ^
+  symbol:   variable AirReferenceScope
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:31: error: cannot find symbol
+    if(a.water().state()!=WaterState.UNKNOWN||b.water().state()!=WaterState.UNKNOWN||a.water().waterHeadY().isPresent()||b.water().waterHeadY().isPresent())throw new AssertionError("water fabricated");
+                          ^
+  symbol:   variable WaterState
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:31: error: cannot find symbol
+    if(a.water().state()!=WaterState.UNKNOWN||b.water().state()!=WaterState.UNKNOWN||a.water().waterHeadY().isPresent()||b.water().waterHeadY().isPresent())throw new AssertionError("water fabricated");
+                                                                 ^
+  symbol:   variable WaterState
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:43: error: cannot find symbol
+     var r=H3AssumedRunoff.bind(h,h.revision(),g);var e=E1AssumedSlopeTransport.bind(h,h.revision(),g);
+           ^
+  symbol:   variable H3AssumedRunoff
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:43: error: cannot find symbol
+     var r=H3AssumedRunoff.bind(h,h.revision(),g);var e=E1AssumedSlopeTransport.bind(h,h.revision(),g);
+                                                        ^
+  symbol:   variable E1AssumedSlopeTransport
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:48: error: cannot find symbol
+   try{H3AssumedRunoff.bind(a,b.revision(),g);throw new AssertionError("cross rule accepted");}catch(IllegalArgumentException x){rejects++;}
+       ^
+  symbol:   variable H3AssumedRunoff
+  location: class CoreWindowWitness
+phase03-integration-study/design/CoreWindowWitness.java:49: error: cannot find symbol
+   try{E1AssumedSlopeTransport.bind(a,b.revision(),g);throw new AssertionError("cross rule accepted");}catch(IllegalArgumentException x){rejects++;}
+       ^
+  symbol:   variable E1AssumedSlopeTransport
+  location: class CoreWindowWitness
+29 errors
+error: compilation failed

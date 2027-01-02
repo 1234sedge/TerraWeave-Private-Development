@@ -1,0 +1,47 @@
+{
+  "private_package_sha256": "3c92d163c06b4d1e3ae0f7d1a97d91bdc869d445f6a0b4d74a0124034858f5d0",
+  "files": [
+    {
+      "path": "phase03-integration-study/experiment/final/b2b/actual.tsv",
+      "bytes": 171055,
+      "sha256": "9f3cc3714755559402e8b12aa6f8dd20c43132c47cf83f165da56531451b17ac",
+      "git_blob": "140e3161a9bb6b0921f4a621603fcd08f861e0d4"
+    },
+    {
+      "path": "phase03-integration-study/experiment/final/b2b/halo.tsv",
+      "bytes": 11559,
+      "sha256": "4718fc112ff042e8730066c535d7aec29fa3667b8f33409718affd7e1faf7922",
+      "git_blob": "660ea7571fd4b2b922f0894e18e54cad0a23981f"
+    },
+    {
+      "path": "phase03-integration-study/experiment/final/da-forward.tsv",
+      "bytes": 272508,
+      "sha256": "f5603fcbbb6d0ce9233aee4d0ac36e9af32c2fb9e83538ccf3716bb41f306473",
+      "git_blob": "3380bfdc7f6b33342c2e4db8f09c74616ac12dbd"
+    },
+    {
+      "path": "phase03-integration-study/experiment/final/da-reverse.tsv",
+      "bytes": 272508,
+      "sha256": "f5603fcbbb6d0ce9233aee4d0ac36e9af32c2fb9e83538ccf3716bb41f306473",
+      "git_blob": "3380bfdc7f6b33342c2e4db8f09c74616ac12dbd"
+    },
+    {
+      "path": "phase03-integration-study/experiment/final/e1.tsv",
+      "bytes": 134480,
+      "sha256": "1a3cde30466e6fbe0671b702f38faf0f91541e1bace81ecaec64c85c7a91d459",
+      "git_blob": "e2c49e9baf326bd9331f80fa20ebfeff0466c74f"
+    },
+    {
+      "path": "phase03-integration-study/experiment/final/ea-reverse.tsv",
+      "bytes": 272508,
+      "sha256": "f5603fcbbb6d0ce9233aee4d0ac36e9af32c2fb9e83538ccf3716bb41f306473",
+      "git_blob": "3380bfdc7f6b33342c2e4db8f09c74616ac12dbd"
+    },
+    {
+      "path": "phase03-integration-study/experiment/final/h3.tsv",
+      "bytes": 78396,
+      "sha256": "f6d3eca6705ccad69ca936abe2fc1d505d3523c897f2182ced206bc7e0050392",
+      "git_blob": "cce0ca4d45abe397192bc23f83d039ec88d0e2ed"
+    }
+  ]
+}

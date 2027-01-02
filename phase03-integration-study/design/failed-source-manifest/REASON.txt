@@ -1,0 +1,1 @@
+Initial source path grouping assumed all Java under tw/. Default-package WorldKeyContract.java triggered ValueError; launcher subsequently had no classpath. No source or candidate fault.

@@ -1,0 +1,7 @@
+CLASS_SINGLE_ROOT tw.core.WorldKey file:/tmp/tw-i1-readonly-3ho5_yyw/
+CLASS_SINGLE_ROOT tw.core.HillResearchRule file:/tmp/tw-i1-readonly-3ho5_yyw/
+CLASS_SINGLE_ROOT tw.geo.AirReferenceScope file:/tmp/tw-i1-readonly-3ho5_yyw/
+CLASS_SINGLE_ROOT tw.experiment.H3AssumedRunoff file:/tmp/tw-i1-readonly-3ho5_yyw/
+CLASS_SINGLE_ROOT tw.experiment.E1AssumedSlopeTransport file:/tmp/tw-i1-readonly-3ho5_yyw/
+ACTUAL seed=6542668978087074185 grid=Grid[x0=20860, z0=-9604, width=9, height=9, pitch=1] oldMin=134.39443820766377 oldMax=144.29909968623286 newMin=134.39443820766377 newMax=144.29909968623286 changed=0 lowered=0 raised=0 minDelta=0.0000000000000000 maxDelta=0.0000000000000000 sameScopeH3E1=162 rejects=2 water=UNKNOWN
+ACTUAL seed=42 grid=Grid[x0=-9308, z0=-6128, width=25, height=25, pitch=1] oldMin=130.60542070190470 oldMax=145.66628947680707 newMin=130.60542070190470 newMax=145.66628947680707 changed=0 lowered=0 raised=0 minDelta=0.0000000000000000 maxDelta=0.0000000000000000 sameScopeH3E1=1250 rejects=2 water=UNKNOWN

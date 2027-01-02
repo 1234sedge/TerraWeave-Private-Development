@@ -1,0 +1,17 @@
+{
+  "original_sources_unchanged": 105,
+  "original_fixtures": 43,
+  "lock_sha256": "b3c5746e9daf638477f574adb5dcfb7061bca40cd898fdd0b5400922299b69c3",
+  "original_classes": 456,
+  "independent_runtime": 480,
+  "author_runtime": 487,
+  "intersection_exact": 477,
+  "old_changed_only": [
+    "tw/core/WorldKey.class",
+    "tw/geo/NonVolcanicMacro.class"
+  ],
+  "all_class_major_65": true,
+  "new_non_gate_classes_exact": 25,
+  "no_duplicate_fqcn_runtime": true,
+  "original_fixtures_exact": 43
+}

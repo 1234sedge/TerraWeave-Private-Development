@@ -1,0 +1,3 @@
+ACTIVE_CORE	42	-0x1.2p13	-0x1.8p12	0x1.5192f92e838fcp-2	0x1.5192f92e838fcp-2	1	1
+ACTIVE_CORE	42	-0x1.217bp13	-0x1.81d2p12	0x1.8e28bd8b57b7p3	0x1.8e28bd8b57b7p3	1	1
+B2B_ACTUAL_AUTHORITY_PASS sites=492 overlapThreads=20 positiveHill=310 rawChanged=310 gridChanged=310 h0Changed=310 seaSideChanged=0 climateChanged=88 haloChanged=0 activeCoreDeltaChanged=0 checks=31920 invalidRejected=31

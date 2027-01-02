@@ -1,0 +1,5 @@
+AUX seed=6542668978087074185 x=8192 z=-11264 H0=0x1.14f3643935a8bp7->0x1.0af3643935a8bp7
+WINDOW seed=6542668978087074185 columns=81 H0Delta=0 wholeBoundaryDelta=0 routeDelta=0 independentE1Projection=65/65 actualWater=UNKNOWN material=UNKNOWN noPlacement=true
+AUX seed=42 x=-23040 z=-10752 H0=0x1.a4353d71e3a07p6->0x1.90353d71e3a07p6
+WINDOW seed=42 columns=625 H0Delta=0 wholeBoundaryDelta=0 routeDelta=0 independentE1Projection=625/625 actualWater=UNKNOWN material=UNKNOWN noPlacement=true
+PASS I1 two seeds two isolated ownership rules checks=9976 invalid=37 HOLD
