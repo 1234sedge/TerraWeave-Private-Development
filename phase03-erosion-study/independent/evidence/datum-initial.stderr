@@ -1,0 +1,2 @@
+Exception in thread "main" java.lang.AssertionError: accepted out-of-datum exact assumed layer
+	at tw.experiment.E1DatumCounterexample.main(E1DatumCounterexample.java:17)

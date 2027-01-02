@@ -1,0 +1,26 @@
+{
+  "private_package_sha256": "c74b83f69262bcfed4c736ba7def648806d0170ebfbba6ea8dfdb2142a5e1d8c",
+  "files": [
+    {
+      "path": "phase03-erosion-study/experiment/final/da-forward.tsv",
+      "bytes": 134480,
+      "sha256": "1a3cde30466e6fbe0671b702f38faf0f91541e1bace81ecaec64c85c7a91d459",
+      "git_blob": "e2c49e9baf326bd9331f80fa20ebfeff0466c74f",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/da-reverse.tsv",
+      "bytes": 134480,
+      "sha256": "1a3cde30466e6fbe0671b702f38faf0f91541e1bace81ecaec64c85c7a91d459",
+      "git_blob": "e2c49e9baf326bd9331f80fa20ebfeff0466c74f",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/ea-reverse.tsv",
+      "bytes": 134480,
+      "sha256": "1a3cde30466e6fbe0671b702f38faf0f91541e1bace81ecaec64c85c7a91d459",
+      "git_blob": "e2c49e9baf326bd9331f80fa20ebfeff0466c74f",
+      "binary": false
+    }
+  ]
+}

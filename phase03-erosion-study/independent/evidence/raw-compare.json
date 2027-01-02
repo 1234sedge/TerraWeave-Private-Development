@@ -1,0 +1,57 @@
+{
+  "donors_exact_bounded": 1728,
+  "edges": 3296,
+  "exact_binary": 2795,
+  "max_abs_error": 5.551115123125783e-17,
+  "max_ulp": 371.0,
+  "strata": {
+    "basin11 standard": {
+      "n": 220,
+      "bits": 218,
+      "maxerr": 5.551115123125783e-17,
+      "maxulp": 1.0
+    },
+    "basin11 thin": {
+      "n": 220,
+      "bits": 146,
+      "maxerr": 3.469446951953614e-18,
+      "maxulp": 371.0
+    },
+    "basin25 standard": {
+      "n": 1200,
+      "bits": 1198,
+      "maxerr": 5.551115123125783e-17,
+      "maxulp": 1.0
+    },
+    "basin25 thin": {
+      "n": 1200,
+      "bits": 823,
+      "maxerr": 3.469446951953614e-18,
+      "maxulp": 371.0
+    },
+    "gold7 standard": {
+      "n": 84,
+      "bits": 84,
+      "maxerr": 0,
+      "maxulp": 0
+    },
+    "gold7 thin": {
+      "n": 84,
+      "bits": 84,
+      "maxerr": 0,
+      "maxulp": 0
+    },
+    "gold9 standard": {
+      "n": 144,
+      "bits": 144,
+      "maxerr": 0,
+      "maxulp": 0
+    },
+    "gold9 thin": {
+      "n": 144,
+      "bits": 98,
+      "maxerr": 3.469446951953614e-18,
+      "maxulp": 1.0
+    }
+  }
+}

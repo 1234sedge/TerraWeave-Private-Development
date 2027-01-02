@@ -1,0 +1,1049 @@
+{
+  "parent": "727f9cb0c9504f34eb5f74cfae42cd23ba62a0c2",
+  "status": "PASS_MODEL_ASSUMED_PROVISIONAL_HOLD",
+  "files": [
+    {
+      "path": "phase03-erosion-study/START-HERE.zh-CN.md",
+      "bytes": 2592,
+      "sha256": "016fa9d813bedd50c10e0bdbbc7219c5c493218208521091a880fa4d5259a8aa",
+      "git_blob": "6c92cb0519b116aa73b8f871894836cd4aab93ed",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/design/DESIGN.zh-CN.md",
+      "bytes": 10844,
+      "sha256": "11c92526ade82f58f2b6117929cd0661fbce699f8bcfa1e058ee548a475dcb57",
+      "git_blob": "9af5e11a4e2aa0e36cf239e4c0170b0dc42dcf72",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/design/NativeLandWitness.java",
+      "bytes": 5715,
+      "sha256": "9541c87e4cfe325bfc8890788695e95a58312fc9e1248a2936aa2d212fe405af",
+      "git_blob": "5467b70a219000467d46e5c4ac57ccf67a0ce1ec",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/design/compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/design/compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/design/compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/design/native.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/design/native.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/design/native.stdout",
+      "bytes": 1571,
+      "sha256": "15d60503078a0f98d532743e9d445a393b18f4bbb165052ef18bcfccb92652aa",
+      "git_blob": "06080fab1a0e830e23fa9d06c7effb35a4e1e0c5",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/IMPLEMENTATION-EVIDENCE.zh-CN.md",
+      "bytes": 4636,
+      "sha256": "2a2a78de1e6585f44df8091a0743f853d0fcf8d17779472825ab7758a3c25073",
+      "git_blob": "e17ed1ee0ce13eda414da53d5e78788006562f94",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/REPLAY-E1.sh",
+      "bytes": 1885,
+      "sha256": "d03f3ae026ca695f35f94067a24f33d66f65e26016e097eacc0455f4f446c348",
+      "git_blob": "1823c3854991a61e98b5797805651751b2800fa6",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/failed-author-initial/E1SlopeTransportActualGate.java",
+      "bytes": 13201,
+      "sha256": "7362120bbfd504c475189d1de8b6da4cf2a5071a86bbd0d28ef98c544f159106",
+      "git_blob": "817a47d5f7e7b1e4769c25c95b1a4ca0b398ce95",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/failed-author-initial/initial.exit",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "git_blob": "d00491fd7e5bb6fa28c517a0bb32b8b506539d4d",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/failed-author-initial/initial.stderr",
+      "bytes": 338,
+      "sha256": "2f2eca7c47a1ad0f61974ef62159f493c0fe68fd517bef83179a317aeef926ef",
+      "git_blob": "68bf7ec3488bc4defa788e8aa370fe9f99f47cc7",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/failed-author-initial/initial.stdout",
+      "bytes": 249,
+      "sha256": "e0c3d9a243f9850ea0ae1a3107b4f2b8ffd147e3f026e797a446b058deadbb36",
+      "git_blob": "ecc408f3880880da920462894de90754c46b4e5e",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/failed-datum-v1/E1AssumedSlopeTransport.java",
+      "bytes": 11836,
+      "sha256": "da2f814af0e9842091c2d0116d3f5786a803882286a1db0a4c554cf8575c4d97",
+      "git_blob": "63c9ac1666e765403921d1a9fe4b15d05911d0ae",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/da-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/da-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/da-forward.stdout",
+      "bytes": 1111,
+      "sha256": "89f51c1a894eeea60afbd6083802bf96d84ea9ab162fed8a0f358d0e89155719",
+      "git_blob": "3474d2a5439cc416f64e2b7905d4b323ed582caf",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/da-reverse.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/da-reverse.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/da-reverse.stdout",
+      "bytes": 1111,
+      "sha256": "89f51c1a894eeea60afbd6083802bf96d84ea9ab162fed8a0f358d0e89155719",
+      "git_blob": "3474d2a5439cc416f64e2b7905d4b323ed582caf",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/ea-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/ea-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/ea-forward.stdout",
+      "bytes": 1111,
+      "sha256": "89f51c1a894eeea60afbd6083802bf96d84ea9ab162fed8a0f358d0e89155719",
+      "git_blob": "3474d2a5439cc416f64e2b7905d4b323ed582caf",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/ea-forward.tsv",
+      "bytes": 134480,
+      "sha256": "1a3cde30466e6fbe0671b702f38faf0f91541e1bace81ecaec64c85c7a91d459",
+      "git_blob": "e2c49e9baf326bd9331f80fa20ebfeff0466c74f",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/ea-reverse.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/ea-reverse.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/ea-reverse.stdout",
+      "bytes": 1111,
+      "sha256": "89f51c1a894eeea60afbd6083802bf96d84ea9ab162fed8a0f358d0e89155719",
+      "git_blob": "3474d2a5439cc416f64e2b7905d4b323ed582caf",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/land.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/land.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/land.stdout",
+      "bytes": 1020,
+      "sha256": "33439c28ddd7d4157b32835cdb027dbed62c93c4aeb135d4633bdf3cec01e7f7",
+      "git_blob": "d21eeaead55da0e013c040140967c520176203a3",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/parent-verify.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/parent-verify.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/parent-verify.stdout",
+      "bytes": 320,
+      "sha256": "6791d2b1ab072ba5203ee8fabc35676b5ee31000ffa0872a15f28f72d863717a",
+      "git_blob": "92a1ce47f5cdcbd85bc347ee7a1153da1a24d5e5",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final/runtime.sha256",
+      "bytes": 49278,
+      "sha256": "930c7d795027dcbbfd402537496d375fcd96a6b57279eb4ae5b7308c9a15ea79",
+      "git_blob": "40c04a6b688bf6bfb7679bd23fd70998c3c1738d",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final-test.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final-test.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final-test.stdout",
+      "bytes": 1111,
+      "sha256": "89f51c1a894eeea60afbd6083802bf96d84ea9ab162fed8a0f358d0e89155719",
+      "git_blob": "3474d2a5439cc416f64e2b7905d4b323ed582caf",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/final-test.tsv",
+      "bytes": 134480,
+      "sha256": "1a3cde30466e6fbe0671b702f38faf0f91541e1bace81ecaec64c85c7a91d459",
+      "git_blob": "e2c49e9baf326bd9331f80fa20ebfeff0466c74f",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/gate-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/gate-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/gate-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/initial.exit",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "git_blob": "d00491fd7e5bb6fa28c517a0bb32b8b506539d4d",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/initial.stderr",
+      "bytes": 338,
+      "sha256": "2f2eca7c47a1ad0f61974ef62159f493c0fe68fd517bef83179a317aeef926ef",
+      "git_blob": "68bf7ec3488bc4defa788e8aa370fe9f99f47cc7",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/initial.stdout",
+      "bytes": 249,
+      "sha256": "e0c3d9a243f9850ea0ae1a3107b4f2b8ffd147e3f026e797a446b058deadbb36",
+      "git_blob": "ecc408f3880880da920462894de90754c46b4e5e",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/inspect.exit",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "git_blob": "d00491fd7e5bb6fa28c517a0bb32b8b506539d4d",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/inspect.stderr",
+      "bytes": 918,
+      "sha256": "2a488c4d1ad37ae1093c29e9258cd76ef57acbb593ed7512d72e3df6c3c6e532",
+      "git_blob": "b1feb89d182adb7d44dd29beefc52be7bfc391ef",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/inspect.stdout",
+      "bytes": 249,
+      "sha256": "e0c3d9a243f9850ea0ae1a3107b4f2b8ffd147e3f026e797a446b058deadbb36",
+      "git_blob": "ecc408f3880880da920462894de90754c46b4e5e",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/runtime.sha256",
+      "bytes": 48350,
+      "sha256": "08491773e616ccc5eb0f64fa9744e951aa0f1166d7c105789e749be246ad7e7e",
+      "git_blob": "df6f14a76321d17f20be3192abb8e2cbe1432f6c",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/src/tw/experiment/E1AssumedSlopeTransport.java",
+      "bytes": 12538,
+      "sha256": "5d897b755967eb0557d26085f20519997aa5df22ada90cb425487c928c4a9da7",
+      "git_blob": "2bc31b3b487e15d87ef78858a58b8b6123db295a",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/experiment/src/tw/experiment/E1SlopeTransportActualGate.java",
+      "bytes": 13255,
+      "sha256": "16d1b286efb1f6dd553c8bb352dd0e0497d18296d54d7e318543d1923e14f918",
+      "git_blob": "ec27b0b7275d67de42c3985eb1100ffbb5b68ad4",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/FILES.sha256",
+      "bytes": 10648,
+      "sha256": "106d5a7b50919a8f9cc43cfbdb961b74b400fc5528a30fa1c18709a6f602313c",
+      "git_blob": "084a8de2054820ecceaaa49c15ecf67acbbbf971",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/PREREGISTER.zh-CN.md",
+      "bytes": 3307,
+      "sha256": "fc348e78c5a6818e37978198d926d8344455321bb9675dac85ea30cef378cd71",
+      "git_blob": "c5d0f0e2a0dbfd6a5559794dd0f787da7d5ab2a6",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/REVIEW.zh-CN.md",
+      "bytes": 7043,
+      "sha256": "c490174b27e887f65032a97f8c7f59fd08a8b3b575f830d4b20561e6448c5261",
+      "git_blob": "3b5cde4ada088ffc34deb3b44412406b741981bc",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/compare_raw.py",
+      "bytes": 1381,
+      "sha256": "0e8c8bc48c41b912c214bd483721d9cbdf88e9b12dc4be1fab7335ca4943ea52",
+      "git_blob": "272c2b13846ec49b594b1a3ca7a5762fc2dc6f1e",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/author-replay.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/author-replay.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/author-replay.stdout",
+      "bytes": 1111,
+      "sha256": "89f51c1a894eeea60afbd6083802bf96d84ea9ab162fed8a0f358d0e89155719",
+      "git_blob": "3474d2a5439cc416f64e2b7905d4b323ed582caf",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/author-replay.tsv",
+      "bytes": 134480,
+      "sha256": "1a3cde30466e6fbe0671b702f38faf0f91541e1bace81ecaec64c85c7a91d459",
+      "git_blob": "e2c49e9baf326bd9331f80fa20ebfeff0466c74f",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/da-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/da-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/da-forward.stdout",
+      "bytes": 826,
+      "sha256": "6f787ecdc526524ece8ff23c2c2bcea621b77848f3e9278049a0c65e89492a7f",
+      "git_blob": "e543c213b49c6434f2c92d550fd0fb3cb9c52b17",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/da-reverse.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/da-reverse.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/da-reverse.stdout",
+      "bytes": 826,
+      "sha256": "6f787ecdc526524ece8ff23c2c2bcea621b77848f3e9278049a0c65e89492a7f",
+      "git_blob": "e543c213b49c6434f2c92d550fd0fb3cb9c52b17",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/datum-initial-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/datum-initial-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/datum-initial-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/datum-initial.exit",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "git_blob": "d00491fd7e5bb6fa28c517a0bb32b8b506539d4d",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/datum-initial.stderr",
+      "bytes": 171,
+      "sha256": "c0199776b5a5fe8d3a4245ce1f6e183dc1a924dbcb691792fb3b3a2343d7a770",
+      "git_blob": "64d277a48da06a6ffca33f963217553052020d65",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/datum-initial.stdout",
+      "bytes": 206,
+      "sha256": "b5d9a7ab0bfdd0d985103240d91602080243a074e2269b230734693dec13f246",
+      "git_blob": "bfdae7b0bf834bd15ed81e626f5b5941909dc413",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/datum-r1.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/datum-r1.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/datum-r1.stdout",
+      "bytes": 133,
+      "sha256": "d4f20e91608f2d1976a65e90b1602f165cba57124d07a210dd6f25604b258712",
+      "git_blob": "936bb53576a7bedee1650ca3e7c56c73effcf341",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/ea-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/ea-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/ea-forward.stdout",
+      "bytes": 826,
+      "sha256": "6f787ecdc526524ece8ff23c2c2bcea621b77848f3e9278049a0c65e89492a7f",
+      "git_blob": "e543c213b49c6434f2c92d550fd0fb3cb9c52b17",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/ea-reverse.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/ea-reverse.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/ea-reverse.stdout",
+      "bytes": 826,
+      "sha256": "6f787ecdc526524ece8ff23c2c2bcea621b77848f3e9278049a0c65e89492a7f",
+      "git_blob": "e543c213b49c6434f2c92d550fd0fb3cb9c52b17",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/expected-edges.tsv",
+      "bytes": 266246,
+      "sha256": "37c91f8d88aa01346201396b793626783452ea7c397bc2a4b795934f33245492",
+      "git_blob": "195b09eab20e765f14b2dd202acb3b4b313402ab",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/expected.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/expected.json",
+      "bytes": 6071,
+      "sha256": "80c53bbbf5b959feb578aa9f48615c006582f5ba21e8bb442b9896c2723a04b3",
+      "git_blob": "1180c6137ae38b29dbd14ca54e7032e269fc529a",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/expected.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-datum.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-datum.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-datum.stdout",
+      "bytes": 133,
+      "sha256": "d4f20e91608f2d1976a65e90b1602f165cba57124d07a210dd6f25604b258712",
+      "git_blob": "936bb53576a7bedee1650ca3e7c56c73effcf341",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-ea-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-ea-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-ea-forward.stdout",
+      "bytes": 826,
+      "sha256": "6f787ecdc526524ece8ff23c2c2bcea621b77848f3e9278049a0c65e89492a7f",
+      "git_blob": "e543c213b49c6434f2c92d550fd0fb3cb9c52b17",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-lock.json",
+      "bytes": 106,
+      "sha256": "3dccd9051e7f31940ec0bc93faf55b05342cc8cdf966c69ccd248b664b5123c6",
+      "git_blob": "6e26bbe12ec3c92665e56d6042eb624ae9d32606",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-sources.sha256",
+      "bytes": 295,
+      "sha256": "c1c51f52595075da7de3b59837b46bc3f02527abb34cc25161d87a30640bf893",
+      "git_blob": "97df165d72a4db4a3e21dea422d545868d715d53",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-with-author-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-with-author-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/final-with-author-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/initial-ideal-oracle/NOTE.txt",
+      "bytes": 493,
+      "sha256": "a96d75561eca414c13349b4dc67bd1ac3ecdee4926a83da3194f2ba9dd42f5fc",
+      "git_blob": "8fc6ecbd5217a3eb69de7d5c8226085d3afd059e",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/initial-ideal-oracle/compare_raw.py",
+      "bytes": 937,
+      "sha256": "83ca7430da924b14f322197fb26ee0155aa0fda9972b8f9a477ffd5f82ea44fb",
+      "git_blob": "e1389c1158259781f3e4d684c124fd0138fec7d8",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/initial-ideal-oracle/raw-compare.exit",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "git_blob": "d00491fd7e5bb6fa28c517a0bb32b8b506539d4d",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/initial-ideal-oracle/raw-compare.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/initial-ideal-oracle/raw-compare.stderr",
+      "bytes": 216,
+      "sha256": "5bbe96bf8c9301739bc4436fb3a5a0456f2f4c47ce5574787f6275780f6fbdb0",
+      "git_blob": "654f64075c7d35ba4d7b62824f08d025d3fe29ad",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/old-land.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/old-land.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/old-land.stdout",
+      "bytes": 1020,
+      "sha256": "33439c28ddd7d4157b32835cdb027dbed62c93c4aeb135d4633bdf3cec01e7f7",
+      "git_blob": "d21eeaead55da0e013c040140967c520176203a3",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/old-threads.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/old-threads.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/old-threads.stdout",
+      "bytes": 51,
+      "sha256": "00feec2f127807e639fc23892e1cd587a7ec08d0345323f3dccf19babef1ad08",
+      "git_blob": "787e281b55bdb98c67b8386dc379072395edfc9b",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/parent-lock.json",
+      "bytes": 105,
+      "sha256": "a0bb1c550ff512d9f554d07cead9a943851ba19f1ac1c1fea157a12a0dd8b565",
+      "git_blob": "c659bf4c4a2f314cdf2af3129de72414c0c238e6",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/r1-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/r1-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/r1-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/r1-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/r1-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/r1-forward.stdout",
+      "bytes": 825,
+      "sha256": "08221a64933e9fa9b892f97c702d808db067bfab01ca62ee07736d1e6e78eeab",
+      "git_blob": "ffa805389a6b0d2994bb2043b32a27cad58a64c4",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/raw-actual.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/raw-actual.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/raw-actual.tsv",
+      "bytes": 191629,
+      "sha256": "8f26436ef3bcaf2b119f9ab368aa581c1fd3347e85a00186c88a4ab9f8bdd0a2",
+      "git_blob": "37bd53b6fc07e4dfb8cb87ccfe998b1819746c54",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/raw-compare.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/raw-compare.json",
+      "bytes": 1084,
+      "sha256": "2b75c142b732fef08dd8b7378f48462c09cb2242b2554897f9878eb1563b655d",
+      "git_blob": "3dcba7a6077c848030be4780a85c10f4422f2f26",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/raw-compare.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/raw-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/raw-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/raw-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/terrain-change.json",
+      "bytes": 853,
+      "sha256": "264fe1021d6883f6d49010efd1ac0e83362637f42ba6c37ab979a2f1d17bd7af",
+      "git_blob": "e557632b017919b741a02f0280c174f52ae246ae",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/test-compile-initial/candidate-compile.exit",
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "git_blob": "d00491fd7e5bb6fa28c517a0bb32b8b506539d4d",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/test-compile-initial/candidate-compile.stderr",
+      "bytes": 296,
+      "sha256": "5b12286bfb34f563fe9b92eddfb37a347d4561ca8433d40138606774276d4174",
+      "git_blob": "c5ed0a295e8d000862596af6d639f60df54ec8c3",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/evidence/test-compile-initial/candidate-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/land_oracle.py",
+      "bytes": 2436,
+      "sha256": "de337b43ae108c16d7a101934f6658f3dba775d96f20c70a296270e0006e9cc2",
+      "git_blob": "33d0f16283fd84c6d8fb3542a3de7cc4e020c2cd",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/src/tw/experiment/E1DatumCounterexample.java",
+      "bytes": 1317,
+      "sha256": "7e93acf6cfd68dac4bc94a12b9795ce9c6a7a39171c582049ed664e4f06c4e7d",
+      "git_blob": "01e43090481aa678169b35490cb2ec3ccdf49b40",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/src/tw/experiment/E1Independent.java",
+      "bytes": 15552,
+      "sha256": "cef917edc25c41f454b2bb5260a50dc75868e2cbb384090be76d060de2b13449",
+      "git_blob": "5bbaea35b652990b992ff2ba377b96efb27b8cb7",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/src/tw/experiment/E1RawWitness.java",
+      "bytes": 3945,
+      "sha256": "a63808ed660fa75827afb2b8f21ef3185a64c3706f7f76a15ee702f6321c7c6c",
+      "git_blob": "797542670dbb7c4d71ad6f3b914f34361cfb4778",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/independent/terrain_change.py",
+      "bytes": 1485,
+      "sha256": "ce218e3179ce913881fa5f0b4fec5b02293e4467a4b5b96acb8f12c2da3d3cc6",
+      "git_blob": "752f4bd773ab9f97aa7a91bfb8f150a136502fdd",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/root-visual/E1-真实地形坡面搬运示意.png",
+      "bytes": 162636,
+      "sha256": "a3feaaffd736553a504040785bf8fe986b5cc1131cd8ab32474b9c7c3ff2d6dd",
+      "git_blob": "b0fcb97170111bb99ad37eb89130ad3519870c14",
+      "binary": true
+    },
+    {
+      "path": "phase03-erosion-study/root-visual/METRICS.json",
+      "bytes": 626,
+      "sha256": "4907c36b997654466efd88b39a71c21846891e44156ed04765c6d0ef58552a91",
+      "git_blob": "6d860d041dbb8d5b5938fa74c33227846b9431d5",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/root-visual/render.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/root-visual/render.stdout",
+      "bytes": 328,
+      "sha256": "ab764202b7776a661e55b6a37d30afe5a6e2b50f6f21a0199e1fa421436b157a",
+      "git_blob": "95457c9c4853a8dd1f791d5418f3163795986136",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/root-visual/render_e1.py",
+      "bytes": 2451,
+      "sha256": "eb5c5dfa4c745f6e854f4e1e92269b4b38b63cd8cef85b7b4cf8e1af6145852b",
+      "git_blob": "08e8835e20e38ec30cd785d4c9d47c940781062b",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/OMITTED-EVIDENCE.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "git_blob": "fe51488c7066f6687ef680d6bfaa4f7768ef205c",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/REDACTION.json",
+      "bytes": 291,
+      "sha256": "9b7f39af1a399eae5798f39f152db83ae76973f4450f84e73e76512296df6ec3",
+      "git_blob": "e7db206fa97c566b7f9ebbc16ba000621b512c22",
+      "binary": false
+    },
+    {
+      "path": "phase03-erosion-study/PUBLIC-OMISSIONS.json",
+      "bytes": 941,
+      "sha256": "73551ace951ad66b58267e8fab3a8e134106408e1ef50f93251c5daca3841188",
+      "git_blob": "82734c5869fb3a776b799db431af26d236c5fb10",
+      "binary": false
+    }
+  ]
+}

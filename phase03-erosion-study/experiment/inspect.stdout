@@ -1,0 +1,1 @@
+SCENARIO 81 standard cells=81 faces=144 boundaries=36 receipts=18 moved=10.756839457640 stock=81.000000 cfl=0.500 changed=65 floor=3 ceil=3 maxDelta=0.253837873261 p95=43.169978701->41.889018246 steep40=20->14 increased=60 fullyDebited=0 NO_PUBLISH

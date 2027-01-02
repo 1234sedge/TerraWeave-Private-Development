@@ -1,0 +1,4 @@
+Exception in thread "main" java.lang.AssertionError: closed exact stock and CFL
+	at tw.experiment.E1SlopeTransportActualGate.ck(E1SlopeTransportActualGate.java:18)
+	at tw.experiment.E1SlopeTransportActualGate.audit(E1SlopeTransportActualGate.java:83)
+	at tw.experiment.E1SlopeTransportActualGate.main(E1SlopeTransportActualGate.java:126)

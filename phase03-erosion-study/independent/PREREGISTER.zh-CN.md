@@ -1,0 +1,8 @@
+# S1-E1 独立预登记｜真实H0 + 明确假设移动层
+原LandResidual/FaceTopology/EpochSettlement已实际源读。LandResidual旧模型：p1面正常距离/面积、显式库存、alpha为无量纲研究强度，四个物理共享面、旧exact B/V、donor库存限制、两端CFL≤.5、exact mass与area-weighted surface守恒、owner receipts反向同量。Stock.MODEL_ASSUMED只能产生PROVISIONAL_NO_PUBLISH，即使所有边假设SEALED；EpochSettlement拒绝任何非VALIDATED_CLOSED，不得把假设层标KNOWN来混淆权威。不补第二套搬运、表面平滑或全球高度强制剪裁。
+- 真实地形源同一AirReferenceScope、完整WorldKey/profile/revision/epoch/absolute columns；H0 solidTopY作为原数值地表，非地质bedrock。显式MODEL_ASSUMED人工厚度和Domain LAND必须由试验选择，假设B=H0−H，非真实岩层。未知实际水、海陆、土壤、风化材料保持UNKNOWN；不能以Y63强行判LAND/SEA。正例仅有限独立假设封闭界，不证明自然边界无输运。禁止将H3汇流或H2信用当实水、真实侵蚀或深度。
+- 预登记真实两seed：Gold原H0 HIGH附近及seed42实际625盆窗口内局地坡面，具体固定窗口随design；独立可再用一次小裁窗反例，差异表示影响范围而非真实自然闭域。采用有限unit面积和显式假设库存，先校验厚度与人工bedrock在同datum，结果在可表示边界，不预设美学收益。
+- 独立数学oracle：从真旧H0逐对cardinal共享face、高低方向及原冻结请求alpha*ref²*长度*高差/距离*mobility，独立精确输入分量/高精比例检查，donor提交不借上游，paired transfer两腿exact、所有最终stock≥0，固定B、总V和ΣareaZ同；保留旧float投影舍入不要求视觉高度必变。若donor限制导致舍入，检查requested上界和stock exact上界、比例误差，不复用作者求解器作为oracle。验收CFL/DMP、真实节点/边/owner边界、零alpha/zeroStock/zeroMobility、无真实LAND证据/unknown/open边、缺失/重复/外来revision、极端参数和overflow。
+- 对MODEL_ASSUMED条件试验，原PROVISIONAL_NO_PUBLISH永不转换为生产Snapshot；实际打开/未知外界不宣称闭域。若输出条件view或next，仅表示研究结果；不接受public裸Cell/Face/Result来取得真实权威，不跨trial累计。若旧EpochSettlement接入，必须真实拒绝provisional；无跨进程发布/持久化声明。
+- 独立编译冻结源、旧源锁/真实两seed正负和4模式、少量直接旧回归。没有真实材料/实际河蚀/游戏时HOLD，不给新美学或工程总分。只独审目录写入，不改原核心、主线、远端。
+冻结合同：原H3实际Gold9×9 (20860,-9604) seed42盆25×25(-9308,-6128)，另独审之前原真实Gold7及盆11裁窗；unit面积，已给定全部假设LAND、MODEL_ASSUMED thickness1（0/未知负例/limit对照），四邻mobility1，alpha=.125 ref1，明确SEALED仅试验/OPEN/UNKNOWN反例。owner为绝对floorDiv(x,16),floorDiv(z,16)；原H0非自然LAND，原LandResidual provisional诊断，不publish。EpochSettlement按旧真实provisional拒绝提交，无迭代持久权。用旧H3固定真实性格高作为独立数学oracle，不拿其D8路由或水量进此固体模型。

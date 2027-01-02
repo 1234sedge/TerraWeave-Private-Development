@@ -1,0 +1,4 @@
+Exception in thread "main" java.lang.AssertionError: closed exact stock and CFL 0E-59 2.53125 2.53125000000000000000000000000000000000000000000000000000000 Evidence[maxCfl=0.17169443151943248, maxDmpError=0.0, maxConvexError=3.469446951953614E-18, maxStockRoundtripError=6.938893903907228E-18, maxRepresentedSurfaceResidualError=1.3896869766050202E-14, maxRepresentedThicknessResidualError=3.469446951953614E-18, varianceBefore=397.43126816155, varianceAfter=394.3332551411116, frozenDissipation=1.555162768414648, netVolume=-3.469446951953614E-18, movedVolume=2.5, stockBefore=2.53125, stockAfter=2.53125, internalStockAfter=2.53125, finalOrientationFlips=0]
+	at tw.experiment.E1SlopeTransportActualGate.ck(E1SlopeTransportActualGate.java:18)
+	at tw.experiment.E1SlopeTransportActualGate.audit(E1SlopeTransportActualGate.java:83)
+	at tw.experiment.E1SlopeTransportActualGate.main(E1SlopeTransportActualGate.java:126)

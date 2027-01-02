@@ -1,0 +1,20 @@
+{
+  "sourceSHA256": "1a3cde30466e6fbe0671b702f38faf0f91541e1bace81ecaec64c85c7a91d459",
+  "scope": "one-step assumed stock transport from actual H0; not final natural terrain; actual water UNKNOWN",
+  "windows": {
+    "6542668978087074185": {
+      "n": 81,
+      "min_delta": -0.09029990910823926,
+      "max_delta": 0.25383787326055085,
+      "changed": 65,
+      "source": "real H0; assumed mobile solid layer only"
+    },
+    "42": {
+      "n": 625,
+      "min_delta": -0.9566642994794563,
+      "max_delta": 0.8295973934109497,
+      "changed": 625,
+      "source": "real H0; assumed mobile solid layer only"
+    }
+  }
+}

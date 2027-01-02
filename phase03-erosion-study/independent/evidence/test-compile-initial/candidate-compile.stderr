@@ -1,0 +1,4 @@
+phase03-erosion-study/independent/src/tw/experiment/E1Independent.java:59: error: 'var' is not allowed in a compound declaration
+   var oa=owner(a.key()),ob=owner(b.key());if(!oa.equals(ob)){cross.merge(oa,v.negate(),BigDecimal::add);cross.merge(ob,v,BigDecimal::add);crossCount++;}
+   ^
+1 error
