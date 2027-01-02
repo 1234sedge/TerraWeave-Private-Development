@@ -1,0 +1,38 @@
+{
+  "actual_tree_files": 171,
+  "fixed_blob_matches": 171,
+  "extra_files": [],
+  "mapped_sdk_jars": [],
+  "q1_build_exists": false,
+  "logs": {
+    "initial-build": {
+      "stdout": {
+        "sha256": "b015bad94021c46e84ee7fc5a9a99a842598a678369fbd51be611fa5781fec22",
+        "bytes": 74
+      },
+      "stderr": {
+        "sha256": "393fb8bd49cca8c4d8ed4e80d4a7c7f41d8641a75e1156ae6610cf11200c24f7",
+        "bytes": 2297
+      },
+      "exit": {
+        "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+        "bytes": 2
+      }
+    },
+    "authorized-build": {
+      "stdout": {
+        "sha256": "b015bad94021c46e84ee7fc5a9a99a842598a678369fbd51be611fa5781fec22",
+        "bytes": 74
+      },
+      "stderr": {
+        "sha256": "393fb8bd49cca8c4d8ed4e80d4a7c7f41d8641a75e1156ae6610cf11200c24f7",
+        "bytes": 2297
+      },
+      "exit": {
+        "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+        "bytes": 2
+      }
+    }
+  },
+  "verdict": "HOLD_GRADLE_BOOTSTRAP_NETWORK_UNREACHABLE; API/compile/runtime NOT_RUN"
+}

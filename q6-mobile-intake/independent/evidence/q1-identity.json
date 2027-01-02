@@ -1,0 +1,55 @@
+{
+  "commit": "517a84e7903a95387519812c2671d04da47ea5ec",
+  "tree": "6f81ad6425c36f375a811a523cdbf33209efa19e",
+  "source_lock_sha256": "7f7d57e56a749d1fb9400f49e098e335a694c8a05d2e8f7436743cf1b20ce1ad",
+  "core_36_exact": true,
+  "latest_pilot_source_difference": [
+    "tw/core/ZonalForcing.java"
+  ],
+  "pinned_files": {
+    "q1/build.gradle": {
+      "sha256": "e775c2fbb569dfe94936183e51ed079464a6a978e3cdd345ceed60c2b3a6f4c5",
+      "bytes": 1059
+    },
+    "q1/settings.gradle": {
+      "sha256": "fa7e3bb76dd0bb6d2d8d39d807ec5facba841978e692bac847e45a75d0c9da89",
+      "bytes": 210
+    },
+    "q1/gradle.properties": {
+      "sha256": "461e8c0604023bf776cbc73ad24620606130d0dd50142c8e5c73fe1afec48441",
+      "bytes": 272
+    },
+    "q1/gradle/wrapper/gradle-wrapper.properties": {
+      "sha256": "4c2158e858a54c55c5f8a2b508242b22b99f6fb6b6ffdee12131e9f1be116cff",
+      "bytes": 338
+    },
+    "q1/gradle/wrapper/gradle-wrapper.jar": {
+      "sha256": "498495120a03b9a6ab5d155f5de3c8f0d986a449153702fb80fc80e134484f17",
+      "bytes": 43504
+    },
+    "q1/src/main/java/com/terraweave/aprime/q1/DiagnosticMod.java": {
+      "sha256": "f015ba260f9ce5d5351bce475026af3e17b1e720b89dca2145c6849396570a03",
+      "bytes": 630
+    },
+    "q1/src/main/resources/META-INF/neoforge.mods.toml": {
+      "sha256": "dc6064413a7b394ee966007180dae3235fc3c237c297f9098fbf8ff2ce50ba32",
+      "bytes": 587
+    },
+    "q1/src/main/resources/META-INF/terraweave-q1-source-lock.json": {
+      "sha256": "7f7d57e56a749d1fb9400f49e098e335a694c8a05d2e8f7436743cf1b20ce1ad",
+      "bytes": 4014
+    },
+    "q1/RUN-OFFLINE-Q1.ps1": {
+      "sha256": "f1b57cf7128dbe1cc1c3661ecd3bcb5da84600821947ceab23c5fe4d406b16e6",
+      "bytes": 2328
+    },
+    "q1/README-Q1.md": {
+      "sha256": "6e2cb8b32570196d6287d8279b9b133333f898ca6670c02fd01d3c99e73dd1c9",
+      "bytes": 1074
+    }
+  },
+  "binary_jar_paths": [
+    "q1/gradle/wrapper/gradle-wrapper.jar"
+  ],
+  "mapped_game_artifacts_in_tree": false
+}
