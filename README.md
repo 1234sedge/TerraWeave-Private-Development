@@ -8,6 +8,8 @@
 |---|---|---|
 | 地形风格实验 | [STYLE-001 B2b](https://github.com/1234sedge/TerraWeave-Private-Development/blob/52dcf316bbe0a254189f32a568cdd952ad2a45ce/tw-style001/b2b/START-HERE.zh-CN.md) | 基于 OB4 的独立实验，核对宏观输出、火山守卫、气候支撑与 H0。保留原世界规则。 |
 | 局地水文实验 | [电脑端 H1](https://github.com/1234sedge/TerraWeave-Private-Development/blob/5e7e7a52ed9a09befdc9917aced881506e857e1c/computer-h1-archive/START-HERE.zh-CN.md) | 基于 OB4 的条件水文诊断。与 B2b 分开评审，未验证二者联合运行。 |
+| 后续风格试验 | [B2c 归档](https://github.com/1234sedge/TerraWeave-Private-Development/blob/161481d467088ad95c0e06f1ab9c688a2edc476a/tw-style001/b2c/START-HERE.zh-CN.md) | 保留失败证据，B2b 仍为通过的风格实验。 |
+| 任务交接 | [H2 与 Q5 进度](https://github.com/1234sedge/TerraWeave-Private-Development/pull/4) | H2 从 H1 接续，按最新回执核对进度与授权。 |
 | 共同研究基线 | [OB4 归档入口](https://github.com/1234sedge/TerraWeave-Private-Development/blob/6618dd4fe242617b7a76853925d4ec779fb42d2c/mobile-geography-archive/START-HERE.zh-CN.md) | 固定 6618dd4f，含 105 份父 Java 源码、43 个测试夹具及 OB1–4 历史 |
 | 可直接阅读的固定父研究源码 | [pilot-root/payload](https://github.com/1234sedge/TerraWeave-Private-Development/tree/6618dd4fe242617b7a76853925d4ec779fb42d2c/pilot-root/payload) | 150文件源锁；不要将所有历史快照当同时生效 |
 | 兼容架构 | [V1候选](https://github.com/1234sedge/TerraWeave-Private-Development/blob/29c08ec11902f60547c71fe59b7a802a2ab96273/compatibility-study/LONG-TERM-COMPATIBILITY-V1.zh-CN.md) · [26.4.1路线图](https://github.com/1234sedge/TerraWeave-Private-Development/blob/29c08ec11902f60547c71fe59b7a802a2ab96273/compatibility-study/TARGET-26.4.1-ROADMAP.zh-CN.md) | 设计独审，未实机兼容，不是新的地形版本 |
@@ -26,7 +28,7 @@
 |---|---|---|
 | 默认入口 | `main` [d2b2c2b5](https://github.com/1234sedge/TerraWeave-Private-Development/commit/d2b2c2b5f3ee495007cd12d5f7af8aeecb865517) | 导航获批前仍为初始化页 |
 | 导航草稿 | `docs/tw-clean001-authority-entry`  [#6](https://github.com/1234sedge/TerraWeave-Private-Development/pull/6) | 仅 README，等待独审与负责人批准 |
-| 地理研究 | `research/mobile-geography-20270102` [52dcf316](https://github.com/1234sedge/TerraWeave-Private-Development/commit/52dcf316bbe0a254189f32a568cdd952ad2a45ce) | 从上表 B2b 或 OB4 进入 |
+| 地理研究 | `research/mobile-geography-20270102` [161481d4](https://github.com/1234sedge/TerraWeave-Private-Development/commit/161481d467088ad95c0e06f1ab9c688a2edc476a) | 从上表 B2b 或 OB4 进入，后续 B2c 见上表 |
 | 局地水文 | `research/computer-h1-20270102` [5e7e7a52](https://github.com/1234sedge/TerraWeave-Private-Development/commit/5e7e7a52ed9a09befdc9917aced881506e857e1c) | 独立保留 H1 及其证据 |
 | 兼容设计 | `docs/mobile-compatibility-v1-candidate` [29c08ec1](https://github.com/1234sedge/TerraWeave-Private-Development/commit/29c08ec11902f60547c71fe59b7a802a2ab96273) | 保留设计与实机验证的区分 |
 | 流水线 | `feature/mobile-system-pipeline-20270102` [828b10c3](https://github.com/1234sedge/TerraWeave-Private-Development/commit/828b10c320ed306bd6a3da29f8f36dd3354c7d1d) | 保留 CI 父版本 |
