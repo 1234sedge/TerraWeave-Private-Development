@@ -1,0 +1,45 @@
+name: TW-AUTO-003 isolated CI candidate
+on:
+  push:
+    branches: [feature/mobile-tw-auto-003-ci]
+  pull_request:
+    branches: [feature/mobile-system-pipeline-20270102]
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+concurrency:
+  group: tw-auto003-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  frozen-research-ci:
+    if: >-
+      github.repository == '1234sedge/TerraWeave-Private-Development' &&
+      ((github.event_name == 'push' &&
+      github.ref == 'refs/heads/feature/mobile-tw-auto-003-ci') ||
+      (github.event_name == 'pull_request' &&
+      github.event.pull_request.base.ref == 'feature/mobile-system-pipeline-20270102' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.head.ref == 'feature/mobile-tw-auto-003-ci'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout exact event revision (no persisted credential)
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Verify frozen inputs and run existing research gates once
+        env:
+          CI_WORK: ${{ runner.temp }}/tw-auto003-work
+          CI_EVIDENCE: ${{ runner.temp }}/tw-auto003-evidence
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 -I -B efficiency-pipeline/ci-bootstrap.py --repo "$GITHUB_WORKSPACE" --work "$CI_WORK" --evidence "$CI_EVIDENCE" --revision "$GITHUB_SHA"
+      - name: Upload bounded evidence even when a gate failed
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: tw-auto003-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/tw-auto003-evidence/
+          retention-days: 7
+          if-no-files-found: error
