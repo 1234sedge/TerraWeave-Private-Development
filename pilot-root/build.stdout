@@ -1,0 +1,93 @@
+COMPILED core 36
+COMPILED research-verification 69
+CLASS_ORIGINS_DISJOINT 259 197
+CLASSES_MATCH 456 exact previously witnessed bytes
+GATE_PASS core-worldkey PASS checks=
+GATE_PASS macro-owner OWNER_GATE checks=82 violations=0 acceptedWarm=0
+GATE_PASS public-grid rawDiff=246 checks=3110
+GATE_PASS public-input PASS green accepted=0 rejected=5
+GATE_PASS A2 checks=8420
+GATE_PASS A2c checks=31738
+GATE_PASS B1 checks=11401
+GATE_PASS B2 checks=5264
+GATE_PASS volcanic-sources checks=2844
+GATE_PASS volcanic-visible checks=592
+GATE_PASS volcanic-raw checks=885
+V4_WINDOW_MATCH volcanic-window 1 1530562b68f9bacb99f218494c8f5fdf3f25ceaebff7fd06f3c2df39c0790740
+GATE_PASS volcanic-window checks=1601 reachable=true
+V4_WINDOW_MATCH window-residency 7 168e3d25db943e5b9b1275a2dfcbb7220caa1af1b6f01818f2575c6aa122d94e
+GATE_PASS window-residency PASS late window owner/residency checks=5527
+V4_WINDOW_MATCH late-novel 1 2c60ae1e3b0d4a1eec553f3501519e7a2386bf76719d79cc411a93358f142d0a
+GATE_PASS late-novel checks=2005
+V4_WINDOW_MATCH late-crust 1 04161aad91f752965256e7f7173226611f5612c8b95a188f461ac19abdbc0248
+GATE_PASS late-crust checks=6226
+V4_WINDOW_MATCH independent-hotspot 1 e54229ee4ea142b4a72e24d005591e640934fe3c7bfb107c0505e3b65b8fa5fb
+GATE_PASS independent-hotspot checks=4485
+V4_WINDOW_MATCH volcanic-memo 1 4285011287e1807aaf2cc50197df142259c0ba1d1c2a298c7e136dbb72032eaa
+GATE_PASS volcanic-memo checks=207 bank=true
+V4_WINDOW_MATCH memo-graph 5 8205e11cdf93787341da9b7577431705c33d08e8257c7d8246fee5b84adb6da1
+GATE_PASS memo-graph PASS workers=4 points=256
+V4_WINDOW_MATCH window-lifecycle 51 3535bb7cad051ec5aff689355bef0e5390dcec6f39cde8547a98ba35ea3b0803
+GATE_PASS window-lifecycle HOTSPOT_WINDOW_LIFECYCLE_PASS mothers=45 originSlots=1125 present=446 retained=137 consumers=3 empty=1 fullEmpty=1 checks=1362
+GATE_PASS hotspot-law HOTSPOT_LAW_PASS synthetic=29160 native=147 descriptorDistinct=63
+HOTSPOT_V3_MATCH 95 9d66cb4f480dbb8d3a27eab722d7e73bae1c93fdf40aed8a9c0e61cdb79a4ea0
+GATE_PASS hotspot-actual HOTSPOT_ACTUAL_PASS map=4225 actualQueries=89 checks=8631
+GATE_PASS coastal-law COASTAL_SUPPORT_GATE checks=44467 heights=2063 contexts=7 physical=1089 digest=d97ab342e620831bce0a76fe9671747a10a464a8aae173f617df5904a1ffe000; literal V2 oracle; zero geographic rule changes
+GATE_PASS receipt-seal RECEIPT_SEAL_GATE checks=28 violations=0
+GATE_PASS receipt-height HEIGHT_DOMAIN_GATE checks=2324 violations=0
+GATE_PASS receipt-land LAND_FRACTION_GATE checks=55 violations=0
+GATE_PASS stage-owner STAGE_OWNER_GATE checks=35 violations=0
+GATE_PASS stage-callback STAGE_CALLBACK_GATE checks=20 violations=0
+GATE_PASS triple PLANETARY_PHYSICAL_GATE checks=2716 violations=0
+GATE_PASS parent-provenance PASS actual parental provenance: 89 checks, 30 explicit negative rejections
+STABLE_MATCH 0913 163 4e7e262166f9fbbf174a236a514b74af8e3c17c7fb73584139f7525cd4731847
+GATE_PASS 0913 PASS actual finite chunk support 21 chunks / 5376 columns
+STABLE_MATCH 0914 48 a5cf3e40fa8fc6505da7ef15a1aff9b63716c66535612a0a132fb46b24a4ead2
+GATE_PASS 0914 PASS actual stage combination 12 parents/24 seasonal/216 real native role receipts/624 checks
+GATE_PASS land PASS land-coupling research probes assertions=146
+S1A_OUTPUT_MATCH actual-macro-priors.tsv 58a660d54b3ce3f8db0faf193e7c8e84926d1c45b29fbadc2dc13c358c6d62bb
+S1A_OUTPUT_MATCH controlled-candidate-columns.tsv 305913403cdca5c5994eea51fb10b28bfdbb8f93b5e5742b9297c6a3d33056c9
+GATE_PASS s1a-surface S1A_SURFACE_CONTRACT_PASS actualPriors=10498 controlledCases=12 checks=93597 rejected=75
+S1B1_OUTPUT_MATCH actual-h0-research.tsv ef5d8c9840eb1bdf06a0b8fb821153eb4be58afae17cfd4d6061c2cf28dbe650
+GATE_PASS s1b1-h0 S1B1_H0_PASS actual=22915 checks=348670 rejected=24
+S1B2A_OUTPUT_MATCH actual-h0-additions.tsv d7ef24999513e001309333a7bdc690f4f2b0daac80bfc654f5a794cf62534d8d
+S1B2A_OUTPUT_MATCH sampling-ledger.tsv 43d7d12198325c82a0ef118b87c1ab2ea0f409051f563730a28a0e79080ea0e1
+S1B2A_OUTPUT_MATCH control-seam-replays.tsv 7e00be957ee8ccae3014f14b91c8e7d9ef5426fe8665cf717103a38844236a05
+S1B2A_OUTPUT_MATCH geology-anchors.tsv 96f478a81771dfabb2389f3d3cda91f2471f62ec82a62d73e7c3217e5af4deb5
+GATE_PASS s1b2a-measurement S1B2A_MEASUREMENT_PASS new=20413 previousRows=22915 unique=41967 controls=64 seam=512 rawAnchors=56 checks=219529
+S1B2B_OUTPUT_MATCH actual-h0-additions.tsv ab1269911ed5e370dcff901f93e29319e6bfba3b125c84c7211567acd7388ddb
+S1B2B_OUTPUT_MATCH sampling-ledger.tsv 23beb1ad2ac70fb7e21282da12059a9e695778559968f2c1d50d0b40b24eca91
+S1B2B_OUTPUT_MATCH fixed-replays.tsv d23f494906ca6a40bb798dc31393fcfc44d3804af64a64573a16ba29a6922d08
+S1B2B_OUTPUT_MATCH source-ledger.tsv 6d61391b862edb5acbb212814538ca1d54c1bddfd98694f922f03b11009f2a29
+S1B2B_OUTPUT_MATCH pair-terms.tsv 165f2d342408dd83516d07824ac41d89096faf671e52c4c6777cdec11ff7387d
+S1B2B_OUTPUT_MATCH plate-contributions.tsv a272ef58396647d4a44100f59b3321ac7b9d78b40e8d8ef951894851a2d16333
+GATE_PASS s1b2b-source S1B2B_VALLEY_SOURCE_PASS new=2519 totalUnique=44486 repeat=192 rawAnchors=15 checks=145038
+S2A_OUTPUT_MATCH controlled-topology.tsv e3faca77a85a06adde72775531c28cebc08ec6e55da1f743943a03ea7877b0aa
+S2A_OUTPUT_MATCH actual-topology.tsv 210585499504a9ba4fa8f5862d880153c8ceedea0a2f4acab2dad2dbec7754ee
+S2A_OUTPUT_MATCH actual-summary.tsv c0b662ee67de219338cfed0cc883fe60b72bb20e78ec4bedb1b1ef750aa0beec
+GATE_PASS s2a-drainage S2A_DRAINAGE_PASS actual=18690 windows=6 checks=700439 rejected=21 declaredOutlets=0 trueOutlets=0 actualWater=UNKNOWN
+S2B1_OUTPUT_MATCH actual-fine-h0.tsv 0a6e7a94c51c1a9910f5e0749d16321cae760349b30f4a7ce24be63461bc77d4
+S2B1_OUTPUT_MATCH actual-conditional-geometry.tsv 9a3f1809b57679b01560b9f84f06869b82f046da0a901221ed372342bb98a353
+S2B1_OUTPUT_MATCH controlled-geometry.tsv f73b89f901c8a0213ce7d3d01abe539e832ef0075c68db3d4f2c75197b85ac4a
+S2B1_OUTPUT_MATCH assumed-volume-trials.tsv db3278ebad765e8a60b1df3b883196e9f492fb71790f63044c408c9c307dad0e
+GATE_PASS s2b1-basin S2B1_BASIN_PASS actual=625 overlapped=49 new=576 geometryCases=24 assumedTrials=20 checks=1202 rejected=22 realCapacityDiagnostics=2 unsupportedNested=2 actualWater=UNKNOWN
+S2B2A_ACTUAL_MATCH 873b081fd17ae62f9cb8eed612acc05fab86c7b8e79395ce76c111f4aa76adcc 9d6c297cc09ce282b20483b54f92e43ca1419fa30eff2f1b47e49e7f35660daa 55fddd541d22ce6bb334329fc6ece64e134e2d5a28bcfd3116a3c283aaf8bb45 184 actual H0; 183 independent native priors; no actual water/climate
+GATE_PASS s2b2a-h0-wind PASS_RESEARCH_DIRECTION_ONLY	checks=1444	NO_WATER_P_RUNOFF_TEMPERATURE_OR_WIND_SPEED
+S2B2B_ACTUAL_MATCH 721178f8d2088789b51b9f89e39178aca614f7cbf970b6868558c6b0ddfcb2dd 55fddd541d22ce6bb334329fc6ece64e134e2d5a28bcfd3116a3c283aaf8bb45 20 real local H0, two explicit pressure scenarios, actual marine/temperature/P/runoff unknown
+GATE_PASS s2b2b-local-thermal PASS_RESEARCH_DIRECTION_ONLY	checks=1577	NO_WATER_P_RUNOFF_TEMPERATURE_OR_WIND_SPEED
+S2B2C_ACTUAL_MATCH 3026ffb160652d1d1a7c805cff8ce1098349588983d72b4961c32a5c474e8180 b4496d21d5900ec21d3bb3ef9aa8ec4832a3d37c979a1a5f37023cc4e34c43a6 5 previous real anchors, 9 new fixed coarse anchors, both orders; no real sea source or shared-face proof
+GATE_PASS s2b2c-marine-geology PASS_G1_GEOLOGY_SOURCE_PROVENANCE_ONLY	5	545	MARINE_DOMAIN_UNKNOWN	RESERVOIR_POLICY_UNKNOWN	SHARED_FACE_PATH_UNKNOWN	NO_WATER
+S2B2D_ACTUAL_MATCH a220be333178c6b61546e77661e954640f017a391997c6af44b2adf050278de3 model root 1, actual patch289/544, extent OPEN68, budget128, noncore real337; no actual water
+GATE_PASS s2b2d-marine-model-root PASS_MARINE_MODEL_ROOT_RESEARCH_ONLY	13141	23	1	289	544	68	128	CORE_NEGATIVE_REAL	OBSERVED_CLOSED_NOT_WITNESSED	NO_ACTUAL_WATER
+S2B2E_ACTUAL_MATCH fdd37173bd319c23596b94b872cebae6b98165faa800c22c8fae4ae4b6d46e08 same GOLD H0, 321 actual supports, 33 parent dual-season directions; no actual water or climate
+GATE_PASS s2b2e-gold-wind-funnel PASS_RESEARCH_DIRECTIONS_ONLY	checks=3069	NO_WATER_P_RUNOFF_TEMPERATURE_OR_WIND_SPEED
+S2_NATIVE_DATUM_ACTUAL_MATCH b38d3527e402712642be306cdb7f5ea353b120cc8ba3de2454d21abb635c507c five legal complete profile translations, 337/544 true geometry, two budget states, same actual noncore, no cross-domain authority or actual water
+GATE_PASS s2-native-datum PASS_NATIVE_DATUM_TRANSLATION	fixed	checks=34274	rejected=7	5	337	544	NO_ACTUAL_WATER
+S2_MARINE_PARTITION_ACTUAL_MATCH a32ef284ad07a1a4f9e0ae6d2e046cbacb6253a65c07976cb104000e4d43b43f two true finite cuts, 34 distinct physical cut faces across both experiments, exact source union re-solve, three real margin columns; no cross-domain authority or actual water
+GATE_PASS s2-marine-partition-risk PASS_FINITE_MARINE_PARTITION_RISK	checks=7013	rejected=23	2_CUTS	34_SHARED	289_ACTUAL_PATCH	3_ACTUAL_MARGIN	NO_CROSS_DOMAIN_AUTHORITY	ACTUAL_WATER_UNKNOWN
+CHECKPOINT_UNIX_PLATFORM_GROUP_PASS 47 default checks/5 rejects + historical 16014; actual protocol 17; actual outcome/UNKNOWN 48; no Windows native or NeoForge runtime
+GATE_PASS checkpoint-unix-compat PASS_CHECKPOINT_UNIX_COMPATIBILITY	checks=47	rejections=5	CORE_ONLY	WINDOWS_NOT_RUN
+GATE_PASS land-threads epoch=1
+S1A_TYPE_REJECTION_PASS prior cannot feed candidate bed; no class generated
+S1B1_TYPE_REJECTION_PASS previous bed cannot feed H0 macro prior; no class generated
+RESEARCH_GATES_PASS count=47; no Minecraft runtime, no full world or performance gate

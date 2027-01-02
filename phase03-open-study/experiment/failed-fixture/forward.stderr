@@ -1,0 +1,6 @@
+Exception in thread "main" java.lang.AssertionError: final-capacity-limit
+	at tw.experiment.OpenBoundaryActualGate.ck(OpenBoundaryActualGate.java:23)
+	at tw.experiment.OpenBoundaryActualGate.unknown(OpenBoundaryActualGate.java:34)
+	at tw.experiment.OpenBoundaryActualGate.site(OpenBoundaryActualGate.java:136)
+	at tw.experiment.OpenBoundaryActualGate.run(OpenBoundaryActualGate.java:143)
+	at tw.experiment.OpenBoundaryActualGate.main(OpenBoundaryActualGate.java:163)

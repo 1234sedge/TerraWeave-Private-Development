@@ -1,0 +1,8 @@
+CONTROLLED_CASES 12; independent whole-block arithmetic, two profiles, thin water not filled; no actual terrain
+ACTUAL_PRIORS gold-mountain seed=6542668978087074185 samples=4225 known=4225 unknown=0 aboveProfileTop=2746 range=0x1.f182857c8db99p6..0x1.8f94f291eeb2dp8 modes={ALIGNED_EXACT=4225} candidate=PRIOR_ONLY
+ACTUAL_PRIORS 42-volcano seed=42 samples=4225 known=4225 unknown=0 aboveProfileTop=0 range=-0x1.a1fe30c90bb62p5..0x1.22c2c6074101ep7 modes={ALIGNED_EXACT=4225} candidate=PRIOR_ONLY
+ACTUAL_PRIORS s1a-lowland-32-v5 seed=6542668978087074185 samples=1024 known=1024 unknown=0 aboveProfileTop=0 range=0x1.0afd912d8d64ep6..0x1.0deda5a9e3a4ap6 modes={ALIGNED_EXACT=256, LINEAR_X=256, LINEAR_Z=256, BILINEAR=256} candidate=PRIOR_ONLY
+ACTUAL_PRIORS s1a-independent-32-v5 seed=-6139345139156314073 samples=1024 known=1024 unknown=0 aboveProfileTop=0 range=0x1.4661068ee5923p6..0x1.482f35f830c9p6 modes={ALIGNED_EXACT=256, LINEAR_X=256, LINEAR_Z=256, BILINEAR=256} candidate=PRIOR_ONLY
+S1A_SURFACE_CONTRACT_PASS actualPriors=10498 controlledCases=12 checks=93597 rejected=75; no final terrain, runtime or hydraulic result
+EVIDENCE controlled-candidate-columns.tsv 305913403cdca5c5994eea51fb10b28bfdbb8f93b5e5742b9297c6a3d33056c9
+EVIDENCE actual-macro-priors.tsv 58a660d54b3ce3f8db0faf193e7c8e84926d1c45b29fbadc2dc13c358c6d62bb

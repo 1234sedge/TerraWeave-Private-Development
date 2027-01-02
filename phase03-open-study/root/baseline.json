@@ -1,0 +1,9 @@
+{
+  "source_lock_sha256": "b3c5746e9daf638477f574adb5dcfb7061bca40cd898fdd0b5400922299b69c3",
+  "sources": 105,
+  "fixtures": 43,
+  "classes": 456,
+  "pass_n": 604,
+  "failed": [],
+  "extra_classes": []
+}
