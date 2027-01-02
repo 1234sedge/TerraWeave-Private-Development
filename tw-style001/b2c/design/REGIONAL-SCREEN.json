@@ -1,0 +1,115 @@
+{
+  "decision": "HOLD_DO_NOT_IMPLEMENT",
+  "groups": {
+    "42/profile": {
+      "decreasedEdges": 14,
+      "edges": 64,
+      "eligibleEdges": 58,
+      "eligibleFraction": 0.90625,
+      "eligiblePoints": 59,
+      "increasedEdges": 44,
+      "maxSlopeDecrease": 0.1311343357561663,
+      "maxSlopeIncrease": 0.1184914265085629,
+      "oldMedian": 15.45824932172519,
+      "oldP95": 40.111475293072814,
+      "oldRawP95": 40.111475293072814,
+      "points": 65,
+      "projectedMedian": 15.503130081086955,
+      "projectedP95": 40.15056731576275,
+      "projectedRawP95": 40.15056731576275,
+      "reasons": {
+        "ELIGIBLE": 59,
+        "coast": 6
+      },
+      "regionalDetailRange": [
+        9.00538247488499,
+        9.362717325621896
+      ],
+      "relativeP95Reduction": -0.000974584514887851,
+      "screenPass": false
+    },
+    "42/regional": {
+      "decreasedEdges": 50,
+      "edges": 144,
+      "eligibleEdges": 65,
+      "eligibleFraction": 0.4513888888888889,
+      "eligiblePoints": 48,
+      "increasedEdges": 2,
+      "maxSlopeDecrease": 0.45273490886294154,
+      "maxSlopeIncrease": 0.02263256640978306,
+      "oldMedian": 0.7469117717302053,
+      "oldP95": 14.02738583142615,
+      "oldRawP95": 14.02738583142615,
+      "points": 81,
+      "projectedMedian": 0.6077940932215439,
+      "projectedP95": 13.99778053565344,
+      "projectedRawP95": 13.99778053565344,
+      "reasons": {
+        "ELIGIBLE": 48,
+        "cap,cap-old": 8,
+        "coast": 25
+      },
+      "regionalDetailRange": [
+        0.0,
+        9.273709362776383
+      ],
+      "relativeP95Reduction": 0.0021105355002343723,
+      "screenPass": false
+    },
+    "6542668978087074185/profile": {
+      "decreasedEdges": 0,
+      "edges": 64,
+      "eligibleEdges": 64,
+      "eligibleFraction": 1.0,
+      "eligiblePoints": 65,
+      "increasedEdges": 64,
+      "maxSlopeDecrease": -0.09686299243157959,
+      "maxSlopeIncrease": 0.36620199048642377,
+      "oldMedian": 3.454121718568185,
+      "oldP95": 4.900704684956173,
+      "oldRawP95": 7.567322115126691,
+      "points": 65,
+      "projectedMedian": 3.6456013445732927,
+      "projectedP95": 5.234099988663,
+      "projectedRawP95": 7.534366229624026,
+      "reasons": {
+        "ELIGIBLE": 65
+      },
+      "regionalDetailRange": [
+        14.590082001384006,
+        14.822962779520953
+      ],
+      "relativeP95Reduction": -0.06803007427284076,
+      "screenPass": false
+    },
+    "6542668978087074185/regional": {
+      "decreasedEdges": 67,
+      "edges": 144,
+      "eligibleEdges": 144,
+      "eligibleFraction": 1.0,
+      "eligiblePoints": 81,
+      "increasedEdges": 77,
+      "maxSlopeDecrease": 0.25940994913316384,
+      "maxSlopeIncrease": 0.5653481597877832,
+      "oldMedian": 2.8317244607316456,
+      "oldP95": 13.421279578534094,
+      "oldRawP95": 13.586592189614501,
+      "points": 81,
+      "projectedMedian": 2.8615949436483925,
+      "projectedP95": 13.525488842571809,
+      "projectedRawP95": 13.57809924724043,
+      "reasons": {
+        "ELIGIBLE": 81
+      },
+      "regionalDetailRange": [
+        7.596046151944508,
+        17.249736390435064
+      ],
+      "relativeP95Reduction": -0.007764480534656833,
+      "screenPass": false
+    }
+  },
+  "inputSHA256": "8291cfc89fc582c09e3ea2b23b654f2b7045dfaa1e904104f7c84615a9e452b4",
+  "rule": "all four fixed groups eligible edges >=80%, p95 reduction >=5%, median not worsen >2%; no source edits; no sample replacement",
+  "status": "DIAGNOSTIC_PROJECTION_NOT_REAL_CANDIDATE"
+}

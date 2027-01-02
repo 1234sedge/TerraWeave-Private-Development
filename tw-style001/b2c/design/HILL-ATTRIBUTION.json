@@ -1,0 +1,294 @@
+{
+  "dataSHA256": "9f3cc3714755559402e8b12aa6f8dd20c43132c47cf83f165da56531451b17ac",
+  "status": "actual frozen B2b data, analytic decomposition only",
+  "windows": {
+    "42/regional256": {
+      "GridIncreaseDecrease": [
+        16,
+        58
+      ],
+      "H0IncreaseDecrease": [
+        16,
+        58
+      ],
+      "edges": 144,
+      "legacyHillRange": [
+        0.0,
+        0.7360022343559928
+      ],
+      "maxIdentityResidual": 0.0,
+      "meanDirectGridLeg": -0.011665312784068781,
+      "meanH0MappingLeg": 0.0,
+      "p95GridOldNew": [
+        20.132897662885522,
+        20.132897662885522
+      ],
+      "p95H0OldNew": [
+        20.132897662885522,
+        20.132897662885522
+      ],
+      "p95RawOldNew": [
+        20.132897662885522,
+        20.132897662885522
+      ],
+      "points": 81,
+      "secantMeanOldNew": [
+        1.0,
+        1.0
+      ],
+      "zeroGridEdgesExcludedFromSecant": 0
+    },
+    "6542668978087074185/regional256": {
+      "GridIncreaseDecrease": [
+        45,
+        64
+      ],
+      "H0IncreaseDecrease": [
+        54,
+        58
+      ],
+      "edges": 144,
+      "legacyHillRange": [
+        0.0,
+        11.084812651719647
+      ],
+      "maxIdentityResidual": 3.011479954295737e-15,
+      "meanDirectGridLeg": -0.26833808888839705,
+      "meanH0MappingLeg": 0.053486680208592,
+      "p95GridOldNew": [
+        13.586592189614501,
+        12.922577196071652
+      ],
+      "p95H0OldNew": [
+        13.421279578534094,
+        12.67221883540417
+      ],
+      "p95RawOldNew": [
+        13.586592189614501,
+        12.922577196071652
+      ],
+      "points": 81,
+      "secantMeanOldNew": [
+        0.9710856769406571,
+        0.9745279616399921
+      ],
+      "zeroGridEdgesExcludedFromSecant": 0
+    },
+    "gold_high": {
+      "GridIncreaseDecrease": [
+        0,
+        0
+      ],
+      "H0IncreaseDecrease": [
+        0,
+        0
+      ],
+      "edges": 84,
+      "legacyHillRange": [
+        0.0,
+        0.0
+      ],
+      "maxIdentityResidual": 0.0,
+      "meanDirectGridLeg": 0.0,
+      "meanH0MappingLeg": 0.0,
+      "p95GridOldNew": [
+        12.43894479508515,
+        12.43894479508515
+      ],
+      "p95H0OldNew": [
+        5.599054465553755,
+        5.599054465553755
+      ],
+      "p95RawOldNew": [
+        12.381305817145593,
+        12.381305817145593
+      ],
+      "points": 49,
+      "secantMeanOldNew": [
+        0.44444444444443576,
+        0.44444444444443576
+      ],
+      "zeroGridEdgesExcludedFromSecant": 0
+    },
+    "gold_partial": {
+      "GridIncreaseDecrease": [
+        42,
+        42
+      ],
+      "H0IncreaseDecrease": [
+        84,
+        0
+      ],
+      "edges": 84,
+      "legacyHillRange": [
+        10.070722399928187,
+        10.078154372748903
+      ],
+      "maxIdentityResidual": 1.1275702593849246e-17,
+      "meanDirectGridLeg": 3.927729445084794e-05,
+      "meanH0MappingLeg": 0.0028407287493233996,
+      "p95GridOldNew": [
+        6.425109201587613,
+        6.419674011490931
+      ],
+      "p95H0OldNew": [
+        4.376483651009805,
+        4.582344319372632
+      ],
+      "p95RawOldNew": [
+        6.417699197757383,
+        6.412293340452492
+      ],
+      "points": 49,
+      "secantMeanOldNew": [
+        0.6826727504122643,
+        0.7153460303126162
+      ],
+      "zeroGridEdgesExcludedFromSecant": 0
+    },
+    "gold_strong": {
+      "GridIncreaseDecrease": [
+        0,
+        0
+      ],
+      "H0IncreaseDecrease": [
+        0,
+        0
+      ],
+      "edges": 84,
+      "legacyHillRange": [
+        20.0,
+        20.0
+      ],
+      "maxIdentityResidual": 0.0,
+      "meanDirectGridLeg": 0.0,
+      "meanH0MappingLeg": 0.0,
+      "p95GridOldNew": [
+        29.303298424716846,
+        29.303298424716846
+      ],
+      "p95H0OldNew": [
+        29.303298424716846,
+        29.303298424716846
+      ],
+      "p95RawOldNew": [
+        29.27682256918936,
+        29.27682256918936
+      ],
+      "points": 49,
+      "secantMeanOldNew": [
+        1.0,
+        1.0
+      ],
+      "zeroGridEdgesExcludedFromSecant": 0
+    },
+    "seed42_high": {
+      "GridIncreaseDecrease": [
+        0,
+        0
+      ],
+      "H0IncreaseDecrease": [
+        0,
+        0
+      ],
+      "edges": 84,
+      "legacyHillRange": [
+        0.0,
+        0.0
+      ],
+      "maxIdentityResidual": 0.0,
+      "meanDirectGridLeg": 0.0,
+      "meanH0MappingLeg": 0.0,
+      "p95GridOldNew": [
+        4.666556725539909,
+        4.666556725539909
+      ],
+      "p95H0OldNew": [
+        2.0777122746301595,
+        2.0777122746301595
+      ],
+      "p95RawOldNew": [
+        4.660356677558421,
+        4.660356677558421
+      ],
+      "points": 49,
+      "secantMeanOldNew": [
+        0.44444444444443715,
+        0.44444444444443715
+      ],
+      "zeroGridEdgesExcludedFromSecant": 0
+    },
+    "seed42_partial": {
+      "GridIncreaseDecrease": [
+        0,
+        84
+      ],
+      "H0IncreaseDecrease": [
+        0,
+        84
+      ],
+      "edges": 84,
+      "legacyHillRange": [
+        0.7774548764804858,
+        0.7826199740835564
+      ],
+      "maxIdentityResidual": 0.0,
+      "meanDirectGridLeg": -0.00010768516627075135,
+      "meanH0MappingLeg": 0.0,
+      "p95GridOldNew": [
+        38.30504732585424,
+        38.29958362595532
+      ],
+      "p95H0OldNew": [
+        38.30504732585424,
+        38.29958362595532
+      ],
+      "p95RawOldNew": [
+        37.97348721712772,
+        37.96761069639677
+      ],
+      "points": 49,
+      "secantMeanOldNew": [
+        1.0,
+        1.0
+      ],
+      "zeroGridEdgesExcludedFromSecant": 0
+    },
+    "seed42_strong": {
+      "GridIncreaseDecrease": [
+        0,
+        0
+      ],
+      "H0IncreaseDecrease": [
+        0,
+        0
+      ],
+      "edges": 84,
+      "legacyHillRange": [
+        20.0,
+        20.0
+      ],
+      "maxIdentityResidual": 0.0,
+      "meanDirectGridLeg": 0.0,
+      "meanH0MappingLeg": 0.0,
+      "p95GridOldNew": [
+        7.8013754083903315,
+        7.8013754083903315
+      ],
+      "p95H0OldNew": [
+        7.8013754083903315,
+        7.8013754083903315
+      ],
+      "p95RawOldNew": [
+        7.807368253217143,
+        7.807368253217143
+      ],
+      "points": 49,
+      "secantMeanOldNew": [
+        1.0,
+        1.0
+      ],
+      "zeroGridEdgesExcludedFromSecant": 0
+    }
+  }
+}

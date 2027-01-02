@@ -1,0 +1,409 @@
+{
+  "actualAxisEdges": 792,
+  "actualNewReplayColumns": 98,
+  "actualPriorColumns": 492,
+  "frozenB2bSha": "9f3cc3714755559402e8b12aa6f8dd20c43132c47cf83f165da56531451b17ac",
+  "groups": {
+    "42/regional256": {
+      "edgeCount": 144,
+      "gridChangeCounts": {
+        "down": 58,
+        "same": 70,
+        "up": 16
+      },
+      "h0ChangeCounts": {
+        "down": 58,
+        "same": 70,
+        "up": 16
+      },
+      "maxAbsDirectRawHillResidual": 0.013255745837728497,
+      "meanAbsDirectRawHillEdgeChange": 0.018715091831892752,
+      "meanAbsRawHillGradient": 0.07486036732757101,
+      "meanGridRiseChangePct": -0.09832192519028195,
+      "meanH0RiseChangePct": -0.09832192519028195,
+      "meanSecantChange": 0.0,
+      "means": {
+        "candidateGridRise": "11.85274108639186072286817206",
+        "candidateH0Rise": "11.85274108639186072286817206",
+        "candidateRawRise": "11.85274108639186072286817206",
+        "legacyGridRise": "11.86440639917592950366061662",
+        "legacyH0Rise": "11.86440639917592950366061662",
+        "legacyRawRise": "11.86440639917592950366061662",
+        "newSecant": "1",
+        "oldSecant": "1",
+        "orderedC1Term": "0",
+        "orderedGridTerm": "-0.01166531278406878079244456280",
+        "riseDelta": "-0.01166531278406878079244456280",
+        "symmetricC1Term": "0",
+        "symmetricGridTerm": "-0.01166531278406878079244456280"
+      },
+      "newP95AxisSlopeDegrees": 20.132897662885522,
+      "oldP95AxisSlopeDegrees": 20.132897662885522,
+      "pitch": 128,
+      "rawChangeCounts": {
+        "down": 58,
+        "same": 70,
+        "up": 16
+      },
+      "symmetricMappingShareOfSignedMeanNet": -0.0
+    },
+    "42/seed42_high": {
+      "edgeCount": 84,
+      "gridChangeCounts": {
+        "down": 0,
+        "same": 84,
+        "up": 0
+      },
+      "h0ChangeCounts": {
+        "down": 0,
+        "same": 84,
+        "up": 0
+      },
+      "maxAbsDirectRawHillResidual": 0.0,
+      "meanAbsDirectRawHillEdgeChange": 0.0,
+      "meanAbsRawHillGradient": 0.0,
+      "meanGridRiseChangePct": 0.0,
+      "meanH0RiseChangePct": 0.0,
+      "meanSecantChange": 0.0,
+      "means": {
+        "candidateGridRise": "0.06091470738284751210552972874",
+        "candidateH0Rise": "0.02707320328126510979754606351",
+        "candidateRawRise": "0.06091256004117846194796064602",
+        "legacyGridRise": "0.06091470738284751210552972874",
+        "legacyH0Rise": "0.02707320328126510979754606351",
+        "legacyRawRise": "0.06091256004117846194796064602",
+        "newSecant": "0.4444444444444371504725844357",
+        "oldSecant": "0.4444444444444371504725844357",
+        "orderedC1Term": "0",
+        "orderedGridTerm": "0",
+        "riseDelta": "0",
+        "symmetricC1Term": "0",
+        "symmetricGridTerm": "0"
+      },
+      "newP95AxisSlopeDegrees": 2.0777122746301595,
+      "oldP95AxisSlopeDegrees": 2.0777122746301595,
+      "pitch": 1,
+      "rawChangeCounts": {
+        "down": 0,
+        "same": 84,
+        "up": 0
+      },
+      "symmetricMappingShareOfSignedMeanNet": null
+    },
+    "42/seed42_partial": {
+      "edgeCount": 84,
+      "gridChangeCounts": {
+        "down": 84,
+        "same": 0,
+        "up": 0
+      },
+      "h0ChangeCounts": {
+        "down": 84,
+        "same": 0,
+        "up": 0
+      },
+      "maxAbsDirectRawHillResidual": 2.9476421303797906e-14,
+      "meanAbsDirectRawHillEdgeChange": 0.00010766659794580264,
+      "meanAbsRawHillGradient": 0.00043066639178321054,
+      "meanGridRiseChangePct": -0.025603357813612414,
+      "meanH0RiseChangePct": -0.025603357813612414,
+      "meanSecantChange": 0.0,
+      "means": {
+        "candidateGridRise": "0.4204823290602964410330362928",
+        "candidateH0Rise": "0.4204823290602964410330362928",
+        "candidateRawRise": "0.4217750008478073062806721455",
+        "legacyGridRise": "0.4205900142265671923897094703",
+        "legacyH0Rise": "0.4205900142265671923897094703",
+        "legacyRawRise": "0.4218826674457535288876810920",
+        "newSecant": "1",
+        "oldSecant": "1",
+        "orderedC1Term": "0",
+        "orderedGridTerm": "-0.0001076851662707513566731774647",
+        "riseDelta": "-0.0001076851662707513566731774647",
+        "symmetricC1Term": "0",
+        "symmetricGridTerm": "-0.0001076851662707513566731774647"
+      },
+      "newP95AxisSlopeDegrees": 38.29958362595532,
+      "oldP95AxisSlopeDegrees": 38.30504732585424,
+      "pitch": 1,
+      "rawChangeCounts": {
+        "down": 84,
+        "same": 0,
+        "up": 0
+      },
+      "symmetricMappingShareOfSignedMeanNet": -0.0
+    },
+    "42/seed42_strong": {
+      "edgeCount": 84,
+      "gridChangeCounts": {
+        "down": 0,
+        "same": 84,
+        "up": 0
+      },
+      "h0ChangeCounts": {
+        "down": 0,
+        "same": 84,
+        "up": 0
+      },
+      "maxAbsDirectRawHillResidual": 0.0,
+      "meanAbsDirectRawHillEdgeChange": 0.0,
+      "meanAbsRawHillGradient": 0.0,
+      "meanGridRiseChangePct": 0.0,
+      "meanH0RiseChangePct": 0.0,
+      "meanSecantChange": 0.0,
+      "means": {
+        "candidateGridRise": "0.09201999148377720551988680936",
+        "candidateH0Rise": "0.09201999148377720551988680936",
+        "candidateRawRise": "0.09202468504632340303335998518",
+        "legacyGridRise": "0.09201999148377720551988680936",
+        "legacyH0Rise": "0.09201999148377720551988680936",
+        "legacyRawRise": "0.09202468504632340303335998518",
+        "newSecant": "1",
+        "oldSecant": "1",
+        "orderedC1Term": "0",
+        "orderedGridTerm": "0",
+        "riseDelta": "0",
+        "symmetricC1Term": "0",
+        "symmetricGridTerm": "0"
+      },
+      "newP95AxisSlopeDegrees": 7.8013754083903315,
+      "oldP95AxisSlopeDegrees": 7.8013754083903315,
+      "pitch": 1,
+      "rawChangeCounts": {
+        "down": 0,
+        "same": 84,
+        "up": 0
+      },
+      "symmetricMappingShareOfSignedMeanNet": null
+    },
+    "6542668978087074185/gold_high": {
+      "edgeCount": 84,
+      "gridChangeCounts": {
+        "down": 0,
+        "same": 84,
+        "up": 0
+      },
+      "h0ChangeCounts": {
+        "down": 0,
+        "same": 84,
+        "up": 0
+      },
+      "maxAbsDirectRawHillResidual": 0.0,
+      "meanAbsDirectRawHillEdgeChange": 0.0,
+      "meanAbsRawHillGradient": 0.0,
+      "meanGridRiseChangePct": 0.0,
+      "meanH0RiseChangePct": 0.0,
+      "meanSecantChange": 0.0,
+      "means": {
+        "candidateGridRise": "0.1700045335974615617098087179",
+        "candidateH0Rise": "0.07555757048775934067851353791",
+        "candidateRawRise": "0.1700084844392289964854994434",
+        "legacyGridRise": "0.1700045335974615617098087179",
+        "legacyH0Rise": "0.07555757048775934067851353791",
+        "legacyRawRise": "0.1700084844392289964854994434",
+        "newSecant": "0.4444444444444357645407252004",
+        "oldSecant": "0.4444444444444357645407252004",
+        "orderedC1Term": "0",
+        "orderedGridTerm": "0",
+        "riseDelta": "0",
+        "symmetricC1Term": "0",
+        "symmetricGridTerm": "0"
+      },
+      "newP95AxisSlopeDegrees": 5.599054465553755,
+      "oldP95AxisSlopeDegrees": 5.599054465553755,
+      "pitch": 1,
+      "rawChangeCounts": {
+        "down": 0,
+        "same": 84,
+        "up": 0
+      },
+      "symmetricMappingShareOfSignedMeanNet": null
+    },
+    "6542668978087074185/gold_partial": {
+      "edgeCount": 84,
+      "gridChangeCounts": {
+        "down": 42,
+        "same": 0,
+        "up": 42
+      },
+      "h0ChangeCounts": {
+        "down": 0,
+        "same": 0,
+        "up": 84
+      },
+      "maxAbsDirectRawHillResidual": 5.995204332975845e-14,
+      "meanAbsDirectRawHillEdgeChange": 0.00015481345368639765,
+      "meanAbsRawHillGradient": 0.0006192538147455906,
+      "meanGridRiseChangePct": 0.06622379525658624,
+      "meanH0RiseChangePct": 4.855501043838415,
+      "meanSecantChange": 0.03267327990035205,
+      "means": {
+        "candidateGridRise": "0.08694329951997371522122107091",
+        "candidateH0Rise": "0.06219429756120575802924577147",
+        "candidateRawRise": "0.08696513706135059843897276248",
+        "legacyGridRise": "0.08688576047185170821086060078",
+        "legacyH0Rise": "0.05931429151743151080500822337",
+        "legacyRawRise": "0.08690759301366752998503562551",
+        "newSecant": "0.7153460303126162634309171172",
+        "oldSecant": "0.6826727504122642142421272925",
+        "orderedC1Term": "0.002840728749323399287352071193",
+        "orderedGridTerm": "0.00003927729445084793688547690556",
+        "riseDelta": "0.002880006043774247224237548099",
+        "symmetricC1Term": "0.002839788778474000884939571800",
+        "symmetricGridTerm": "0.00004021726530024633929797629826"
+      },
+      "newP95AxisSlopeDegrees": 4.582344319372632,
+      "oldP95AxisSlopeDegrees": 4.376483651009805,
+      "pitch": 1,
+      "rawChangeCounts": {
+        "down": 42,
+        "same": 0,
+        "up": 42
+      },
+      "symmetricMappingShareOfSignedMeanNet": 0.986035701075286
+    },
+    "6542668978087074185/gold_strong": {
+      "edgeCount": 84,
+      "gridChangeCounts": {
+        "down": 0,
+        "same": 84,
+        "up": 0
+      },
+      "h0ChangeCounts": {
+        "down": 0,
+        "same": 84,
+        "up": 0
+      },
+      "maxAbsDirectRawHillResidual": 2.842170943040401e-14,
+      "meanAbsDirectRawHillEdgeChange": 0.0,
+      "meanAbsRawHillGradient": 0.0,
+      "meanGridRiseChangePct": 0.0,
+      "meanH0RiseChangePct": 0.0,
+      "meanSecantChange": 0.0,
+      "means": {
+        "candidateGridRise": "0.4034087618370867695765420129",
+        "candidateH0Rise": "0.4034087618370867695765420129",
+        "candidateRawRise": "0.4034856850320719125929393894",
+        "legacyGridRise": "0.4034087618370867695765420129",
+        "legacyH0Rise": "0.4034087618370867695765420129",
+        "legacyRawRise": "0.4034856850320719125929393894",
+        "newSecant": "1",
+        "oldSecant": "1",
+        "orderedC1Term": "0",
+        "orderedGridTerm": "0",
+        "riseDelta": "0",
+        "symmetricC1Term": "0",
+        "symmetricGridTerm": "0"
+      },
+      "newP95AxisSlopeDegrees": 29.303298424716846,
+      "oldP95AxisSlopeDegrees": 29.303298424716846,
+      "pitch": 1,
+      "rawChangeCounts": {
+        "down": 0,
+        "same": 84,
+        "up": 0
+      },
+      "symmetricMappingShareOfSignedMeanNet": null
+    },
+    "6542668978087074185/regional256": {
+      "edgeCount": 144,
+      "gridChangeCounts": {
+        "down": 64,
+        "same": 35,
+        "up": 45
+      },
+      "h0ChangeCounts": {
+        "down": 58,
+        "same": 32,
+        "up": 54
+      },
+      "maxAbsDirectRawHillResidual": 4.056997793266959e-14,
+      "meanAbsDirectRawHillEdgeChange": 0.4892348207224707,
+      "meanAbsRawHillGradient": 1.9569392828898828,
+      "meanGridRiseChangePct": -2.871096228620154,
+      "meanH0RiseChangePct": -2.2867240756327623,
+      "meanSecantChange": 0.003442284699335066,
+      "means": {
+        "candidateGridRise": "9.557939533270056347507508892",
+        "candidateH0Rise": "9.180746904612680836521576566",
+        "candidateRawRise": "9.557939533270056347507508892",
+        "legacyGridRise": "9.840468863694118735926015991",
+        "legacyH0Rise": "9.395598313292485848080559663",
+        "legacyRawRise": "9.840468863694118735926015991",
+        "newSecant": "0.9745279616399920934640820606",
+        "oldSecant": "0.9710856769406570276821318859",
+        "orderedC1Term": "0.05348668020859202118969854883",
+        "orderedGridTerm": "-0.2683380888883970327486816454",
+        "riseDelta": "-0.2148514086798050115589830966",
+        "symmetricC1Term": "0.05429596247552616375193756249",
+        "symmetricGridTerm": "-0.2691473711553311753109206591"
+      },
+      "newP95AxisSlopeDegrees": 12.67221883540417,
+      "oldP95AxisSlopeDegrees": 13.421279578534094,
+      "pitch": 128,
+      "rawChangeCounts": {
+        "down": 64,
+        "same": 35,
+        "up": 45
+      },
+      "symmetricMappingShareOfSignedMeanNet": -0.2527140166739327
+    }
+  },
+  "independentC1ValueChecks": 984,
+  "maxC1ValueAbsoluteErrorBlocks": "3.789561257387200991312662760e-14",
+  "maxC1ValueErrorUlps": "0.6666666666666666666666666667",
+  "maxExactAttributionResidual": "2.2e-89",
+  "newReplaySha": "7de80fe3ac62cb1d7a997ce9ef8d0b0e73722953194c8a6794a48968c87666a8",
+  "newSourceGradientEvidence": {
+    "42/seed42_partial": {
+      "cleanDirectOracleEdges": 84,
+      "hillTermRmsOverRawSlopeRms": 0.0009162154896012506,
+      "legacyRawSignedEdgeRms": 0.5043293121468947,
+      "maxDirectRawEdgeResidual": 2.9476421303797906e-14,
+      "maxResidualOverSumEndpointUlps": 0.3448051948051948,
+      "rawEdgeCount": 84,
+      "termSignedEdgeRms": {
+        "legacyBasinRange": 0.5081053168466299,
+        "legacyCoastRelief": 0.0,
+        "legacyDome": 0.0,
+        "legacyFolds": 0.0,
+        "legacyForearcContribution": 0.0,
+        "legacyForeland": 0.0,
+        "legacyHill": 0.000462074327648929,
+        "legacyIso": 0.0001844682979635534,
+        "legacyLandLip": 0.0,
+        "legacyMicroM1": 0.0,
+        "legacyMountainDelta": 0.0,
+        "legacyOceanExtra": 0.0,
+        "legacyRegionalDetail": 0.005377816023439933,
+        "legacyTransform": 0.0,
+        "legacyTrench": 1.4474171513040797e-09
+      }
+    },
+    "6542668978087074185/gold_partial": {
+      "cleanDirectOracleEdges": 84,
+      "hillTermRmsOverRawSlopeRms": 0.007312544913708233,
+      "legacyRawSignedEdgeRms": 0.09034621791136326,
+      "maxDirectRawEdgeResidual": 5.995204332975845e-14,
+      "maxResidualOverSumEndpointUlps": 0.34438775510204084,
+      "rawEdgeCount": 84,
+      "termSignedEdgeRms": {
+        "legacyBasinRange": 0.0,
+        "legacyCoastRelief": 0.0,
+        "legacyDome": 0.005245481662283226,
+        "legacyFolds": 0.0001753184297414233,
+        "legacyForearcContribution": 0.0,
+        "legacyForeland": 3.542459658093715e-05,
+        "legacyHill": 0.000660660776260515,
+        "legacyIso": 0.08343784702258014,
+        "legacyLandLip": 0.0,
+        "legacyMicroM1": 0.0,
+        "legacyMountainDelta": 0.0,
+        "legacyOceanExtra": 0.0,
+        "legacyRegionalDetail": 0.003279320129724957,
+        "legacyTransform": 0.0,
+        "legacyTrench": 0.0
+      }
+    }
+  }
+}

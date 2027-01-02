@@ -1,0 +1,102 @@
+{
+  "6542668978087074185": {
+    "regional": {
+      "n": 81,
+      "edge_total": 144,
+      "edge_eligible": 144,
+      "coverage": 1.0,
+      "raw_p95_old": 13.586592189614501,
+      "raw_p95_new": 13.578099247240432,
+      "raw_change_percent": -0.06250973206188837,
+      "raw_up_edges": 63,
+      "raw_max_rise_degrees": 0.23363840273805536,
+      "h0_p95_old": 13.421279578534094,
+      "h0_p95_new": 13.52548884257181,
+      "h0_change_percent": 0.7764480534657059,
+      "h0_up_edges": 77,
+      "h0_max_rise_degrees": 0.5653481597877708
+    },
+    "p2_x": {
+      "n": 33,
+      "edge_total": 32,
+      "edge_eligible": 32,
+      "coverage": 1.0,
+      "raw_p95_old": 7.929253754387927,
+      "raw_p95_new": 7.897412269302284,
+      "raw_change_percent": -0.4015697576587596,
+      "raw_up_edges": 0,
+      "raw_max_rise_degrees": -0.030756554168936745,
+      "h0_p95_old": 5.093470345898582,
+      "h0_p95_new": 5.443602709178408,
+      "h0_change_percent": 6.874141587213978,
+      "h0_up_edges": 32,
+      "h0_max_rise_degrees": 0.36620199048642377
+    },
+    "p2_z": {
+      "n": 33,
+      "edge_total": 32,
+      "edge_eligible": 32,
+      "coverage": 1.0,
+      "raw_p95_old": 4.136782846662958,
+      "raw_p95_new": 4.076092153036734,
+      "raw_change_percent": -1.467098851349713,
+      "raw_up_edges": 0,
+      "raw_max_rise_degrees": -0.041517111906336446,
+      "h0_p95_old": 2.7657414681496895,
+      "h0_p95_new": 2.9200921309535453,
+      "h0_change_percent": 5.580805891706064,
+      "h0_up_edges": 32,
+      "h0_max_rise_degrees": 0.15552145751539292
+    }
+  },
+  "42": {
+    "regional": {
+      "n": 81,
+      "edge_total": 144,
+      "edge_eligible": 65,
+      "coverage": 0.4513888888888889,
+      "raw_p95_old": 14.02738583142615,
+      "raw_p95_new": 13.99778053565344,
+      "raw_change_percent": -0.2110535500234323,
+      "raw_up_edges": 2,
+      "raw_max_rise_degrees": 0.02263256640977669,
+      "h0_p95_old": 14.02738583142615,
+      "h0_p95_new": 13.99778053565344,
+      "h0_change_percent": -0.2110535500234323,
+      "h0_up_edges": 2,
+      "h0_max_rise_degrees": 0.02263256640977669
+    },
+    "p2_x": {
+      "n": 33,
+      "edge_total": 32,
+      "edge_eligible": 32,
+      "coverage": 1.0,
+      "raw_p95_old": 40.611566861181934,
+      "raw_p95_new": 40.647521970326025,
+      "raw_change_percent": 0.08853415891829641,
+      "raw_up_edges": 22,
+      "raw_max_rise_degrees": 0.08632531671382848,
+      "h0_p95_old": 40.611566861181934,
+      "h0_p95_new": 40.647521970326025,
+      "h0_change_percent": 0.08853415891829641,
+      "h0_up_edges": 22,
+      "h0_max_rise_degrees": 0.08632531671382848
+    },
+    "p2_z": {
+      "n": 33,
+      "edge_total": 32,
+      "edge_eligible": 26,
+      "coverage": 0.8125,
+      "raw_p95_old": 15.003449053923868,
+      "raw_p95_new": 15.051022606539291,
+      "raw_change_percent": 0.3170841080903486,
+      "raw_up_edges": 22,
+      "raw_max_rise_degrees": 0.11849142650815583,
+      "h0_p95_old": 15.003449053923868,
+      "h0_p95_new": 15.051022606539291,
+      "h0_change_percent": 0.3170841080903486,
+      "h0_up_edges": 22,
+      "h0_max_rise_degrees": 0.11849142650815583
+    }
+  }
+}
