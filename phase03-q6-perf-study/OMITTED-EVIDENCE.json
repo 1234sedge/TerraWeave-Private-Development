@@ -1,0 +1,14 @@
+[
+  {
+    "relative_path": "phase03-q6-perf-study/experiment/evidence/run/measurement.jfr",
+    "sha256": "1ec22dbb46c6390ae6227b159cfb09644a9c1bb1d8ca9c9ae00abbf638b5e5f2",
+    "bytes": 411740,
+    "reason": "retains raw process/mapping environment or duplicates selected events; derived summarized evidence included"
+  },
+  {
+    "relative_path": "phase03-q6-perf-study/independent/evidence/jfr-selected.json",
+    "sha256": "6b5f40d827388fc655d40395dba63fddd0295682e1bcfc075df58527f592acda",
+    "bytes": 14959268,
+    "reason": "retains raw process/mapping environment or duplicates selected events; derived summarized evidence included"
+  }
+]

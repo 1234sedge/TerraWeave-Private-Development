@@ -1,0 +1,112 @@
+{
+  "events": {
+    "jdk.ObjectAllocationSample": 939,
+    "jdk.ExecutionSample": 117,
+    "jdk.GarbageCollection": 8,
+    "tw.research.ArmChunk": 12
+  },
+  "spans_exact_order": [
+    {
+      "chunkX": 511,
+      "chunkZ": -705,
+      "arm": "A",
+      "slot": 0,
+      "event_minus_wall_ns": 66719
+    },
+    {
+      "chunkX": 511,
+      "chunkZ": -705,
+      "arm": "B",
+      "slot": 1,
+      "event_minus_wall_ns": 37205
+    },
+    {
+      "chunkX": 511,
+      "chunkZ": -705,
+      "arm": "C",
+      "slot": 2,
+      "event_minus_wall_ns": 34641
+    },
+    {
+      "chunkX": 512,
+      "chunkZ": -705,
+      "arm": "B",
+      "slot": 0,
+      "event_minus_wall_ns": 35693
+    },
+    {
+      "chunkX": 512,
+      "chunkZ": -705,
+      "arm": "C",
+      "slot": 1,
+      "event_minus_wall_ns": 35673
+    },
+    {
+      "chunkX": 512,
+      "chunkZ": -705,
+      "arm": "A",
+      "slot": 2,
+      "event_minus_wall_ns": 54201
+    },
+    {
+      "chunkX": 511,
+      "chunkZ": -704,
+      "arm": "C",
+      "slot": 0,
+      "event_minus_wall_ns": 27190
+    },
+    {
+      "chunkX": 511,
+      "chunkZ": -704,
+      "arm": "A",
+      "slot": 1,
+      "event_minus_wall_ns": 35393
+    },
+    {
+      "chunkX": 511,
+      "chunkZ": -704,
+      "arm": "B",
+      "slot": 2,
+      "event_minus_wall_ns": 22443
+    },
+    {
+      "chunkX": 512,
+      "chunkZ": -704,
+      "arm": "A",
+      "slot": 0,
+      "event_minus_wall_ns": 35323
+    },
+    {
+      "chunkX": 512,
+      "chunkZ": -704,
+      "arm": "C",
+      "slot": 1,
+      "event_minus_wall_ns": 24607
+    },
+    {
+      "chunkX": 512,
+      "chunkZ": -704,
+      "arm": "B",
+      "slot": 2,
+      "event_minus_wall_ns": 35441
+    }
+  ],
+  "main_thread_samples": 1053,
+  "top_group_count": 108,
+  "non_main_thread_samples": {
+    "jdk.ObjectAllocationSample": 3
+  },
+  "sample_counts_by_arm_and_kind": {
+    "A / jdk.ExecutionSample": 115,
+    "A / jdk.ObjectAllocationSample": 908,
+    "B / jdk.ExecutionSample": 1,
+    "B / jdk.ObjectAllocationSample": 12,
+    "C / jdk.ObjectAllocationSample": 10,
+    "OUTSIDE_ARM / jdk.ExecutionSample": 1,
+    "OUTSIDE_ARM / jdk.ObjectAllocationSample": 6
+  },
+  "gc_global_count": 8,
+  "gc_duration_exact_ms": 40.549536,
+  "author_gc_duration_ms_truncated": 36,
+  "author_hotspots_exact": true
+}

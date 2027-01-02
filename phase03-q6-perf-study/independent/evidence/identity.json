@@ -1,0 +1,16 @@
+{
+  "source_sha256": "8d7e8e90aef60c03d1830c91f82b038d1fd632604cf8d185d6dc6392af370cc4",
+  "runtime_count": 495,
+  "unchanged_parent_classes": 489,
+  "harness_classes": 6,
+  "frozen_original_sources": 105,
+  "frozen_original_fixtures": 43,
+  "old_classes_unchanged": 454,
+  "known_B2b_delta": [
+    "tw/core/WorldKey.class",
+    "tw/geo/NonVolcanicMacro.class"
+  ],
+  "runtime_manifest_sha256": "0157ad482661ff80e40afc09489e63812263c6fac3ce61739c585a3826b0add7",
+  "jfr_sha256": "1ec22dbb46c6390ae6227b159cfb09644a9c1bb1d8ca9c9ae00abbf638b5e5f2",
+  "single_run_exit": "0"
+}

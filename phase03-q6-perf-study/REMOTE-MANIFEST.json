@@ -1,0 +1,214 @@
+[
+  {
+    "path": "phase03-q6-perf-study/OMITTED-EVIDENCE.json",
+    "sha256": "60a547b1b9436badcda6774fc904f70d0d9ed55b488f9a148a0f9145c07ce989",
+    "bytes": 648
+  },
+  {
+    "path": "phase03-q6-perf-study/START-HERE.zh-CN.md",
+    "sha256": "9612366c21bc122eed7e842180e00947f3afb7c73cdc5ec6c1b2adedc59131d5",
+    "bytes": 2778
+  },
+  {
+    "path": "phase03-q6-perf-study/design/PREREGISTER.zh-CN.md",
+    "sha256": "7499428af0f7f4e963ee0b53fcc304e384a7720ea33cfa4921df75a3b341f488",
+    "bytes": 8363
+  },
+  {
+    "path": "phase03-q6-perf-study/design/source.sha256",
+    "sha256": "25e8a4d5e66c9c7a108e1fe2ff8cc7d20e90e352fc43006fee5c49d86a32bf80",
+    "bytes": 731
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/IMPLEMENTATION-EVIDENCE.zh-CN.md",
+    "sha256": "fd96531802548f82dd40d9fc2b0ab0961465d28344fd17f289e69c7e4590022f",
+    "bytes": 6432
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/REPLAY-P0.sh",
+    "sha256": "7d962119fb25e73a4a31394ccfd874f7f9a776a9016ccc76eb0d0ec51d1a0873",
+    "bytes": 1960
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/compile.exit",
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "bytes": 2
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/compile.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/compile.stdout",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/jfr-summary.txt",
+    "sha256": "1e4a01110dac72ac1b1694756242e95b4ce174e66e2547e08887a8edeef7a772",
+    "bytes": 11546
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/parent-verify.exit",
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "bytes": 2
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/parent-verify.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/parent-verify.stdout",
+    "sha256": "6791d2b1ab072ba5203ee8fabc35676b5ee31000ffa0872a15f28f72d863717a",
+    "bytes": 320
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/run.exit",
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "bytes": 2
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/run.stderr",
+    "sha256": "0cf510b44bf85adce86c38cdab8b16c12ec4cdb17a559d9c61b2e3b27e16a81a",
+    "bytes": 43
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/run.stdout",
+    "sha256": "d82c0032d05265fe4f5db73acdd3ae0cdb597a3dd9cbf13af1336fa2f485e448",
+    "bytes": 1304
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/run/actual-readback.tsv.gz",
+    "sha256": "c69694a0912cad195507997a40004a31aeb930976b7e1b3d598691fda819ff0a",
+    "bytes": 17754,
+    "uncompressed_path": "phase03-q6-perf-study/experiment/evidence/run/actual-readback.tsv",
+    "uncompressed_sha256": "2c2a8c1c73d4f82f2fa8f4bbc60125a9457a9f73ed19c539a9c400fb844b4f0a"
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/run/chunk-timing.tsv",
+    "sha256": "57b999ac8cab7b7b95e24598d16659d3b107d99ad7d72e421cf3ebe043dae069",
+    "bytes": 703
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/run/column-timing.tsv",
+    "sha256": "83f51de871aabf449ee1ccabcd44face0fcba372c41a8a9950eee6f5b77b60f1",
+    "bytes": 67822
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/run/jfr-hotspots.tsv",
+    "sha256": "7db6e0f89e4cf677755a65e60ea8c6a0daae65ecfa8b81cd06eeeb704c458ad8",
+    "bytes": 6909
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/evidence/runtime-check.stdout",
+    "sha256": "4e8d6ca2b022f26664a0d617728709c05ecb77f2ac2810f42123b1fa54ebdddb",
+    "bytes": 62
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/runtime.sha256",
+    "sha256": "0157ad482661ff80e40afc09489e63812263c6fac3ce61739c585a3826b0add7",
+    "bytes": 51681
+  },
+  {
+    "path": "phase03-q6-perf-study/experiment/src/tw/experiment/P0ActualCorePerf.java",
+    "sha256": "8d7e8e90aef60c03d1830c91f82b038d1fd632604cf8d185d6dc6392af370cc4",
+    "bytes": 18332
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/FILES.sha256",
+    "sha256": "7a426f6611522c5494990aad8bc92aaeb67a7ab3ebb618350b4c71d71db11445",
+    "bytes": 1664
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/PRE-REGISTER.zh-CN.md",
+    "sha256": "16d8bad9808c4d3ab794aae2cbbf98209f04697c61f626780f84b77d23c8b274",
+    "bytes": 2406
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/REVIEW.zh-CN.md",
+    "sha256": "3f804994440efb3ec48a5470ee1959f03911f2c35289f7d2b6bd2178947afaa2",
+    "bytes": 5280
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/check_jfr.py",
+    "sha256": "5d8609ea636afdefe3e0b0fc2a6b9f1a24055553538b81c7b04e13350ab48662",
+    "bytes": 2757
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/evidence/identity.json",
+    "sha256": "6792833a9681a09238a2a6b109c57d15567e4dea944f52dcabbcff249c7ddf12",
+    "bytes": 574
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/evidence/jfr-print.exit",
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "bytes": 2
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/evidence/jfr-print.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/evidence/jfr-recomputed.exit",
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "bytes": 2
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/evidence/jfr-recomputed.json",
+    "sha256": "7920abee5f7e30ba26195da5b53763a586d55d5d25f9bde970a5553e9100d66a",
+    "bytes": 2294
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/evidence/jfr-summary.exit",
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "bytes": 2
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/evidence/jfr-summary.stderr",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/evidence/jfr-summary.stdout",
+    "sha256": "1e4a01110dac72ac1b1694756242e95b4ce174e66e2547e08887a8edeef7a772",
+    "bytes": 11546
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/evidence/node-address-analysis.json",
+    "sha256": "d6fa959414127f65b621352b7b0525ee7c7816ec3a695f4d81abe97594c49037",
+    "bytes": 1011
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/evidence/readback-match.exit",
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "bytes": 2
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/evidence/readback-match.json",
+    "sha256": "2c6cddd32459796bd8d22ae0e56c8f45776fdb3533d25135784391c19e52d683",
+    "bytes": 238
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/evidence/recomputed.exit",
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "bytes": 2
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/evidence/recomputed.json",
+    "sha256": "99c70ef54cc6ce3e03f9677e9cf0aca2c4b2d7b8799900176b0036c8a3717f34",
+    "bytes": 1530
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/recompute.py",
+    "sha256": "5c3de54ab2d2b0b786d74256b621c1d0d594151c52f3d08f5bd2e833440541f3",
+    "bytes": 2381
+  },
+  {
+    "path": "phase03-q6-perf-study/independent/verify_readback.py",
+    "sha256": "d5f0672a5138ab30356e07ad5dbcec554555e77fc3c9efd3bd0bd2612ca6ab7e",
+    "bytes": 1546
+  }
+]

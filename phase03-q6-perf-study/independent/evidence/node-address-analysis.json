@@ -1,0 +1,45 @@
+{
+  "scope": "static lookup count derived from frozen I2, not measured cache hit counters nor performance",
+  "chunks": {
+    "511,-705": {
+      "modes": {
+        "ALIGNED_EXACT": 64,
+        "LINEAR_X": 64,
+        "LINEAR_Z": 64,
+        "BILINEAR": 64
+      },
+      "node_read_upper_total": 576,
+      "unique_node_addresses": 81
+    },
+    "512,-705": {
+      "modes": {
+        "ALIGNED_EXACT": 64,
+        "LINEAR_X": 64,
+        "LINEAR_Z": 64,
+        "BILINEAR": 64
+      },
+      "node_read_upper_total": 576,
+      "unique_node_addresses": 81
+    },
+    "511,-704": {
+      "modes": {
+        "ALIGNED_EXACT": 64,
+        "LINEAR_X": 64,
+        "LINEAR_Z": 64,
+        "BILINEAR": 64
+      },
+      "node_read_upper_total": 576,
+      "unique_node_addresses": 81
+    },
+    "512,-704": {
+      "modes": {
+        "ALIGNED_EXACT": 64,
+        "LINEAR_X": 64,
+        "LINEAR_Z": 64,
+        "BILINEAR": 64
+      },
+      "node_read_upper_total": 576,
+      "unique_node_addresses": 81
+    }
+  }
+}
