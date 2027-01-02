@@ -1,0 +1,3 @@
+{
+  "readme": "Gzip files decompress before replay; FILES.sha256 checks original data. No compiled classes, SDK, duplicate replay outputs or actual water."
+}

@@ -1,0 +1,6 @@
+Independent exact threshold flood and squared descent oracle: 12288 [('42', {'DOWNHILL': 899, 'LOCAL_NO_DESCENT': 1, 'OPEN_BOUNDARY': 124}), ('6542668978087074185', {'DOWNHILL': 900, 'OPEN_BOUNDARY': 124})]
+ea-forward exact rows 4096 fields 45056
+ea-reverse exact rows 4096 fields 45056
+da-forward exact rows 4096 fields 45056
+da-reverse exact rows 4096 fields 45056
+H5 old 25 crop exact bed=1250 monotonic=1250 strict interior route exact= 1058 escape rises= {}

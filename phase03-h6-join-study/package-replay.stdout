@@ -1,0 +1,9 @@
+javac 21.0.13.1
+PAYLOAD_OK 105 sources 43 fixtures
+COMPILED core 36
+COMPILED research-verification 69
+CLASS_ORIGINS_DISJOINT 259 197
+CLASSES_MATCH 456 exact previously witnessed bytes
+UNIQUE_RUNTIME 495
+FOUR_CHUNKS 1250 old H5 actual H0 and UNKNOWN exact; finite E nondecreasing; rises 0 unchanged strict old interior 1058
+TWO_STRIPS 1250 old H5 actual H0 and UNKNOWN exact; finite E nondecreasing; rises 0 unchanged strict old interior 1058

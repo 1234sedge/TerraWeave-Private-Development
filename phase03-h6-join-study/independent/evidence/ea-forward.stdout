@@ -1,0 +1,5 @@
+seed=6542668978087074185 layout=4 shared=64 exterior=128 spuriousTileOpen=116 crossReceiver=59 diagonal=59 thresholdChanges=0
+seed=6542668978087074185 layout=2 shared=32 exterior=128 spuriousTileOpen=60 crossReceiver=30 diagonal=30 thresholdChanges=0
+seed=42 layout=4 shared=64 exterior=128 spuriousTileOpen=116 crossReceiver=27 diagonal=22 thresholdChanges=120
+seed=42 layout=2 shared=32 exterior=128 spuriousTileOpen=60 crossReceiver=9 diagonal=6 thresholdChanges=120
+H6_ORIGINAL checks=10250 original nodes=2048 tile comparisons=4096

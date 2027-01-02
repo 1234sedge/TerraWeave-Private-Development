@@ -1,0 +1,4 @@
+Exception in thread "main" java.lang.AssertionError: true sample match
+	at tw.experiment.H6Original.ck(H6Original.java:14)
+	at tw.experiment.H6Original.run(H6Original.java:29)
+	at tw.experiment.H6Original.main(H6Original.java:39)

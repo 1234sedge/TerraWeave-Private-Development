@@ -1,0 +1,7 @@
+lock 105/43/456 exact; prior H3 470 H4a 488 exact candidates 7 unique runtime 495
+ea-forward all exact all-zero; author SHA 1372d5115a48c9c0c6ed9a04775a7608f2a294d6d2d6d339999d14cffc3ec7c4
+ea-reverse all exact all-zero; author SHA 1372d5115a48c9c0c6ed9a04775a7608f2a294d6d2d6d339999d14cffc3ec7c4
+da-forward all exact all-zero; author SHA 1372d5115a48c9c0c6ed9a04775a7608f2a294d6d2d6d339999d14cffc3ec7c4
+da-reverse all exact all-zero; author SHA 1372d5115a48c9c0c6ed9a04775a7608f2a294d6d2d6d339999d14cffc3ec7c4
+author TSV independent fields verified 94208 unique rows 4096 (macro additional source values checked by actual Java Sample.prior exact; producer revision checked by Java)
+classes candidate manifest 0c104468c29d65bd826f2b0b6a64e7921e69451eb7e527011602546c6089ef89
