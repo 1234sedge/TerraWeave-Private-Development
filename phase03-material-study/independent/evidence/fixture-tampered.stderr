@@ -1,0 +1,4 @@
+Exception in thread "main" java.lang.AssertionError: exact I2 oracle identity
+	at tw.experiment.M1MaterialAuthorityActualGate.ck(M1MaterialAuthorityActualGate.java:36)
+	at tw.experiment.M1MaterialAuthorityActualGate.fixture(M1MaterialAuthorityActualGate.java:49)
+	at tw.experiment.M1MaterialAuthorityActualGate.main(M1MaterialAuthorityActualGate.java:138)

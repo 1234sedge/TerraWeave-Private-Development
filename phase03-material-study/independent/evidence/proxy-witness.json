@@ -1,0 +1,98 @@
+[
+  {
+    "key": "42 reference (-23039,-10751)",
+    "raw": 105.23685371658031,
+    "grid": 105.23719372049868,
+    "raw_minus_grid": -0.0003400039183674153,
+    "nominalDensityProxy": 2.8,
+    "nominalThicknessProxy": 33.58,
+    "hotspotRelief": 0.0,
+    "coreDelta": 0.0,
+    "material": "UNKNOWN",
+    "water": "UNKNOWN"
+  },
+  {
+    "key": "42 reference (-9168,-6244)",
+    "raw": -52.24911648814192,
+    "grid": -52.24911648814192,
+    "raw_minus_grid": 0.0,
+    "nominalDensityProxy": 2.9259748948086637,
+    "nominalThicknessProxy": 10.068676183430025,
+    "hotspotRelief": 0.0,
+    "coreDelta": 0.0,
+    "material": "UNKNOWN",
+    "water": "UNKNOWN"
+  },
+  {
+    "key": "42 reference (7680,-7424)",
+    "raw": 71.8068319804848,
+    "grid": 71.8068319804848,
+    "raw_minus_grid": 0.0,
+    "nominalDensityProxy": 2.840907473471539,
+    "nominalThicknessProxy": 26.321494145671714,
+    "hotspotRelief": 42.910320224730654,
+    "coreDelta": -1.152555788088908,
+    "material": "UNKNOWN",
+    "water": "UNKNOWN"
+  },
+  {
+    "key": "42 tw-style-b2b:15a03b0977671cabc6e2a11d5c872c0d6fb53473367c3f5807243548ad274e7c (-23039,-10751)",
+    "raw": 100.23685371658031,
+    "grid": 100.23719372049868,
+    "raw_minus_grid": -0.0003400039183674153,
+    "nominalDensityProxy": 2.8,
+    "nominalThicknessProxy": 33.58,
+    "hotspotRelief": 0.0,
+    "coreDelta": 0.0,
+    "material": "UNKNOWN",
+    "water": "UNKNOWN"
+  },
+  {
+    "key": "42 tw-style-b2b:15a03b0977671cabc6e2a11d5c872c0d6fb53473367c3f5807243548ad274e7c (-9168,-6244)",
+    "raw": -52.24911648814192,
+    "grid": -52.24911648814192,
+    "raw_minus_grid": 0.0,
+    "nominalDensityProxy": 2.9259748948086637,
+    "nominalThicknessProxy": 10.068676183430025,
+    "hotspotRelief": 0.0,
+    "coreDelta": 0.0,
+    "material": "UNKNOWN",
+    "water": "UNKNOWN"
+  },
+  {
+    "key": "42 tw-style-b2b:15a03b0977671cabc6e2a11d5c872c0d6fb53473367c3f5807243548ad274e7c (7680,-7424)",
+    "raw": 70.56413945408006,
+    "grid": 70.56413945408006,
+    "raw_minus_grid": 0.0,
+    "nominalDensityProxy": 2.840907473471539,
+    "nominalThicknessProxy": 26.321494145671714,
+    "hotspotRelief": 42.910320224730654,
+    "coreDelta": -1.1235408300313074,
+    "material": "UNKNOWN",
+    "water": "UNKNOWN"
+  },
+  {
+    "key": "6542668978087074185 reference (8193,-11263)",
+    "raw": 139.27779926653992,
+    "grid": 139.27477356151957,
+    "raw_minus_grid": 0.0030257050203488234,
+    "nominalDensityProxy": 2.8,
+    "nominalThicknessProxy": 33.58,
+    "hotspotRelief": 0.0,
+    "coreDelta": 0.0,
+    "material": "UNKNOWN",
+    "water": "UNKNOWN"
+  },
+  {
+    "key": "6542668978087074185 tw-style-b2b:15a03b0977671cabc6e2a11d5c872c0d6fb53473367c3f5807243548ad274e7c (8193,-11263)",
+    "raw": 134.27779926653992,
+    "grid": 134.27477356151957,
+    "raw_minus_grid": 0.0030257050203488234,
+    "nominalDensityProxy": 2.8,
+    "nominalThicknessProxy": 33.58,
+    "hotspotRelief": 0.0,
+    "coreDelta": 0.0,
+    "material": "UNKNOWN",
+    "water": "UNKNOWN"
+  }
+]

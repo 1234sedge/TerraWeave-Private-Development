@@ -1,0 +1,19 @@
+{
+  "original_lock": "b3c5746e9daf638477f574adb5dcfb7061bca40cd898fdd0b5400922299b69c3",
+  "sources_frozen": 105,
+  "fixtures_frozen": 43,
+  "candidate_and_original_java_scanned": 115,
+  "relevant_token_matches": [
+    {
+      "file": "pilot-root/payload/src/core/tw/geo/LateCrust.java",
+      "line": 9,
+      "lineText": "* continent (M2). No actual land/sea, elevation, thickness or lithology. */"
+    },
+    {
+      "file": "pilot-root/payload/src/core/tw/geo/TectonicContext.java",
+      "line": 90,
+      "lineText": "* separate fixed penalty, not continental lithology. */"
+    }
+  ],
+  "scope_caution": "Search is supplementary; actual call chain and producer-owned data record review establish absence of authority. Separate MC adapter sources not in this inspected freeze."
+}

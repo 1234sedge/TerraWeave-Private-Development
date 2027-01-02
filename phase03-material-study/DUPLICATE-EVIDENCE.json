@@ -1,0 +1,80 @@
+[
+  {
+    "path": "phase03-material-study/experiment/final/da-forward.tsv",
+    "sha256": "cc918bcbb5571dc8ddf87e2a9483773c3e45e07108869244763e10214c637673",
+    "bytes": 11629,
+    "stored": false
+  },
+  {
+    "path": "phase03-material-study/experiment/final/da-reverse.tsv",
+    "sha256": "cc918bcbb5571dc8ddf87e2a9483773c3e45e07108869244763e10214c637673",
+    "bytes": 11629,
+    "stored": false
+  },
+  {
+    "path": "phase03-material-study/experiment/final/ea-forward.tsv",
+    "sha256": "cc918bcbb5571dc8ddf87e2a9483773c3e45e07108869244763e10214c637673",
+    "bytes": 11629,
+    "stored": true
+  },
+  {
+    "path": "phase03-material-study/experiment/final/ea-reverse.tsv",
+    "sha256": "cc918bcbb5571dc8ddf87e2a9483773c3e45e07108869244763e10214c637673",
+    "bytes": 11629,
+    "stored": false
+  },
+  {
+    "path": "phase03-material-study/independent/candidate-invalid-fixture.tsv",
+    "sha256": "edbd7aeb38e02d523712d37d08367abc7c6152bffd58855b9629f5a15db9a1ea",
+    "bytes": 1762114,
+    "stored": false
+  },
+  {
+    "path": "phase03-material-study/independent/evidence/da-forward.tsv",
+    "sha256": "cfa0f53844de061ccfe3c34c4d545a4a1864c08e4f8442ec105f8c33aa74dd18",
+    "bytes": 3836,
+    "stored": false
+  },
+  {
+    "path": "phase03-material-study/independent/evidence/da-reverse.tsv",
+    "sha256": "cfa0f53844de061ccfe3c34c4d545a4a1864c08e4f8442ec105f8c33aa74dd18",
+    "bytes": 3836,
+    "stored": false
+  },
+  {
+    "path": "phase03-material-study/independent/evidence/ea-forward.tsv",
+    "sha256": "cfa0f53844de061ccfe3c34c4d545a4a1864c08e4f8442ec105f8c33aa74dd18",
+    "bytes": 3836,
+    "stored": true
+  },
+  {
+    "path": "phase03-material-study/independent/evidence/ea-reverse.tsv",
+    "sha256": "cfa0f53844de061ccfe3c34c4d545a4a1864c08e4f8442ec105f8c33aa74dd18",
+    "bytes": 3836,
+    "stored": false
+  },
+  {
+    "path": "phase03-material-study/independent/evidence/replay-da-forward.tsv",
+    "sha256": "cc918bcbb5571dc8ddf87e2a9483773c3e45e07108869244763e10214c637673",
+    "bytes": 11629,
+    "stored": false
+  },
+  {
+    "path": "phase03-material-study/independent/evidence/replay-da-reverse.tsv",
+    "sha256": "cc918bcbb5571dc8ddf87e2a9483773c3e45e07108869244763e10214c637673",
+    "bytes": 11629,
+    "stored": false
+  },
+  {
+    "path": "phase03-material-study/independent/evidence/replay-ea-forward.tsv",
+    "sha256": "cc918bcbb5571dc8ddf87e2a9483773c3e45e07108869244763e10214c637673",
+    "bytes": 11629,
+    "stored": false
+  },
+  {
+    "path": "phase03-material-study/independent/evidence/replay-ea-reverse.tsv",
+    "sha256": "cc918bcbb5571dc8ddf87e2a9483773c3e45e07108869244763e10214c637673",
+    "bytes": 11629,
+    "stored": false
+  }
+]

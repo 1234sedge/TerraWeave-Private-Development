@@ -1,0 +1,13 @@
+{
+  "original_unchanged": 454,
+  "original_changes_only": [
+    "tw/core/WorldKey.class",
+    "tw/geo/NonVolcanicMacro.class"
+  ],
+  "runtime_classes": 493,
+  "parent_I1_I2_classes": 489,
+  "author_classes_exact": 2,
+  "disjoint_classes": true,
+  "class_major": 65,
+  "author_source_sha256": "b9f506f1a56ba4a8b876a520a2a0d0b5a507f820302ea3e08d311e44a1c5b6c5"
+}

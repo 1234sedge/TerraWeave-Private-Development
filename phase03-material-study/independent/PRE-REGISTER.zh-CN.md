@@ -1,0 +1,4 @@
+# M1 独立预登记
+任务仅检查当前冻结代码真实材料权威是否存在；不建立分类、不给出生物群系/材质ID、不修改已有地形水文，也不启动MC。旧105源、43 fixtures及B2b/I1/I2身份保留。 
+真实有限锚点：Gold(8192,-11264)/(8193,-11263)，42(-23040,-10752)/(-23039,-10751)，42(-9168,-6244)真实负Y，(7680,-7424)真实火山core；旧reference及隔离B2b，两种规则12列。独立对照：TectonicContext.macroHeight直接与原AirReferenceScope原始H0/真实MacroPrior，另原rawMacro单点与同owner下独立读取CrustBackground/LateCrust，完整world/coordinate/stage/version/status；aligned raw=public，odd raw不等插值H0；纵向不是X/Z的*2 scale。旧8个I2正/odd H0从I2独立oracle TSV逐位核对。确切未知水（低于sea也UNKNOWN）与WholeBlocks原样保持。
+材料缺口：plate family/id和crustProxy不是岩性；nominal thickness/density不是实际地层；SedimentBase sag/landSag为形态代理，不能当库存、grain或土层；MacroHeight正火山项/guarded center不推出玄武岩；E1显式假设/封闭stock不是自然库存，H3无真实水源。无实际物料权威则 categorical rock/soil/strata/material/ore/biome/color/stock全部UNKNOWN；不得把 raw 与 public H0混为真实材料链。候选gate只读真实数据且无外部fake材质或库存入口；MC默认机制保留仅建议，不宣称已接入/实测。 
