@@ -1,0 +1,5 @@
+seed	xWorld	zWorld	parentX	parentZ	planetLand	planetElev	planetDepth	season	upwindX	upwindZ	downwindX	downwindZ	upperX	upperZ	receipts	macroSourceCount
+6542668978087074185	20864	-9600	81	-38	0x1.03d74e3a0fdbp-1	0x1.bb8cacaa1c90ap5	0x1.60938437e4beep5	1	0x1.9ddf02191ee54p-1	0x1.2d6bce7c2fb39p-1	-0x1.9ddf02191ee54p-1	-0x1.2d6bce7c2fb39p-1	0x1.9ddf02191ee54p-1	0x1.2d6bce7c2fb39p-1	9	183
+6542668978087074185	20864	-9600	81	-38	0x1.03d74e3a0fdbp-1	0x1.bb8cacaa1c90ap5	0x1.60938437e4beep5	-1	0x1.8a9c7fac2dae1p-1	0x1.463ad64eaaba8p-1	-0x1.8a9c7fac2dae1p-1	-0x1.463ad64eaaba8p-1	0x1.8a9c7fac2dae1p-1	0x1.463ad64eaaba8p-1	9	183
+42	-9296	-6116	-37	-24	0x1.42292861fa8dap-1	0x1.17714e697fd53p5	0x1.017a67b2e7c0cp5	1	0x1.46d75a5f3f08ep-1	-0x1.8a1ae69c369cbp-1	-0x1.46d75a5f3f08ep-1	0x1.8a1ae69c369cbp-1	0x1.46d75a5f3f08ep-1	-0x1.8a1ae69c369cbp-1	9	156
+42	-9296	-6116	-37	-24	0x1.42292861fa8dap-1	0x1.17714e697fd53p5	0x1.017a67b2e7c0cp5	-1	0x1.453ee41b1fcabp-1	-0x1.8b6c41f98e5cfp-1	-0x1.453ee41b1fcabp-1	0x1.8b6c41f98e5cfp-1	0x1.453ee41b1fcabp-1	-0x1.8b6c41f98e5cfp-1	9	156

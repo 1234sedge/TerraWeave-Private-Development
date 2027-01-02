@@ -1,0 +1,87 @@
+{
+  "H3_actual_sha": "f6d3eca6705ccad69ca936abe2fc1d505d3523c897f2182ced206bc7e0050392",
+  "decision": "HOLD_NO_NEW_RULE",
+  "existing_index_sha": "986dff83c66a0d70a62b14060822dda551ff663f5b7ee8d208427bb7dd12ec59",
+  "groups": {
+    "42/seed42_basin": {
+      "allocatedQuantaRange": [
+        4,
+        4
+      ],
+      "allocatedTotalQuanta": 2500,
+      "changedSupplyColumns": 0,
+      "columns": 625,
+      "dimensionlessIndexRange": [
+        0.7651138444254332,
+        0.7704344216794006
+      ],
+      "fixedAssumedBudgetQuanta": 2500,
+      "fixedAssumedLocalLossQuanta": 625,
+      "idealRelativeQuotaRangeQuanta": [
+        3.986049738335337,
+        4.013768600992823
+      ],
+      "indexRelativeSpanPct": 0.6929715664371497,
+      "latitudeDegreesRangeModel": [
+        9.4780935645679,
+        9.873773704248986
+      ],
+      "resultIdenticalToH3": true,
+      "terminalHoldingWouldRemainExactIfInputSame": true,
+      "terrainAwareWindParentCells": [
+        [
+          -37,
+          -24
+        ]
+      ],
+      "zonalUpwindXRange": [
+        0.715397343170452,
+        0.7241876517822419
+      ],
+      "zonalUpwindZRange": [
+        -0.6987178553498246,
+        -0.6896029618600272
+      ]
+    },
+    "6542668978087074185/gold_open": {
+      "allocatedQuantaRange": [
+        4,
+        4
+      ],
+      "allocatedTotalQuanta": 324,
+      "changedSupplyColumns": 0,
+      "columns": 81,
+      "dimensionlessIndexRange": [
+        0.5014895841018848,
+        0.505041736090164
+      ],
+      "fixedAssumedBudgetQuanta": 324,
+      "fixedAssumedLocalLossQuanta": 81,
+      "idealRelativeQuotaRangeQuanta": [
+        3.9859122885681555,
+        4.014145310169791
+      ],
+      "indexRelativeSpanPct": 0.7058255400408919,
+      "latitudeDegreesRangeModel": [
+        21.358994090522838,
+        21.49481793714935
+      ],
+      "resultIdenticalToH3": true,
+      "terminalHoldingWouldRemainExactIfInputSame": true,
+      "terrainAwareWindParentCells": [
+        [
+          81,
+          -38
+        ]
+      ],
+      "zonalUpwindXRange": [
+        0.8559964236836828,
+        0.8573697037186604
+      ],
+      "zonalUpwindZRange": [
+        0.5147010696951934,
+        0.5169817430439347
+      ]
+    }
+  }
+}

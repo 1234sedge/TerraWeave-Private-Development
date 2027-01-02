@@ -1,0 +1,289 @@
+{
+  "source_sha": "659da022ae821093298a57250f0f552f9503cb98be52a7e5d547c68df86750e6",
+  "windows": {
+    "basin11": {
+      "points": 121,
+      "weight_min": 0.7671343002574257,
+      "weight_max": 0.7693437603734778,
+      "weight_mean": 0.7682416485430374,
+      "relative_span_percent": 0.2875996270499501,
+      "raw_share_min_rel": 0.9985585937865881,
+      "raw_share_max_rel": 1.0014345900570876,
+      "distinct_weights": 11,
+      "rows_z": 11,
+      "H3_uniform": {
+        "total": 484,
+        "supply_min": 4,
+        "supply_max": 4,
+        "allocation_diff_cells": 0,
+        "allocation_l1": 0,
+        "terminal_diff_count": 0,
+        "terminal_maxdiff": 0,
+        "terminal_l1": 0,
+        "weighted_local_minimum": 243,
+        "uniform_local_minimum": 243,
+        "weighted_open": 120,
+        "uniform_open": 120,
+        "weight_total_exact": true,
+        "reverse_equal": true
+      },
+      "one_extra": {
+        "total": 485,
+        "supply_min": 4,
+        "supply_max": 5,
+        "allocation_diff_cells": 2,
+        "allocation_l1": 2,
+        "terminal_diff_count": 2,
+        "terminal_maxdiff": 1,
+        "terminal_l1": 2,
+        "weighted_local_minimum": 243,
+        "uniform_local_minimum": 243,
+        "weighted_open": 121,
+        "uniform_open": 121,
+        "weight_total_exact": true,
+        "reverse_equal": true,
+        "extra_weighted": [
+          [
+            -9302,
+            -6109
+          ]
+        ],
+        "extra_uniform": [
+          [
+            -9302,
+            -6119
+          ]
+        ]
+      },
+      "diagnostic_high_only": {
+        "total": 1210000,
+        "supply_min": 9986,
+        "supply_max": 10014,
+        "allocation_diff_cells": 110,
+        "allocation_l1": 968,
+        "terminal_diff_count": 38,
+        "terminal_maxdiff": 14,
+        "terminal_l1": 428,
+        "weighted_local_minimum": 809919,
+        "uniform_local_minimum": 809919,
+        "weighted_open": 399960,
+        "uniform_open": 399960,
+        "weight_total_exact": true,
+        "reverse_equal": true
+      }
+    },
+    "basin25": {
+      "points": 625,
+      "weight_min": 0.7651138444254332,
+      "weight_max": 0.7704344216794006,
+      "weight_mean": 0.7677915677439205,
+      "relative_span_percent": 0.6929715664371497,
+      "raw_share_min_rel": 0.9965124345838342,
+      "raw_share_max_rel": 1.0034421502482058,
+      "distinct_weights": 25,
+      "rows_z": 25,
+      "H3_uniform": {
+        "total": 2500,
+        "supply_min": 4,
+        "supply_max": 4,
+        "allocation_diff_cells": 0,
+        "allocation_l1": 0,
+        "terminal_diff_count": 0,
+        "terminal_maxdiff": 0,
+        "terminal_l1": 0,
+        "weighted_local_minimum": 597,
+        "uniform_local_minimum": 597,
+        "weighted_open": 1278,
+        "uniform_open": 1278,
+        "weight_total_exact": true,
+        "reverse_equal": true
+      },
+      "one_extra": {
+        "total": 2501,
+        "supply_min": 4,
+        "supply_max": 5,
+        "allocation_diff_cells": 2,
+        "allocation_l1": 2,
+        "terminal_diff_count": 2,
+        "terminal_maxdiff": 1,
+        "terminal_l1": 2,
+        "weighted_local_minimum": 597,
+        "uniform_local_minimum": 597,
+        "weighted_open": 1279,
+        "uniform_open": 1279,
+        "weight_total_exact": true,
+        "reverse_equal": true,
+        "extra_weighted": [
+          [
+            -9308,
+            -6104
+          ]
+        ],
+        "extra_uniform": [
+          [
+            -9308,
+            -6128
+          ]
+        ]
+      },
+      "diagnostic_high_only": {
+        "total": 6250000,
+        "supply_min": 9965,
+        "supply_max": 10034,
+        "allocation_diff_cells": 600,
+        "allocation_l1": 11250,
+        "terminal_diff_count": 95,
+        "terminal_maxdiff": 270,
+        "terminal_l1": 9438,
+        "weighted_local_minimum": 1989531,
+        "uniform_local_minimum": 1989801,
+        "weighted_open": 4259844,
+        "uniform_open": 4259574,
+        "weight_total_exact": true,
+        "reverse_equal": true
+      }
+    },
+    "gold7": {
+      "points": 49,
+      "weight_min": 0.08824140277700865,
+      "weight_max": 0.08883252824983964,
+      "weight_mean": 0.08853354741621307,
+      "relative_span_percent": 0.6676852900200655,
+      "raw_share_min_rel": 0.9967001814822691,
+      "raw_share_max_rel": 1.0033770343824697,
+      "distinct_weights": 7,
+      "rows_z": 7,
+      "H3_uniform": {
+        "total": 196,
+        "supply_min": 4,
+        "supply_max": 4,
+        "allocation_diff_cells": 0,
+        "allocation_l1": 0,
+        "terminal_diff_count": 0,
+        "terminal_maxdiff": 0,
+        "terminal_l1": 0,
+        "weighted_local_minimum": 0,
+        "uniform_local_minimum": 0,
+        "weighted_open": 147,
+        "uniform_open": 147,
+        "weight_total_exact": true,
+        "reverse_equal": true
+      },
+      "one_extra": {
+        "total": 197,
+        "supply_min": 4,
+        "supply_max": 5,
+        "allocation_diff_cells": 2,
+        "allocation_l1": 2,
+        "terminal_diff_count": 2,
+        "terminal_maxdiff": 1,
+        "terminal_l1": 2,
+        "weighted_local_minimum": 0,
+        "uniform_local_minimum": 0,
+        "weighted_open": 148,
+        "uniform_open": 148,
+        "weight_total_exact": true,
+        "reverse_equal": true,
+        "extra_weighted": [
+          [
+            20464,
+            9206
+          ]
+        ],
+        "extra_uniform": [
+          [
+            20464,
+            9200
+          ]
+        ]
+      },
+      "diagnostic_high_only": {
+        "total": 490000,
+        "supply_min": 9967,
+        "supply_max": 10034,
+        "allocation_diff_cells": 42,
+        "allocation_l1": 938,
+        "terminal_diff_count": 22,
+        "terminal_maxdiff": 132,
+        "terminal_l1": 938,
+        "weighted_local_minimum": 0,
+        "uniform_local_minimum": 0,
+        "weighted_open": 489951,
+        "uniform_open": 489951,
+        "weight_total_exact": true,
+        "reverse_equal": true
+      }
+    },
+    "gold9": {
+      "points": 81,
+      "weight_min": 0.5014895841018848,
+      "weight_max": 0.505041736090164,
+      "weight_mean": 0.5032620366887532,
+      "relative_span_percent": 0.7058255400408919,
+      "raw_share_min_rel": 0.9964780721420389,
+      "raw_share_max_rel": 1.0035363275424478,
+      "distinct_weights": 9,
+      "rows_z": 9,
+      "H3_uniform": {
+        "total": 324,
+        "supply_min": 4,
+        "supply_max": 4,
+        "allocation_diff_cells": 0,
+        "allocation_l1": 0,
+        "terminal_diff_count": 0,
+        "terminal_maxdiff": 0,
+        "terminal_l1": 0,
+        "weighted_local_minimum": 0,
+        "uniform_local_minimum": 0,
+        "weighted_open": 243,
+        "uniform_open": 243,
+        "weight_total_exact": true,
+        "reverse_equal": true
+      },
+      "one_extra": {
+        "total": 325,
+        "supply_min": 4,
+        "supply_max": 5,
+        "allocation_diff_cells": 0,
+        "allocation_l1": 0,
+        "terminal_diff_count": 0,
+        "terminal_maxdiff": 0,
+        "terminal_l1": 0,
+        "weighted_local_minimum": 0,
+        "uniform_local_minimum": 0,
+        "weighted_open": 244,
+        "uniform_open": 244,
+        "weight_total_exact": true,
+        "reverse_equal": true,
+        "extra_weighted": [
+          [
+            20860,
+            -9604
+          ]
+        ],
+        "extra_uniform": [
+          [
+            20860,
+            -9604
+          ]
+        ]
+      },
+      "diagnostic_high_only": {
+        "total": 810000,
+        "supply_min": 9965,
+        "supply_max": 10035,
+        "allocation_diff_cells": 72,
+        "allocation_l1": 1584,
+        "terminal_diff_count": 30,
+        "terminal_maxdiff": 88,
+        "terminal_l1": 1228,
+        "weighted_local_minimum": 0,
+        "uniform_local_minimum": 0,
+        "weighted_open": 809919,
+        "uniform_open": 809919,
+        "weight_total_exact": true,
+        "reverse_equal": true
+      }
+    }
+  }
+}

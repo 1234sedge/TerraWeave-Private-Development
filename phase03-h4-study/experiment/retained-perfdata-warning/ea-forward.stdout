@@ -1,0 +1,2 @@
+[0.001s][warning][perf,memops] Cannot use file /tmp/hsperfdata_agent/36 because it is locked by another process (errno = 11)
+H4_LATITUDE_FEASIBILITY_PASS columns=706 checks=3532; EXISTING_DIMENSIONLESS_INDEX_ONLY_NO_RAIN_OR_NEW_RULE
