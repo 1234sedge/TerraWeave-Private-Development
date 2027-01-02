@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<repository-root>/phase03-deposition-study/review/audit_precision_sweep.py", line 37, in <module>
+    if actual<1:raise AssertionError('over-conservative no valid small positive shifts found: '+desc)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: over-conservative no valid small positive shifts found: 20864/near_ice

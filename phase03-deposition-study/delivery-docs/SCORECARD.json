@@ -1,0 +1,37 @@
+{
+  "version": "S2b3d.2a-OB3-R1-EXP-HOLD",
+  "parent_source_lock": "b3c5746e9daf638477f574adb5dcfb7061bca40cd898fdd0b5400922299b69c3",
+  "parent_ob2_archive": "eaf6188053b096397119318294898a244048203b692b6dc778d72922d834e899",
+  "research_validation": "PASS_CONDITIONAL_MECHANICAL_TRANSFER_ONLY",
+  "release": "HOLD_NOT_INSTALLABLE",
+  "previous_reference": {
+    "engineering_health": 85,
+    "technical_debt": 15
+  },
+  "current_whole_project": {
+    "engineering_health": null,
+    "technical_debt": null,
+    "morphology_aesthetic": null,
+    "geographical_logic": null,
+    "composite": null,
+    "status": "UNVERIFIED_NOT_REASSESSED"
+  },
+  "reason": "No production change; only hypothetical local water transfer, no terrain visuals or runtime reassessment.",
+  "evidence": {
+    "parent_identity_checks": 604,
+    "parent_ob2_targeted_checks": 682,
+    "author_checks": 1497,
+    "independent_scenarios": 181,
+    "independent_checks": 1290,
+    "decimal80_fields": 1700,
+    "accepted_precision_scan": 558,
+    "independent_precision_legs": 3906,
+    "maximum_precision_relative_error": 0.004580326076313956,
+    "author_modes": 4,
+    "independent_modes": 4,
+    "old_candidate_negative": "FAIL_EXPECTED_EXIT_1",
+    "whole_old_gates_this_round": "NOT_RUN_HISTORICAL_ONLY",
+    "minecraft_full": "NOT_RUN",
+    "performance": "NOT_RUN"
+  }
+}

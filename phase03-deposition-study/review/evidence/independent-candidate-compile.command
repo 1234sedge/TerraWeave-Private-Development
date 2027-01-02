@@ -1,0 +1,1 @@
+TW009/toolchain/jdk21/bin/javac --release 21 -cp phase03-condensation-study/experiment/classes:phase03-open-study/experiment/classes:pilot-root/clean/classes -d phase03-deposition-study/review/candidate-classes phase03-deposition-study/experiment/src/tw/experiment/CondensateDepositionExperiment.java

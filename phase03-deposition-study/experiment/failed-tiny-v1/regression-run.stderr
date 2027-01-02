@@ -1,0 +1,6 @@
+Exception in thread "main" java.lang.AssertionError: independent-Q10-tiny-relative-error: CONDITIONAL_CONDENSATE_TRANSFER_EXPERIMENT
+	at tw.experiment.CondensateDepositionActualGate.ck(CondensateDepositionActualGate.java:33)
+	at tw.experiment.CondensateDepositionActualGate.no(CondensateDepositionActualGate.java:50)
+	at tw.experiment.CondensateDepositionActualGate.saturated(CondensateDepositionActualGate.java:171)
+	at tw.experiment.CondensateDepositionActualGate.run(CondensateDepositionActualGate.java:198)
+	at tw.experiment.CondensateDepositionActualGate.main(CondensateDepositionActualGate.java:254)

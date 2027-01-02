@@ -1,0 +1,14 @@
+[
+  {
+    "path": "phase03-deposition-study/experiment/IMPLEMENTATION-EVIDENCE.zh-CN.md",
+    "sha256": "f5da97e049086e04ece63782b0424d88f35c898ae2421b82b1d48448603c600a",
+    "original_sha256": "5bc722464a07874580085fd14bb3af455f8b7fa19eb6d21f5ca208a342d89496",
+    "redaction": "Original local working directory only replaced by <repository-root>; all numerical/source bytes untouched. Original exists in archived local evidence."
+  },
+  {
+    "path": "phase03-deposition-study/review/r1-initial-short-sweep/precision.stderr",
+    "sha256": "33c17b7139ea39f72d5737cd1c597ae0c41026f3db00239b55af37cc6aba846a",
+    "original_sha256": "1576d4a0acee1ecfaed1766effb75be4444bb473d9fa1a6768a089fe48d0dcf7",
+    "redaction": "Original local working directory only replaced by <repository-root>; all numerical/source bytes untouched. Original exists in archived local evidence."
+  }
+]
