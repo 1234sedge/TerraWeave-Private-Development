@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<WORKSPACE>/phase03-h5-drainage-study/independent/threshold_oracle.py", line 61, in <module>
+    assert n(e8[p])==r['E8'] and e4[p]>=e8[p]>=h[p] and r['declared']=='NA' and r['water']=='UNKNOWN'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

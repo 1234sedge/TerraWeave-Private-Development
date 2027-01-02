@@ -1,0 +1,11 @@
+{
+  "redactions": [
+    {
+      "path": "phase03-h5-drainage-study/independent/evidence/threshold-initial-format.stderr",
+      "original_sha256": "8c35c03198f307f3ec349fa6c12eb16b649bb7fa3d6d3d3599952476050ca315",
+      "public_sha256": "0d481a85efd89d7b2d5bd5a7da75cfdc9d85ff86ccd58ff9c599a2cc18db1f04",
+      "reason": "local executor path redacted; original in private package"
+    }
+  ],
+  "readme": "Gzip files: decompress to original path before replay. FILES.sha256 refers to original private bytes; redacted log explicitly differs. No compiled classes, duplicate replay outputs, or SDK included."
+}

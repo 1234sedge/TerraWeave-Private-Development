@@ -1,0 +1,17 @@
+{
+  "original_sources": 105,
+  "original_fixtures": 43,
+  "source_lock_sha256": "b3c5746e9daf638477f574adb5dcfb7061bca40cd898fdd0b5400922299b69c3",
+  "original_classes_exact": 456,
+  "H3_parent_classes": 470,
+  "independent_plus_candidate_classes": 4,
+  "runtime_classes": 474,
+  "author_gate_classes_exact": 2,
+  "class_major": 65,
+  "author_gate_sha256": "2f3b79fd7dd6f29edda0eadfe31d4d53c04259b0ba932170cca15933f199f8b5",
+  "output_hashes_exact_all_modes": {
+    "nodes.tsv": "8bee07ef4750c1a0b6b712fa44c02b5bad085e4318a287f0668bf4ff0149d9dd",
+    "paths.tsv": "13229481bfe101a64993bd9195ae994218be99d332c887a866a58a1db460de12",
+    "basins.tsv": "bbaf4a67b1cd8905676ffdc295e9f258e031a37d9e870dc38abc51222cd7d2d6"
+  }
+}

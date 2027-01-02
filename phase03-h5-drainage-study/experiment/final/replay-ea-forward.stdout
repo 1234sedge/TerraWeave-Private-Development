@@ -1,0 +1,41 @@
+CUT seed=6542668978087074185 label=primary9 origin=20860,-9604 size=9 anchor=20864,-9600 bed=0x1.1a0e0af652549p7 E_D8=0x1.1a0e0af652549p7 D4AtE=true pathCells=5 D8RouteTerminal=OPEN_BOUNDARY terminal=20868,-9604 routeLength=5 actualWater=UNKNOWN
+BASIN seed=6542668978087074185 cut=9 label=E-minus-ulp anchor=20864,-9600 level=0x1.1a0e0af652548p7 status=ANCHOR_NOT_BELOW_LEVEL capacity=NA
+BASIN seed=6542668978087074185 cut=9 label=E anchor=20864,-9600 level=0x1.1a0e0af652549p7 status=ANCHOR_NOT_BELOW_LEVEL capacity=NA
+BASIN seed=6542668978087074185 cut=9 label=E-plus-ulp anchor=20864,-9600 level=0x1.1a0e0af65254ap7 status=OPEN_SURFACE_BOUNDARY capacity=NA
+CUT seed=6542668978087074185 label=primary17 origin=20856,-9608 size=17 anchor=20864,-9600 bed=0x1.1a0e0af652549p7 E_D8=0x1.1a0e0af652549p7 D4AtE=true pathCells=9 D8RouteTerminal=OPEN_BOUNDARY terminal=20872,-9608 routeLength=9 actualWater=UNKNOWN
+BASIN seed=6542668978087074185 cut=17 label=E-minus-ulp anchor=20864,-9600 level=0x1.1a0e0af652548p7 status=ANCHOR_NOT_BELOW_LEVEL capacity=NA
+BASIN seed=6542668978087074185 cut=17 label=E anchor=20864,-9600 level=0x1.1a0e0af652549p7 status=ANCHOR_NOT_BELOW_LEVEL capacity=NA
+BASIN seed=6542668978087074185 cut=17 label=E-plus-ulp anchor=20864,-9600 level=0x1.1a0e0af65254ap7 status=OPEN_SURFACE_BOUNDARY capacity=NA
+CUT seed=6542668978087074185 label=primary25 origin=20852,-9612 size=25 anchor=20864,-9600 bed=0x1.1a0e0af652549p7 E_D8=0x1.1a0e0af652549p7 D4AtE=true pathCells=13 D8RouteTerminal=OPEN_BOUNDARY terminal=20876,-9612 routeLength=13 actualWater=UNKNOWN
+BASIN seed=6542668978087074185 cut=25 label=E-minus-ulp anchor=20864,-9600 level=0x1.1a0e0af652548p7 status=ANCHOR_NOT_BELOW_LEVEL capacity=NA
+BASIN seed=6542668978087074185 cut=25 label=E anchor=20864,-9600 level=0x1.1a0e0af652549p7 status=ANCHOR_NOT_BELOW_LEVEL capacity=NA
+BASIN seed=6542668978087074185 cut=25 label=E-plus-ulp anchor=20864,-9600 level=0x1.1a0e0af65254ap7 status=OPEN_SURFACE_BOUNDARY capacity=NA
+OVERLAP seed=6542668978087074185 small=9 large=17 count=81 rise=0 maxRise=0x0.0p0 routeReceiverChanged=32 strictInteriorStable=49
+OVERLAP seed=6542668978087074185 small=17 large=25 count=289 rise=0 maxRise=0x0.0p0 routeReceiverChanged=64 strictInteriorStable=225
+OVERLAP seed=6542668978087074185 small=9 large=25 count=81 rise=0 maxRise=0x0.0p0 routeReceiverChanged=32 strictInteriorStable=49
+CUT seed=42 label=primary9 origin=-9301,-6118 size=9 anchor=-9297,-6114 bed=0x1.0535f9b3c6011p7 E_D8=0x1.081507d92a535p7 D4AtE=true pathCells=5 D8RouteTerminal=LOCAL_NO_DESCENT terminal=-9297,-6114 routeLength=1 actualWater=UNKNOWN
+BASIN seed=42 cut=9 label=E-minus-ulp anchor=-9297,-6114 level=0x1.081507d92a534p7 status=CONDITIONAL_COMPONENT_CAPACITY capacity=6.707199547738241562910843640565872192382812500
+BASIN seed=42 cut=9 label=E anchor=-9297,-6114 level=0x1.081507d92a535p7 status=OPEN_SURFACE_BOUNDARY capacity=NA
+BASIN seed=42 cut=9 label=E-plus-ulp anchor=-9297,-6114 level=0x1.081507d92a536p7 status=OPEN_SURFACE_BOUNDARY capacity=NA
+BASIN seed=42 cut=9 label=fixed-H3-ceiling anchor=-9297,-6114 level=0x1.0a377f1afed75p7 status=OPEN_SURFACE_BOUNDARY capacity=NA
+BASIN seed=42 cut=9 label=fixed-H3-ceiling anchor=-9297,-6114 level=0x1.1009897a606p7 status=OPEN_SURFACE_BOUNDARY capacity=NA
+CUT seed=42 label=primary17 origin=-9305,-6122 size=17 anchor=-9297,-6114 bed=0x1.0535f9b3c6011p7 E_D8=0x1.146115670dbd2p7 D4AtE=true pathCells=9 D8RouteTerminal=LOCAL_NO_DESCENT terminal=-9297,-6114 routeLength=1 actualWater=UNKNOWN
+BASIN seed=42 cut=17 label=E-minus-ulp anchor=-9297,-6114 level=0x1.146115670dbd1p7 status=SECOND_SINK_OR_NESTED capacity=NA
+BASIN seed=42 cut=17 label=E anchor=-9297,-6114 level=0x1.146115670dbd2p7 status=OPEN_SURFACE_BOUNDARY capacity=NA
+BASIN seed=42 cut=17 label=E-plus-ulp anchor=-9297,-6114 level=0x1.146115670dbd3p7 status=OPEN_SURFACE_BOUNDARY capacity=NA
+BASIN seed=42 cut=17 label=fixed-H3-ceiling anchor=-9297,-6114 level=0x1.0a377f1afed75p7 status=CONDITIONAL_COMPONENT_CAPACITY capacity=20.433717076475431895232759416103363037109375000
+BASIN seed=42 cut=17 label=fixed-H3-ceiling anchor=-9297,-6114 level=0x1.1009897a606p7 status=SECOND_SINK_OR_NESTED capacity=NA
+CUT seed=42 label=primary25 origin=-9308,-6128 size=25 anchor=-9297,-6114 bed=0x1.0535f9b3c6011p7 E_D8=0x1.1881b2a55593ep7 D4AtE=false pathCells=28 D8RouteTerminal=LOCAL_NO_DESCENT terminal=-9297,-6114 routeLength=1 actualWater=UNKNOWN
+BASIN seed=42 cut=25 label=E-minus-ulp anchor=-9297,-6114 level=0x1.1881b2a55593dp7 status=SECOND_SINK_OR_NESTED capacity=NA
+BASIN seed=42 cut=25 label=E anchor=-9297,-6114 level=0x1.1881b2a55593ep7 status=CORNER_OR_LEVEL_MERGE capacity=NA
+BASIN seed=42 cut=25 label=E-plus-ulp anchor=-9297,-6114 level=0x1.1881b2a55593fp7 status=CORNER_OR_LEVEL_MERGE capacity=NA
+BASIN seed=42 cut=25 label=fixed-H3-ceiling anchor=-9297,-6114 level=0x1.0a377f1afed75p7 status=CONDITIONAL_COMPONENT_CAPACITY capacity=20.433717076475431895232759416103363037109375000
+BASIN seed=42 cut=25 label=fixed-H3-ceiling anchor=-9297,-6114 level=0x1.1009897a606p7 status=SECOND_SINK_OR_NESTED capacity=NA
+BASIN seed=42 cut=25 label=old-H3-observation anchor=-9296,-6116 level=0x1.0a377f1afed75p7 status=CONDITIONAL_COMPONENT_CAPACITY capacity=20.433717076475431895232759416103363037109375000
+BASIN seed=42 cut=25 label=old-H3-observation anchor=-9296,-6116 level=0x1.1009897a606p7 status=SECOND_SINK_OR_NESTED capacity=NA
+OVERLAP seed=42 small=9 large=17 count=81 rise=58 maxRise=0x1.8981b1bc6d3ap2 routeReceiverChanged=32 strictInteriorStable=49
+OVERLAP seed=42 small=17 large=25 count=289 rise=120 maxRise=0x1.08274f91f5bp1 routeReceiverChanged=64 strictInteriorStable=225
+OVERLAP seed=42 small=9 large=25 count=81 rise=70 maxRise=0x1.06caacc2b409p3 routeReceiverChanged=32 strictInteriorStable=49
+CUT seed=42 label=legacy11 origin=-9302,-6119 size=11 anchor=-9297,-6114 bed=0x1.0535f9b3c6011p7 E_D8=0x1.091a81a9e25c1p7 D4AtE=true pathCells=6 D8RouteTerminal=LOCAL_NO_DESCENT terminal=-9297,-6114 routeLength=1 actualWater=UNKNOWN
+OVERLAP seed=42 small=11 large=25 count=121 rise=86 maxRise=0x1.ece61f6e66fap2 routeReceiverChanged=40 strictInteriorStable=81
+PASS H5 actualUniqueColumns=1250 primaryCuts=6 legacy11Subset=1 checks=8692 invalid=20 FINITE_GEOMETRY_ONLY HOLD_NO_ACTUAL_WATER
