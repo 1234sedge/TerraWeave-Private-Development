@@ -1,0 +1,5 @@
+{
+  "geometry_sha256": "659da022ae821093298a57250f0f552f9503cb98be52a7e5d547c68df86750e6",
+  "independent_assumed_budget_oracle_sha256": "59b015d2abe8fe9b7affde490b1915aaff90f132a2982d8ffe566a550553e8be",
+  "scope": "true old H0/D8 geometry; explicit P4/L1 volume-quanta test; no actual water/precipitation/transport or waterhead"
+}

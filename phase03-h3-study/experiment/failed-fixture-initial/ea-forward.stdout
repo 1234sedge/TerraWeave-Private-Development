@@ -1,0 +1,2 @@
+GEOMETRY gold_open columns=81 downhill=49 diagonalD8=49 open=32 localMin=0 actualWater=UNKNOWN
+UNIFORM gold_open/uniform supply=324 loss=81 held=243 open=243 localPending=0 unresolved=0 pathNodesMax=8 throughputMax=24

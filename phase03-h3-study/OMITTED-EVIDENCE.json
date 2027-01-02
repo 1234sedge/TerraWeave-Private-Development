@@ -1,0 +1,110 @@
+[
+  {
+    "path": "phase03-h3-study/independent/drainage-output/controlled-topology.tsv",
+    "bytes": 11128,
+    "sha256": "e3faca77a85a06adde72775531c28cebc08ec6e55da1f743943a03ea7877b0aa",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/independent/drainage-output/resource-observations.tsv",
+    "bytes": 463,
+    "sha256": "6fd3fef8c73f98fc6608397c58c18823fec9ef3fb276dac2149bd43881e4df17",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/independent/drainage-output/actual-summary.tsv",
+    "bytes": 1101,
+    "sha256": "c0b662ee67de219338cfed0cc883fe60b72bb20e78ec4bedb1b1ef750aa0beec",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/independent/drainage-output/actual-topology.tsv",
+    "bytes": 7878601,
+    "sha256": "210585499504a9ba4fa8f5862d880153c8ceedea0a2f4acab2dad2dbec7754ee",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/independent/basin-output/controlled-geometry.tsv",
+    "bytes": 9374,
+    "sha256": "f73b89f901c8a0213ce7d3d01abe539e832ef0075c68db3d4f2c75197b85ac4a",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/independent/basin-output/actual-fine-h0.tsv",
+    "bytes": 185693,
+    "sha256": "0a6e7a94c51c1a9910f5e0749d16321cae760349b30f4a7ce24be63461bc77d4",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/independent/basin-output/actual-conditional-geometry.tsv",
+    "bytes": 2340,
+    "sha256": "9a3f1809b57679b01560b9f84f06869b82f046da0a901221ed372342bb98a353",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/independent/basin-output/resource-observations.tsv",
+    "bytes": 149,
+    "sha256": "18955e4ea231c7505adeb12ef8e3272e54c32cac5e289c279eecce2bad1a2122",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/independent/basin-output/assumed-volume-trials.tsv",
+    "bytes": 16301,
+    "sha256": "db3278ebad765e8a60b1df3b883196e9f492fb71790f63044c408c9c307dad0e",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/experiment/legacy/drainage/controlled-topology.tsv",
+    "bytes": 11128,
+    "sha256": "e3faca77a85a06adde72775531c28cebc08ec6e55da1f743943a03ea7877b0aa",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/experiment/legacy/drainage/resource-observations.tsv",
+    "bytes": 463,
+    "sha256": "32c3faca3710427d6bc77d2ff08a34656263eb42bc8e00d60f60b9660d176c23",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/experiment/legacy/drainage/actual-summary.tsv",
+    "bytes": 1101,
+    "sha256": "c0b662ee67de219338cfed0cc883fe60b72bb20e78ec4bedb1b1ef750aa0beec",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/experiment/legacy/drainage/actual-topology.tsv",
+    "bytes": 7878601,
+    "sha256": "210585499504a9ba4fa8f5862d880153c8ceedea0a2f4acab2dad2dbec7754ee",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/experiment/legacy/basin/controlled-geometry.tsv",
+    "bytes": 9374,
+    "sha256": "f73b89f901c8a0213ce7d3d01abe539e832ef0075c68db3d4f2c75197b85ac4a",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/experiment/legacy/basin/actual-fine-h0.tsv",
+    "bytes": 185693,
+    "sha256": "0a6e7a94c51c1a9910f5e0749d16321cae760349b30f4a7ce24be63461bc77d4",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/experiment/legacy/basin/actual-conditional-geometry.tsv",
+    "bytes": 2340,
+    "sha256": "9a3f1809b57679b01560b9f84f06869b82f046da0a901221ed372342bb98a353",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/experiment/legacy/basin/resource-observations.tsv",
+    "bytes": 149,
+    "sha256": "b4a53c7a762252986d3ac31bd34f976d9c92acb3bba2a304ba8736315cb1cd40",
+    "reason": "reproduced old output; no duplicate large data"
+  },
+  {
+    "path": "phase03-h3-study/experiment/legacy/basin/assumed-volume-trials.tsv",
+    "bytes": 16301,
+    "sha256": "db3278ebad765e8a60b1df3b883196e9f492fb71790f63044c408c9c307dad0e",
+    "reason": "reproduced old output; no duplicate large data"
+  }
+]

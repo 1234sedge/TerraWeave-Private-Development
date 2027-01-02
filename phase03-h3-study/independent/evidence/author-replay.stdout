@@ -1,0 +1,6 @@
+GEOMETRY gold_open columns=81 downhill=49 diagonalD8=49 open=32 localMin=0 actualWater=UNKNOWN
+UNIFORM gold_open/uniform supply=324 loss=81 held=243 open=243 localPending=0 unresolved=0 pathNodesMax=8 throughputMax=24
+GEOMETRY seed42_basin columns=625 downhill=528 diagonalD8=275 open=96 localMin=1 actualWater=UNKNOWN
+UNIFORM seed42_basin/uniform supply=2500 loss=625 held=1875 open=1278 localPending=597 unresolved=0 pathNodesMax=14 throughputMax=597
+CAPACITY seed42 conditionalWorld3=20.433717076475431895232759416103363037109375000 nested=SECOND_SINK_OR_NESTED noHead
+H3_ASSUMED_D8_PASS columns=706 scenarios=10 checks=38150 rejected=40 unknown=6 overflow=4; QUANTA_1_256_WORLD3_NO_ACTUAL_WATER_NO_OUTFLOW_NO_HEAD

@@ -1,0 +1,26 @@
+{
+  "private_package_sha256": "d0b6108505b22c4ead2fbc7191a5791a5daafb9d5ecf476a51ffc5733bd1bfb9",
+  "files": [
+    {
+      "path": "phase03-h3-study/independent/evidence/initial-ea-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56",
+      "binary": false
+    },
+    {
+      "path": "phase03-h3-study/independent/evidence/initial-ea-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "binary": false
+    },
+    {
+      "path": "phase03-h3-study/independent/evidence/initial-ea-forward.stdout",
+      "bytes": 797,
+      "sha256": "e4c86566cf921ca40a780e6d470769b3486365a0e4147dd4b86f74963afaa344",
+      "git_blob": "837f296ba2c50c3d3126af98774bfd30b84366ce",
+      "binary": false
+    }
+  ]
+}

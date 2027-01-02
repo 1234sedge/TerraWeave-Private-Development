@@ -1,0 +1,11 @@
+CONTROLLED_TOPOLOGY_PASS cases=22 negatives=21; no actual water or bed changes
+ACTUAL_TOPOLOGY s1b1-gold-center64-p1 n=4096 openPerimeter=252 strict=3844 noDescent=0 tied=0 plateausRanked=0 sameInteger=3277 lowerInteger=567 noIntegerDescent=3270 conditionalRaised=0 maxRise=0x0.0p0 declaredOutlets=0 trueOutlets=0 water=UNKNOWN
+ACTUAL_TOPOLOGY s1b1-42-crossing64-p1 n=4096 openPerimeter=252 strict=3844 noDescent=0 tied=0 plateausRanked=0 sameInteger=1 lowerInteger=3843 noIntegerDescent=0 conditionalRaised=0 maxRise=0x0.0p0 declaredOutlets=0 trueOutlets=0 water=UNKNOWN
+ACTUAL_TOPOLOGY s1a-lowland-32-v5 n=1024 openPerimeter=124 strict=900 noDescent=0 tied=0 plateausRanked=0 sameInteger=858 lowerInteger=42 noIntegerDescent=855 conditionalRaised=0 maxRise=0x0.0p0 declaredOutlets=0 trueOutlets=0 water=UNKNOWN
+ACTUAL_TOPOLOGY s1a-independent-32-v5 n=1024 openPerimeter=124 strict=900 noDescent=0 tied=0 plateausRanked=0 sameInteger=863 lowerInteger=37 noIntegerDescent=863 conditionalRaised=0 maxRise=0x0.0p0 declaredOutlets=0 trueOutlets=0 water=UNKNOWN
+ACTUAL_TOPOLOGY 42-volcano n=4225 openPerimeter=256 strict=3962 noDescent=7 tied=0 plateausRanked=0 sameInteger=98 lowerInteger=3864 noIntegerDescent=94 conditionalRaised=51 maxRise=0x1.748297d8622ap2 declaredOutlets=0 trueOutlets=0 water=UNKNOWN
+ACTUAL_TOPOLOGY gold-mountain n=4225 openPerimeter=256 strict=3969 noDescent=0 tied=0 plateausRanked=0 sameInteger=246 lowerInteger=3723 noIntegerDescent=201 conditionalRaised=0 maxRise=0x0.0p0 declaredOutlets=0 trueOutlets=0 water=UNKNOWN
+S2A_DRAINAGE_PASS actual=18690 windows=6 checks=700439 rejected=21 declaredOutlets=0 trueOutlets=0 actualWater=UNKNOWN; geometry-only; no modified bed
+EVIDENCE controlled-topology.tsv e3faca77a85a06adde72775531c28cebc08ec6e55da1f743943a03ea7877b0aa
+EVIDENCE actual-topology.tsv 210585499504a9ba4fa8f5862d880153c8ceedea0a2f4acab2dad2dbec7754ee
+EVIDENCE actual-summary.tsv c0b662ee67de219338cfed0cc883fe60b72bb20e78ec4bedb1b1ef750aa0beec

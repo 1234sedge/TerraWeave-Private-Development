@@ -1,0 +1,224 @@
+{
+  "basin11 uniform": {
+    "total_supply": 484,
+    "total_loss": 121,
+    "total_net": 363,
+    "term_open": 120,
+    "term_local": 243,
+    "term_other": 0,
+    "positive_term": 41,
+    "max_throughput": 243,
+    "max_path": 8,
+    "routes": {
+      "OPEN_BOUNDARY": 40,
+      "DOWNHILL": 80,
+      "LOCAL_NO_DESCENT": 1
+    },
+    "merge_nodes": 21,
+    "max_in_degree": 4,
+    "diagonal_edges": 28,
+    "precip_index_range": [
+      0.7671343002574257,
+      0.7693437603734778
+    ]
+  },
+  "basin11 heterogeneous": {
+    "total_supply": 605,
+    "total_loss": 103,
+    "total_net": 502,
+    "term_open": 172,
+    "term_local": 330,
+    "term_other": 0,
+    "positive_term": 28,
+    "max_throughput": 330,
+    "max_path": 8
+  },
+  "basin11 one_source": {
+    "total_supply": 256,
+    "total_loss": 0,
+    "total_net": 256,
+    "term_open": 0,
+    "term_local": 256,
+    "term_other": 0,
+    "positive_term": 1,
+    "max_throughput": 256,
+    "max_path": 8
+  },
+  "basin11 zero": {
+    "total_supply": 0,
+    "total_loss": 0,
+    "total_net": 0,
+    "term_open": 0,
+    "term_local": 0,
+    "term_other": 0,
+    "positive_term": 0,
+    "max_throughput": 0,
+    "max_path": 8
+  },
+  "basin25 uniform": {
+    "total_supply": 2500,
+    "total_loss": 625,
+    "total_net": 1875,
+    "term_open": 1278,
+    "term_local": 597,
+    "term_other": 0,
+    "positive_term": 97,
+    "max_throughput": 597,
+    "max_path": 14,
+    "routes": {
+      "OPEN_BOUNDARY": 96,
+      "DOWNHILL": 528,
+      "LOCAL_NO_DESCENT": 1
+    },
+    "merge_nodes": 55,
+    "max_in_degree": 4,
+    "diagonal_edges": 275,
+    "precip_index_range": [
+      0.7651138444254332,
+      0.7704344216794006
+    ]
+  },
+  "basin25 heterogeneous": {
+    "total_supply": 3116,
+    "total_loss": 529,
+    "total_net": 2587,
+    "term_open": 1759,
+    "term_local": 828,
+    "term_other": 0,
+    "positive_term": 94,
+    "max_throughput": 828,
+    "max_path": 14
+  },
+  "basin25 one_source": {
+    "total_supply": 256,
+    "total_loss": 0,
+    "total_net": 256,
+    "term_open": 0,
+    "term_local": 256,
+    "term_other": 0,
+    "positive_term": 1,
+    "max_throughput": 256,
+    "max_path": 14
+  },
+  "basin25 zero": {
+    "total_supply": 0,
+    "total_loss": 0,
+    "total_net": 0,
+    "term_open": 0,
+    "term_local": 0,
+    "term_other": 0,
+    "positive_term": 0,
+    "max_throughput": 0,
+    "max_path": 14
+  },
+  "gold7 uniform": {
+    "total_supply": 196,
+    "total_loss": 49,
+    "total_net": 147,
+    "term_open": 147,
+    "term_local": 0,
+    "term_other": 0,
+    "positive_term": 24,
+    "max_throughput": 18,
+    "max_path": 6,
+    "routes": {
+      "OPEN_BOUNDARY": 24,
+      "DOWNHILL": 25
+    },
+    "merge_nodes": 0,
+    "max_in_degree": 1,
+    "diagonal_edges": 0,
+    "precip_index_range": [
+      0.08824140277700865,
+      0.08883252824983964
+    ]
+  },
+  "gold7 heterogeneous": {
+    "total_supply": 230,
+    "total_loss": 41,
+    "total_net": 189,
+    "term_open": 189,
+    "term_local": 0,
+    "term_other": 0,
+    "positive_term": 19,
+    "max_throughput": 34,
+    "max_path": 6
+  },
+  "gold7 one_source": {
+    "total_supply": 256,
+    "total_loss": 0,
+    "total_net": 256,
+    "term_open": 256,
+    "term_local": 0,
+    "term_other": 0,
+    "positive_term": 1,
+    "max_throughput": 256,
+    "max_path": 6
+  },
+  "gold7 zero": {
+    "total_supply": 0,
+    "total_loss": 0,
+    "total_net": 0,
+    "term_open": 0,
+    "term_local": 0,
+    "term_other": 0,
+    "positive_term": 0,
+    "max_throughput": 0,
+    "max_path": 6
+  },
+  "gold9 uniform": {
+    "total_supply": 324,
+    "total_loss": 81,
+    "total_net": 243,
+    "term_open": 243,
+    "term_local": 0,
+    "term_other": 0,
+    "positive_term": 32,
+    "max_throughput": 24,
+    "max_path": 8,
+    "routes": {
+      "OPEN_BOUNDARY": 32,
+      "DOWNHILL": 49
+    },
+    "merge_nodes": 0,
+    "max_in_degree": 1,
+    "diagonal_edges": 49,
+    "precip_index_range": [
+      0.5014895841018848,
+      0.505041736090164
+    ]
+  },
+  "gold9 heterogeneous": {
+    "total_supply": 391,
+    "total_loss": 69,
+    "total_net": 322,
+    "term_open": 322,
+    "term_local": 0,
+    "term_other": 0,
+    "positive_term": 29,
+    "max_throughput": 39,
+    "max_path": 8
+  },
+  "gold9 one_source": {
+    "total_supply": 256,
+    "total_loss": 0,
+    "total_net": 256,
+    "term_open": 256,
+    "term_local": 0,
+    "term_other": 0,
+    "positive_term": 1,
+    "max_throughput": 256,
+    "max_path": 8
+  },
+  "gold9 zero": {
+    "total_supply": 0,
+    "total_loss": 0,
+    "total_net": 0,
+    "term_open": 0,
+    "term_local": 0,
+    "term_other": 0,
+    "positive_term": 0,
+    "max_throughput": 0,
+    "max_path": 8
+  }
+}

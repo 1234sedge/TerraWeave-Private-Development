@@ -1,0 +1,5 @@
+Exception in thread "main" java.lang.AssertionError: fixed actual Gold terminal oracle
+	at tw.experiment.H3RunoffActualGate.ck(H3RunoffActualGate.java:25)
+	at tw.experiment.H3RunoffActualGate.verify(H3RunoffActualGate.java:119)
+	at tw.experiment.H3RunoffActualGate.run(H3RunoffActualGate.java:183)
+	at tw.experiment.H3RunoffActualGate.main(H3RunoffActualGate.java:226)
