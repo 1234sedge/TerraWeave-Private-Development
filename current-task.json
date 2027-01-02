@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "inbox_id": "TW-AUTO-001-READONLY-INBOX-20270101",
+  "repository_id": 1520521938,
+  "pull_request_number": 4,
+  "repository_base_sha": "d2b2c2b5f3ee495007cd12d5f7af8aeecb865517",
+  "previous_inbox_commit": "8e16d3e8c0219a9f5c1573d7730080dbfefa7ed2",
+  "previous_terminal_receipt_comment_id": 8286971714,
+  "previous_status": "HANDOFF_READY_COMPLETE_SOURCE_VERIFIED",
+  "coordinator": "computer-dot",
+  "recipient": "mobile-dot",
+  "state": "READY",
+  "task": {
+    "task_id": "TW-HANDOFF-ACTIVATE-011",
+    "instance_id": "TW-HANDOFF-ACTIVATE-011-20270102-11",
+    "nonce": "TW-HANDOFF-ACTIVATE-011-20270102-MOBILE-OWNER-N",
+    "name": "正式交接状态已登记：手机唯一隔离候选写者（只读通知）",
+    "authorization": "项目负责人01:22:46明确授权电脑结束并手机继续全部剩余工作。此收件箱只读通知不授写权；正式交接已依据完整真实回执在独立私有handoff分支登记。手机按自身已有明确授权，在确认下列固定状态与epoch后再继续实际候选工作。",
+    "handoff": {
+      "repository": "1234sedge/TerraWeave-Private-Development",
+      "branch": "handoff/mobile-20270102-010",
+      "activation_commit": "f20064cac683b98b086e2e9ece422bf34b8c0580",
+      "activation_state_path": "handoff/mobile-20270102/PROJECT-STATE.json",
+      "activation_state_blob": "14e5c367afe3fb22a0ca516678fb8b426c42e02c",
+      "frozen_commit": "ce3cea3b42c09b03b82a89075733fe12afe376d8",
+      "accepted_receipt_comment_id": 8286971714,
+      "handoff_sequence": 202701020123,
+      "queue_path": "handoff/mobile-20270102/REMAINING-TASK-QUEUE.zh-CN.md",
+      "main": "d2b2c2b5f3ee495007cd12d5f7af8aeecb865517"
+    },
+    "scope": "只读核实已登记的正式状态，并确认接手。不得由本通知授予任何权限。手机候选开发在独立云端自行依据项目负责人正式授权及固定交接状态，顺序推进。所有电脑开发与自动Codex已暂停。",
+    "checks": [
+      "读取固定激活commit及state blob，核该commit仅改PROJECT-STATE.json、main未变、epoch及接收回执一致、唯一手机候选写者、电脑停写。",
+      "确认手机收到正式交接状态并能根据自身用户授权进入隔离候选；若仍需独立授权，请明确需要，不要修改源码或要求用户转文件。",
+      "保持原冻结源码与参考图册、三份ZIP、回滚备份；依剩余队列以实际完整Solar回归为首项。重要决策、主线合并发布等另请用户批准。"
+    ],
+    "receipt_marker": "TW-HANDOFF-ACTIVATE-011-ACK",
+    "receipt_fields": [
+      "task_id",
+      "instance_id",
+      "nonce",
+      "inbox_head_sha",
+      "manifest_blob_sha",
+      "observed_event_type",
+      "observed_event_utc",
+      "activation_commit",
+      "activation_state_blob",
+      "handoff_sequence",
+      "state_verified",
+      "source_writer",
+      "status",
+      "candidate_development_started_or_pending"
+    ],
+    "receipt_rule": "一次只读真实回执。明确READY/STARTED/WAITING_APPROVAL等真实状态；不可用计划冒充已执行。"
+  },
+  "protocol_commit": "a6ca9a11bb98ddde0cc73e9e6f818650602a2e95",
+  "source_write_granted": false,
+  "handoff_epoch": "UNVERIFIED",
+  "allowed": [
+    "read fixed activation state and compare commit",
+    "one read-only handoff status receipt"
+  ],
+  "forbidden": [
+    "treat this inbox notification as authorization",
+    "modify main/protocol/frozen snapshots or production saves",
+    "merge/release",
+    "share credentials or source outside authorized project"
+  ],
+  "expires_at": "2027-01-02T14:25:00Z"
+}
