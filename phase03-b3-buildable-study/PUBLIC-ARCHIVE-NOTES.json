@@ -1,0 +1,3 @@
+{
+  "readme": "Run python3 phase03-b3-buildable-study/RESTORE-PUBLIC-ARCHIVE.py from repo root; it reassembles and verifies gzip parts and original data. Existing different paths are rejected. FILES.sha256 checks original bytes. No compiled classes/SDK/duplicate replay output. Private complete buildable zip contains original 105/43 base payload and B3, not unrelated historical evidence; prior revisions remain individually fixed."
+}

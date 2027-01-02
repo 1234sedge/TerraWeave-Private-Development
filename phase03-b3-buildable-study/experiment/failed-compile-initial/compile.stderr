@@ -1,0 +1,4 @@
+phase03-b3-buildable-study/experiment/src/tw/experiment/B3BuildableActualGate.java:157: error: unreported exception Exception; must be caught or declared to be thrown
+        verifyFixture(w,scope,fixtures);
+                     ^
+1 error

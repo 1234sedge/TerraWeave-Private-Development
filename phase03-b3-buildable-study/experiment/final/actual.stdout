@@ -1,0 +1,13 @@
+OLD_SOURCE_MATCH seed=6542668978087074185 cells=1024 exact native source mode+height
+DOMAIN seed=6542668978087074185 origin=20416,9152 columns=16384 contKnown=16384 wholeKnown=16384 H0range=0x1.08b9e7b33f34fp6..0x1.12360cd9902fcp6 aboveReference=16384 atReference=0 belowReference=0 actualWater=UNKNOWN
+SQUARE seed=6542668978087074185 size=16 limit=1 totalAnchors=12769 contPass=12769 contUnknown=0 contUnion=16384 contLargest=16384 wholePass=12769 wholeUnknown=0 wholeUnion=16384 wholeLargest=16384 both=12769 contOnly=0 wholeOnly=0
+SQUARE seed=6542668978087074185 size=32 limit=2 totalAnchors=9409 contPass=9409 contUnknown=0 contUnion=16384 contLargest=16384 wholePass=9409 wholeUnknown=0 wholeUnion=16384 wholeLargest=16384 both=9409 contOnly=0 wholeOnly=0
+SQUARE seed=6542668978087074185 size=64 limit=4 totalAnchors=4225 contPass=4225 contUnknown=0 contUnion=16384 contLargest=16384 wholePass=4225 wholeUnknown=0 wholeUnion=16384 wholeLargest=16384 both=4225 contOnly=0 wholeOnly=0
+SQUARE seed=6542668978087074185 size=128 limit=7 totalAnchors=1 contPass=1 contUnknown=0 contUnion=16384 contLargest=16384 wholePass=1 wholeUnknown=0 wholeUnion=16384 wholeLargest=16384 both=1 contOnly=0 wholeOnly=0
+OLD_SOURCE_MATCH seed=42 cells=4096 exact native source mode+height
+DOMAIN seed=42 origin=-9328,-6240 columns=16384 contKnown=16384 wholeKnown=16384 H0range=-0x1.992a216d98fc2p5..0x1.235523e4f11c5p7 aboveReference=6112 atReference=0 belowReference=10272 actualWater=UNKNOWN
+SQUARE seed=42 size=16 limit=1 totalAnchors=12769 contPass=0 contUnknown=0 contUnion=0 contLargest=0 wholePass=0 wholeUnknown=0 wholeUnion=0 wholeLargest=0 both=0 contOnly=0 wholeOnly=0
+SQUARE seed=42 size=32 limit=2 totalAnchors=9409 contPass=0 contUnknown=0 contUnion=0 contLargest=0 wholePass=0 wholeUnknown=0 wholeUnion=0 wholeLargest=0 both=0 contOnly=0 wholeOnly=0
+SQUARE seed=42 size=64 limit=4 totalAnchors=4225 contPass=0 contUnknown=0 contUnion=0 contLargest=0 wholePass=0 wholeUnknown=0 wholeUnion=0 wholeLargest=0 both=0 contOnly=0 wholeOnly=0
+SQUARE seed=42 size=128 limit=7 totalAnchors=1 contPass=0 contUnknown=0 contUnion=0 contLargest=0 wholePass=0 wholeUnknown=0 wholeUnion=0 wholeLargest=0 both=0 contOnly=0 wholeOnly=0
+PASS B3 actualUniqueColumns=32768 referenceOnly checks=494242 invalid=5 GEOMETRY_ONLY WATER_MATERIAL_UNKNOWN

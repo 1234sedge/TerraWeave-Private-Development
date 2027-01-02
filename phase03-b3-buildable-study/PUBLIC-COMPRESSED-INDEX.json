@@ -1,0 +1,80 @@
+[
+  {
+    "path": "phase03-b3-buildable-study/experiment/actual-full-classpath.sha256",
+    "sha256": "8a6376df866668292a845df60424b5053486de17ffd71d19cd14a95a98bff8bb",
+    "bytes": 52830,
+    "parts": [
+      {
+        "path": "phase03-b3-buildable-study/experiment/actual-full-classpath.sha256.gz",
+        "sha256": "13d621cb5ae011f5d14eea46e5a7c16749d3bc47ff1c2e30ffcb9af804b9b70c",
+        "bytes": 24050
+      }
+    ]
+  },
+  {
+    "path": "phase03-b3-buildable-study/experiment/final/actual/actual-H0.tsv",
+    "sha256": "bcc83d84fd2b7b802979b96364ff6cda09e34d0edabe8f2a16e4614700312c9c",
+    "bytes": 8766240,
+    "parts": [
+      {
+        "path": "phase03-b3-buildable-study/experiment/final/actual/actual-H0.tsv.gz.part00",
+        "sha256": "c872ba33d2d28bc779cc288848672d63f456e89e5d641090aa87e3fce6b2cdfa",
+        "bytes": 220000
+      },
+      {
+        "path": "phase03-b3-buildable-study/experiment/final/actual/actual-H0.tsv.gz.part01",
+        "sha256": "976b845a3f9d381cd930c8018f162a79a5cbe3606231359f3df98814f627aa5b",
+        "bytes": 220000
+      },
+      {
+        "path": "phase03-b3-buildable-study/experiment/final/actual/actual-H0.tsv.gz.part02",
+        "sha256": "5789121b3b1e11ecb925dcee5bf947a7a5fea7cdcbbb222437ef00fdfd5b783a",
+        "bytes": 101018
+      }
+    ]
+  },
+  {
+    "path": "phase03-b3-buildable-study/experiment/final/actual/all-square-anchors.tsv",
+    "sha256": "b48e7f798377e3ee3397884c66bf23196c18983713437da20b2a8290a8b00b03",
+    "bytes": 4466487,
+    "parts": [
+      {
+        "path": "phase03-b3-buildable-study/experiment/final/actual/all-square-anchors.tsv.gz.part00",
+        "sha256": "53168728bf5204d57a42557b5b0610d280c5d83494223e5241cf313782f1ec47",
+        "bytes": 220000
+      },
+      {
+        "path": "phase03-b3-buildable-study/experiment/final/actual/all-square-anchors.tsv.gz.part01",
+        "sha256": "3b25b753d1664035e25cf7a2265ac48bfad6ab4109cd8772900c0e7676366cba",
+        "bytes": 220000
+      },
+      {
+        "path": "phase03-b3-buildable-study/experiment/final/actual/all-square-anchors.tsv.gz.part02",
+        "sha256": "e818cbb5b8efc30cd05a659606019022d57c4b57ce3892cfa2b8f186ae6b8ce3",
+        "bytes": 220000
+      },
+      {
+        "path": "phase03-b3-buildable-study/experiment/final/actual/all-square-anchors.tsv.gz.part03",
+        "sha256": "791054bb6e5724825278f2eb6e85d3eba3a12f015d53d781b68cf595815120f4",
+        "bytes": 220000
+      },
+      {
+        "path": "phase03-b3-buildable-study/experiment/final/actual/all-square-anchors.tsv.gz.part04",
+        "sha256": "8cec23e29745e720ea9e2acb05ccf369e2ae042d93ff60744126464f88855e68",
+        "bytes": 157315
+      }
+    ]
+  },
+  {
+    "path": "phase03-b3-buildable-study/experiment/final/actual/auxiliary-source-extract.tsv",
+    "sha256": "2b7a610da32a6df812328d7048b54c85f187e8d0505d9b53479004c8a8a35bbe",
+    "bytes": 1371272,
+    "parts": [
+      {
+        "path": "phase03-b3-buildable-study/experiment/final/actual/auxiliary-source-extract.tsv.gz",
+        "sha256": "ea9ee8c0f294df7e55ae46dce1a5f0fc7dc9c444df39bc6b5c78bf59702986ea",
+        "bytes": 99220
+      }
+    ]
+  }
+]
