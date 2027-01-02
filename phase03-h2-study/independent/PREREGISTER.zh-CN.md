@@ -1,0 +1,6 @@
+# H2 独立验证预登记
+固定父：公开电脑H1 commit5e7e7a52ed9a09befdc9917aced881506e857e1c、tree4a42478b85bf16fe2ae159c32a337c42e569f578、唯一父6618dd4fe242617b7a76853925d4ec779fb42d2c。H1 source blob 888ed7e07a8d7cc70bab56f102ec68acbb76d0ed。直接GitHub HTTPS提交与完整tree已实际读取（非截断）；父源锁b3c5746e9daf638477f574adb5dcfb7061bca40cd898fdd0b5400922299b69c3。H1公开Batch/Candidate/Quantity不是权威所有权凭证，可自行实例化；其纯派生视图重复调用不会自动累积，也不能作为新信用来源。
+- 本轮真实数值来自同一冻结真实Gold H0 canonical HIGH(20864,-9600)/LOW(21888,-9600)及其实际OB1→OB2→OB3→OB4；两独立试点绝不互连。只有真实原scope内部接受的回执可借记，拒绝外部公开record和裸数字/重复receipt。原 H1 采用 p1真实Drainage，两个试点3步到OPEN，不能当实出流；开放/未知/歧义/no-solid的真实几何必须拒绝实际流向/水头，任何人工接收只能明确容量、所有者、假设条件，绝非自然water。
+- 若采用有限条件原子分账，必须真实减少混合skin库存并可信增加唯一接收库存。只允许已实际记入OB3新液量/剩余已分配额度，不得借用旧人工水（LOW约999kg/m²）。液体迁出后原混合温度下的参考焓 E=r*cp_liquid*(Ts−273.15)，不应重加原air sensible/潜热。真实借贷两腿、质量/体积/焓、总量、不变空气/地表其他状态；Decimal90直接输入的端点差分，必要时≤1%相对signal with ULP bounds且原绝对门。不可让全量相消掩盖小借记/信用错误。
+- 正/负：两个Gold试点 Q10e6/r=.25及合法OB1变体、零皮肤迁出，部分/全部可用新增、分次转移按账户余额与epoch；过量、相邻错误列/错误世界/seed/profile/revision/scope、缺项/null/NaN/Inf/负、重复输入、 stale snapshot/replay、并发/顺序、真实开边界/未知水源、错误体积/焓来源、tiny/上下限/不可表示拒绝。不能把不接受某类参数的编译时隔离冒充运行时反例。独立四模式实际执行最小冻结候选，旧H1/OB3/4核心及相关源锁精确；不自行加新水文/热力模型。
+- EpochSettlement原prepare是纯候选、匹配旧完整Snapshot，不具备跨进程持久提交。H2若使用内存唯一owner/epoch事务，必须解释同scope一次结算、防重放、冲突原子性，跨scope/进程只能是独立研究counterfactual；若无可信接收权威则实际自然接收HOLD，禁止添加虚构实际水库或自动接管生产。

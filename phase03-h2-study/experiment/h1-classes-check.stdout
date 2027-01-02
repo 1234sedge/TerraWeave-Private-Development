@@ -1,0 +1,13 @@
+./tw/experiment/H1DepositGate.class: OK
+./tw/experiment/H1DepositView$1.class: OK
+./tw/experiment/H1DepositView$Batch.class: OK
+./tw/experiment/H1DepositView$Candidate.class: OK
+./tw/experiment/H1DepositView$GeometryPath.class: OK
+./tw/experiment/H1DepositView$PathEnd.class: OK
+./tw/experiment/H1DepositView$Quantity.class: OK
+./tw/experiment/H1DepositView$Scenario.class: OK
+./tw/experiment/H1DepositView$Scope.class: OK
+./tw/experiment/H1DepositView$Status.class: OK
+./tw/experiment/H1DepositView$Step.class: OK
+./tw/experiment/H1DepositView$Totals.class: OK
+./tw/experiment/H1DepositView.class: OK

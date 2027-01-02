@@ -1,0 +1,841 @@
+{
+  "parent_mobile": "161481d467088ad95c0e06f1ab9c688a2edc476a",
+  "parent_h1": "5e7e7a52ed9a09befdc9917aced881506e857e1c",
+  "status": "PASS_CONDITIONAL_ESCROW_HOLD",
+  "files": [
+    {
+      "path": "phase03-h2-study/START-HERE.zh-CN.md",
+      "bytes": 2659,
+      "sha256": "19c02b90166198c6a16f11e928fc986d6a7ac54e8d2f018c3be5e2a8cb44ab2c",
+      "git_blob": "1d460726a4a3a4a756cb5360361d2e377a530853"
+    },
+    {
+      "path": "phase03-h2-study/design/DESIGN.zh-CN.md",
+      "bytes": 12093,
+      "sha256": "a4f479bd8d4f27ce025bbbc1c502771b9e847293ad35ef465e3d8cf5786d714f",
+      "git_blob": "626ffaacd60f65ddd5457a8e558ef6a7b6d63d65"
+    },
+    {
+      "path": "phase03-h2-study/design/H1StockWitness.java",
+      "bytes": 3008,
+      "sha256": "1128e1b04fa4c1584b61269cbc458349d0e2a1dcaf519d99745e1060eb409560",
+      "git_blob": "50d62a2861770643f9b6617812eb29619e09c5b6"
+    },
+    {
+      "path": "phase03-h2-study/design/h1-stock.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/design/h1-stock.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/design/h1-stock.stdout",
+      "bytes": 1295,
+      "sha256": "9c3a3271c0c9b30aae5d9200c3fa06d981b7123713cce8087516a0612bce1d8b",
+      "git_blob": "2a4811fb183e359776cc7e487b41a9d3749f443d"
+    },
+    {
+      "path": "phase03-h2-study/experiment/IMPLEMENTATION-EVIDENCE.zh-CN.md",
+      "bytes": 8861,
+      "sha256": "bccd46119fe77883a69b61e038dd9954cfadd5c84f14f83e699ac6f112ea37e0",
+      "git_blob": "c457cb6461ed847b25c074b7bba7e3b4ae61d9a5"
+    },
+    {
+      "path": "phase03-h2-study/experiment/REPLAY-H2.sh",
+      "bytes": 4655,
+      "sha256": "189f5ecd782295dc799b7f93993490fb11b3c3e7ce8961f5d115fe48c25341c6",
+      "git_blob": "68fcfd0995692b3ddba7673491b9f87f8574cd02"
+    },
+    {
+      "path": "phase03-h2-study/experiment/classes.sha256",
+      "bytes": 1431,
+      "sha256": "69cade7216a07d9b7e86033906d2f6c3dbe8cd773470a2a7e1e56b19c7d1bbc3",
+      "git_blob": "4cc1b2d9e53e5631058649573cd02b0c89dd919b"
+    },
+    {
+      "path": "phase03-h2-study/experiment/ea-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/ea-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/ea-forward.stdout",
+      "bytes": 722,
+      "sha256": "fba99098fa149c2943c1836b8bbf3c6427189dc98d75426b13163d392bd1c644",
+      "git_blob": "6b4b45d576786592cd5a8593e78877aa47b5d50b"
+    },
+    {
+      "path": "phase03-h2-study/experiment/final-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/final-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/final-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/final-frozen-parent.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/final-frozen-parent.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/final-frozen-parent.stdout",
+      "bytes": 320,
+      "sha256": "6791d2b1ab072ba5203ee8fabc35676b5ee31000ffa0872a15f28f72d863717a",
+      "git_blob": "92a1ce47f5cdcbd85bc347ee7a1153da1a24d5e5"
+    },
+    {
+      "path": "phase03-h2-study/experiment/final-h1-source-check.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/final-h1-source-check.stdout",
+      "bytes": 84,
+      "sha256": "702447f91ada74f63b4e8c55f1d6ccd13f761882229935c8d118dc50d1bbf32a",
+      "git_blob": "dade10ef8b2e73e844a95062f9533209e1b49703"
+    },
+    {
+      "path": "phase03-h2-study/experiment/final-parent-runtime-check.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/final-parent-runtime-check.stdout",
+      "bytes": 22404,
+      "sha256": "e6e9221cc13c9f0a2de21d98ebd6bf9d469e336f7195476ba6c157285affcc9d",
+      "git_blob": "ef09fd18cc434b6f62edd5e6c4e01b5d24fae69a"
+    },
+    {
+      "path": "phase03-h2-study/experiment/frozen-parent.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/frozen-parent.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/frozen-parent.stdout",
+      "bytes": 320,
+      "sha256": "6791d2b1ab072ba5203ee8fabc35676b5ee31000ffa0872a15f28f72d863717a",
+      "git_blob": "92a1ce47f5cdcbd85bc347ee7a1153da1a24d5e5"
+    },
+    {
+      "path": "phase03-h2-study/experiment/gate-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/gate-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/gate-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/h1-classes-check.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/h1-classes-check.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/h1-classes-check.stdout",
+      "bytes": 602,
+      "sha256": "3307b3aec70c1d4b5eae06076942f3dd3e99890ce08432cff6573006438c8fe6",
+      "git_blob": "05cd03c2fd5bab2aa8a62ebe7d1e3da036731095"
+    },
+    {
+      "path": "phase03-h2-study/experiment/h1-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/h1-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/h1-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/h2-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/h2-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/h2-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/OB3.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/OB3.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/OB3.stdout",
+      "bytes": 22380,
+      "sha256": "4d463f7e5d9334438b3cb75aa3d8ff4c83af73d215e38a01a0b2c37a679294cb",
+      "git_blob": "f83d8abc884e9894a77e1568d9dcd6a967c1782e"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/OB4-compare.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/OB4-compare.note",
+      "bytes": 186,
+      "sha256": "93d07e1a0de5b9d98208e993ad9f75cf3eced796c1bc474b3736c2013da9caea",
+      "git_blob": "71e7bde52da7de95142c3775ced175588e8ef3eb"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/OB4.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/OB4.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/OB4.stdout",
+      "bytes": 14922,
+      "sha256": "3e9bb6d3cbf712135f135d989c238cb29bffe60d08869062d70dcbbdfdacd6da",
+      "git_blob": "316db9dd797879453bd7db274106492f6dd0da30"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/h1-da-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/h1-da-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/h1-da-forward.stdout",
+      "bytes": 660,
+      "sha256": "699f277cbd2f71d5a77bbede8610cbe70e363b065a5b74d629c7c93758594384",
+      "git_blob": "c6a446de8df828f014adbd564a3922474d27780d"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/h1-da-reverse.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/h1-da-reverse.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/h1-da-reverse.stdout",
+      "bytes": 660,
+      "sha256": "699f277cbd2f71d5a77bbede8610cbe70e363b065a5b74d629c7c93758594384",
+      "git_blob": "c6a446de8df828f014adbd564a3922474d27780d"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/h1-ea-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/h1-ea-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/h1-ea-forward.stdout",
+      "bytes": 660,
+      "sha256": "699f277cbd2f71d5a77bbede8610cbe70e363b065a5b74d629c7c93758594384",
+      "git_blob": "c6a446de8df828f014adbd564a3922474d27780d"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/h1-ea-reverse.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/h1-ea-reverse.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/legacy/h1-ea-reverse.stdout",
+      "bytes": 660,
+      "sha256": "699f277cbd2f71d5a77bbede8610cbe70e363b065a5b74d629c7c93758594384",
+      "git_blob": "c6a446de8df828f014adbd564a3922474d27780d"
+    },
+    {
+      "path": "phase03-h2-study/experiment/ob1-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/ob1-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/ob1-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/experiment/parent-runtime.sha256",
+      "bytes": 54334,
+      "sha256": "6ebd414ba69d1bab9bd5050893bc960c257aeba556455f2e16de39489f8ef38b",
+      "git_blob": "5fffaf5a28434c4c2b05024068eb85d65a6bbd40"
+    },
+    {
+      "path": "phase03-h2-study/experiment/runtime-check.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/experiment/runtime-check.stdout",
+      "bytes": 70,
+      "sha256": "ce6452a337bcb6ec920f1888bf38250cfda98a488db4013b2c930eb75b387fcb",
+      "git_blob": "ae1582e442cf159d1eeca5d5a6123ba918bc8eb6"
+    },
+    {
+      "path": "phase03-h2-study/experiment/runtime.sha256",
+      "bytes": 55765,
+      "sha256": "bf4c60d59d5890c4709ada52d6d83a4a22df60c880cb092fced93b3c1530c62b",
+      "git_blob": "a0c34cc9c313d3f3dde1c615d647841e1810aafb"
+    },
+    {
+      "path": "phase03-h2-study/experiment/src/tw/experiment/H2SurfaceEscrow.java",
+      "bytes": 16540,
+      "sha256": "1f1f97c4eb599527cfe558dab8251ff4f4e0bf308f54a60a592d75bba47b4b11",
+      "git_blob": "8398e1895e1557364cc1be5abe9bcf2eda2b9ca0"
+    },
+    {
+      "path": "phase03-h2-study/experiment/src/tw/experiment/H2SurfaceEscrowGate.java",
+      "bytes": 19935,
+      "sha256": "361b0975158189d2f0b0359ab5e4f7895252b08567f3112910db5290d20eebe0",
+      "git_blob": "b02dc1b76a5d32c058b1bc4efcdbf90b7e4db37e"
+    },
+    {
+      "path": "phase03-h2-study/independent/FILES.sha256",
+      "bytes": 8370,
+      "sha256": "a3e9aa6d11d2977469e08af884c335780687d46c72672f871f5393bec9235919",
+      "git_blob": "b4a4e93b15278d60ad06e0710cbc83dd99acfc22"
+    },
+    {
+      "path": "phase03-h2-study/independent/PREREGISTER.zh-CN.md",
+      "bytes": 2608,
+      "sha256": "877c24cb151152163bd3a6ab7d2cb8b90aa39ac544a737b7e53836e55a397c6d",
+      "git_blob": "2c629937a1d5076107b43710233046da607b058e"
+    },
+    {
+      "path": "phase03-h2-study/independent/REVIEW.zh-CN.md",
+      "bytes": 6287,
+      "sha256": "70d3a24d6b323c8d842eaae63f493df99801b1e9a4afaafb8d6844c736732e5f",
+      "git_blob": "55cac20ad8ca131bc2d7f4bcb0c728b6f30a098e"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/actual-parent.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/actual-parent.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/actual-parent.tsv",
+      "bytes": 12942,
+      "sha256": "2d8fa5aeb86730b6794c92fe3cf41da0874483b94b4867afff4c91d5e693ce9c",
+      "git_blob": "0522c2f12398995289c2171b3e4058540e748e9a"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/author-replay.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/author-replay.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/author-replay.stdout",
+      "bytes": 722,
+      "sha256": "fba99098fa149c2943c1836b8bbf3c6427189dc98d75426b13163d392bd1c644",
+      "git_blob": "6b4b45d576786592cd5a8593e78877aa47b5d50b"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/candidate-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/candidate-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/candidate-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/class-lock.json",
+      "bytes": 620,
+      "sha256": "fc9dc188fce7e88531520ae369ba6a41d8a7c632765784506ab60bf6c6272c73",
+      "git_blob": "af63fc1653930c2fa4482c7dded65f0cbeaca130"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/da-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/da-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/da-forward.stdout",
+      "bytes": 6323,
+      "sha256": "f6168e5b43faa20d1db2ab3cf22cc30fd1db6f356e1d5143df6c7461acdc2329",
+      "git_blob": "a4df3d3057f85c6cef6e82b6ead1525b309bdac0"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/da-reverse.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/da-reverse.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/da-reverse.stdout",
+      "bytes": 6323,
+      "sha256": "f6168e5b43faa20d1db2ab3cf22cc30fd1db6f356e1d5143df6c7461acdc2329",
+      "git_blob": "a4df3d3057f85c6cef6e82b6ead1525b309bdac0"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/ea-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/ea-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/ea-forward.stdout",
+      "bytes": 6323,
+      "sha256": "f6168e5b43faa20d1db2ab3cf22cc30fd1db6f356e1d5143df6c7461acdc2329",
+      "git_blob": "a4df3d3057f85c6cef6e82b6ead1525b309bdac0"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/ea-reverse.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/ea-reverse.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/ea-reverse.stdout",
+      "bytes": 6323,
+      "sha256": "f6168e5b43faa20d1db2ab3cf22cc30fd1db6f356e1d5143df6c7461acdc2329",
+      "git_blob": "a4df3d3057f85c6cef6e82b6ead1525b309bdac0"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/final-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/final-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/final-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/final-ea-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/final-ea-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/final-ea-forward.stdout",
+      "bytes": 6323,
+      "sha256": "f6168e5b43faa20d1db2ab3cf22cc30fd1db6f356e1d5143df6c7461acdc2329",
+      "git_blob": "a4df3d3057f85c6cef6e82b6ead1525b309bdac0"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/final-lock.json",
+      "bytes": 179,
+      "sha256": "69b801f76d86355e84717a90a8515aa0467b5e5dcf4518536bd9901bb62eea43",
+      "git_blob": "ff08d228871bdcedd53cd191d22bfd8ec959cbda"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/h1-archive-lock.json",
+      "bytes": 332,
+      "sha256": "df521706cf914eba0ed5994be0471835190d3a4b7dbbe774c2a12daec600b18f",
+      "git_blob": "a8f5c6e3426ca8860d40aec2adc2a3eae532b55d"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/h1-author-replay.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/h1-author-replay.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/h1-author-replay.stdout",
+      "bytes": 660,
+      "sha256": "699f277cbd2f71d5a77bbede8610cbe70e363b065a5b74d629c7c93758594384",
+      "git_blob": "c6a446de8df828f014adbd564a3922474d27780d"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/initial-ea-forward.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/initial-ea-forward.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/initial-ea-forward.stdout",
+      "bytes": 6323,
+      "sha256": "f6168e5b43faa20d1db2ab3cf22cc30fd1db6f356e1d5143df6c7461acdc2329",
+      "git_blob": "a4df3d3057f85c6cef6e82b6ead1525b309bdac0"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-basin.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-basin.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-basin.stdout",
+      "bytes": 1394,
+      "sha256": "a7049e18cc1ba09d45059cc490d19e3ff3511f9fc989faf9b9399acdc7b39075",
+      "git_blob": "4d5fd7368a1954a75e7a59f1e033cd2dfce63c33"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-drainage.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-drainage.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-drainage.stdout",
+      "bytes": 1981,
+      "sha256": "5365f8c9f528455fd8a5443952b7e00d949f40c46fc64fcf420808ec32bcc5ac",
+      "git_blob": "acbc47e47e440ba4fef50ca4ac4d8f04ba918513"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-h1.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-h1.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-h1.stdout",
+      "bytes": 660,
+      "sha256": "699f277cbd2f71d5a77bbede8610cbe70e363b065a5b74d629c7c93758594384",
+      "git_blob": "c6a446de8df828f014adbd564a3922474d27780d"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-land.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-land.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-land.stdout",
+      "bytes": 1020,
+      "sha256": "33439c28ddd7d4157b32835cdb027dbed62c93c4aeb135d4633bdf3cec01e7f7",
+      "git_blob": "d21eeaead55da0e013c040140967c520176203a3"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-ob3.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-ob3.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-ob3.stdout",
+      "bytes": 22380,
+      "sha256": "4d463f7e5d9334438b3cb75aa3d8ff4c83af73d215e38a01a0b2c37a679294cb",
+      "git_blob": "f83d8abc884e9894a77e1568d9dcd6a967c1782e"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-ob4.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-ob4.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-ob4.stdout",
+      "bytes": 14922,
+      "sha256": "3e9bb6d3cbf712135f135d989c238cb29bffe60d08869062d70dcbbdfdacd6da",
+      "git_blob": "316db9dd797879453bd7db274106492f6dd0da30"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/old-output-hashes.json",
+      "bytes": 678,
+      "sha256": "b750f448cf63ebd6c1b7fe00ab83019c311edb35e0752a6f79d6d514eb8a95af",
+      "git_blob": "f84123ad6dd260be4022485404860797bfe7382f"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/parent-compile.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/parent-compile.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/parent-compile.stdout",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/parent-oracle.json",
+      "bytes": 65598,
+      "sha256": "4355191092a64a4e51495dd226c8ccf8b39e54dc31a25f2b05b19faafc446442",
+      "git_blob": "0367040b92420ce48df2f0cdf4a78456f0d02242"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/rounding-parent.exit",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "git_blob": "573541ac9702dd3969c9bc859d2b91ec1f7e6e56"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/rounding-parent.stderr",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "phase03-h2-study/independent/evidence/rounding-parent.tsv",
+      "bytes": 1452,
+      "sha256": "bd2f17dd1d14646ee9718f9d27601b4b8bd0bd36bad054fb0dbd2fe279571932",
+      "git_blob": "c2dbfa4204ebb0ee6548fba882feae0e6226dfd3"
+    },
+    {
+      "path": "phase03-h2-study/independent/parent_oracle.py",
+      "bytes": 1279,
+      "sha256": "61fee90c5084b4e7fef177f420bea923bda6c5f3c6904142b742a215bb4e3b60",
+      "git_blob": "55001ca4d82f11d82c777d8ac25d8f28f36da8f7"
+    },
+    {
+      "path": "phase03-h2-study/independent/src/tw/experiment/H2Independent.java",
+      "bytes": 14075,
+      "sha256": "889b2d212c4bc938bc6f32909c384af5cd1198efa3e41122598eb3d8359ce032",
+      "git_blob": "6846333c5ea4acf0cd18c3043354e29f4dd0b15f"
+    },
+    {
+      "path": "phase03-h2-study/independent/src/tw/experiment/H2ParentBaseline.java",
+      "bytes": 2913,
+      "sha256": "c58ad9e2c211c23e60d4a1e85f121736954847120f1e6fff47e72af9595d496b",
+      "git_blob": "e26ab3ca54b53a76d502e824abe1b8b6632364d3"
+    },
+    {
+      "path": "phase03-h2-study/independent/src/tw/experiment/H2RoundingBaseline.java",
+      "bytes": 1491,
+      "sha256": "d600048dcfea4297488044891af766dd7149fb8ccc03aea8a9f92ba18f658b1d",
+      "git_blob": "c92e9d23a20b62c1da80d1208c9618ace0ae6276"
+    },
+    {
+      "path": "phase03-h2-study/h1-fixed/H1-FIXED-SHA.json",
+      "bytes": 11478,
+      "sha256": "34ffd58445f87483ed9579a17a8f8c469cb262dbede02a53e84b35357999d1ec",
+      "git_blob": "e9aa7c142e22b932bfb504b135a59b22f246648b"
+    },
+    {
+      "path": "phase03-h2-study/experiment/h1-intake/READ-MANIFEST.tsv",
+      "bytes": 2469,
+      "sha256": "c10dddaad25c6581c0d9880560692823a54bff56c5e038599072f57b8d1c2076",
+      "git_blob": "b0f2708e3e7320303ac5ab89d7b666586f49feaf"
+    },
+    {
+      "path": "phase03-h2-study/OMITTED-EVIDENCE.json",
+      "bytes": 2594,
+      "sha256": "ed316f31873139ec9d8ecc213bcb809bd61d6978d00470110c8f9b0959c23dea",
+      "git_blob": "8f1eac0eae169f8e3e67f3a98ce2130de2d0f03d"
+    },
+    {
+      "path": "phase03-h2-study/REDACTION.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "git_blob": "fe51488c7066f6687ef680d6bfaa4f7768ef205c"
+    }
+  ]
+}

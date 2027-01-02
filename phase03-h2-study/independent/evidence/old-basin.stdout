@@ -1,0 +1,10 @@
+CONTROLLED_BASIN_PASS geometryCases=24 trials=20 rejects=22; all water volumes explicitly assumed, no actual head or flow
+REAL_DIAGNOSTIC level=0x1.0a377f1afed75p7 below=20 target=16 weak=16 outside=4 status=CONDITIONAL_COMPONENT_CAPACITY capacity=20.433717076475431895232759416103363037109375 actualWater=UNKNOWN
+REAL_DIAGNOSTIC level=0x1.0d20844aaf9bap7 below=41 target=28 weak=28 outside=13 status=CONDITIONAL_COMPONENT_CAPACITY capacity=53.044540652341623854226781986653804779052734375 actualWater=UNKNOWN
+REAL_DIAGNOSTIC level=0x1.1009897a606p7 below=84 target=47 weak=46 outside=37 status=SECOND_SINK_OR_NESTED capacity=NA actualWater=UNKNOWN
+REAL_DIAGNOSTIC level=0x1.125d8da087637p7 below=143 target=70 weak=69 outside=73 status=SECOND_SINK_OR_NESTED capacity=NA actualWater=UNKNOWN
+S2B1_BASIN_PASS actual=625 overlapped=49 new=576 geometryCases=24 assumedTrials=20 checks=1202 rejected=22 realCapacityDiagnostics=2 unsupportedNested=2 actualWater=UNKNOWN; no actual spill or modified bed
+EVIDENCE actual-fine-h0.tsv 0a6e7a94c51c1a9910f5e0749d16321cae760349b30f4a7ce24be63461bc77d4
+EVIDENCE actual-conditional-geometry.tsv 9a3f1809b57679b01560b9f84f06869b82f046da0a901221ed372342bb98a353
+EVIDENCE controlled-geometry.tsv f73b89f901c8a0213ce7d3d01abe539e832ef0075c68db3d4f2c75197b85ac4a
+EVIDENCE assumed-volume-trials.tsv db3278ebad765e8a60b1df3b883196e9f492fb71790f63044c408c9c307dad0e

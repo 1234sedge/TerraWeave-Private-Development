@@ -1,0 +1,30 @@
+{
+  "frozen_sources": 105,
+  "frozen_fixtures": 43,
+  "frozen_class": 456,
+  "comparison_author_parent": 515,
+  "disjoint_class_roots": [
+    {
+      "path": "pilot-root/clean/classes",
+      "n": 456
+    },
+    {
+      "path": "phase03-open-study/experiment/classes",
+      "n": 9
+    },
+    {
+      "path": "phase03-reequilibrium-study/experiment/final-classes",
+      "n": 38
+    },
+    {
+      "path": "phase03-h2-study/independent/parent-classes",
+      "n": 15
+    },
+    {
+      "path": "phase03-h2-study/independent/candidate-classes",
+      "n": 13
+    }
+  ],
+  "unique_all": 531,
+  "all_class_major65": true
+}
