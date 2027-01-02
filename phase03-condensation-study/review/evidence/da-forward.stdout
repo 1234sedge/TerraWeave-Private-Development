@@ -1,0 +1,327 @@
+PARENT	20864	CANONICAL	elapsedSeconds=86400	skinK=0x1.28e4df34f4049p8	lowAirK=0x1.23b71d7cc3245p8	waterKgM2=0x0.0p0	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.73f08ad285e3fp1	upperDryKgM2=0x1.4d0bf3fcdf3fep12	upperVapourKgM2=0x1.0152e4b0d5b2ap5	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	skinEnthalpyJm2=0x1.6a4e1eddc06bp25	lowAirEnthalpyJm2=0x1.f2d7d529bf5fap23	waterDepthM=0x0.0p0	pilotWaterState=DRY
+ANCHOR	20864	CANONICAL	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.73f08ad285e3fp1	lowAirK=0x1.23b71d7cc3245p8	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	lowAirEnthalpyJm2=0x1.f2d7d529bf5fap23
+CASE	20864	CANONICAL	Q_0.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x0.0p0
+STATE	20864	CANONICAL	Q_0.0	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.73f08ad285e3fp1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.23b71d7cc3245p8	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	lowAirEnthalpyJm2=0x1.f2d7d529bf5fap23	phase=UNSATURATED
+LEDGER	20864	CANONICAL	Q_0.0	heatRemovedJm2=0x0.0p0	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x0.0p0	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.f87360b56d10ap2	iterations=0
+CASE	20864	CANONICAL	Q_100000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.86ap16
+STATE	20864	CANONICAL	Q_100000.0	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.73f08ad285e3fp1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.2382c830519f9p8	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	lowAirEnthalpyJm2=0x1.efca9529bf5f5p23	phase=UNSATURATED
+LEDGER	20864	CANONICAL	Q_100000.0	heatRemovedJm2=0x1.86ap16	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.4p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.f1dc0244ff3cap2	iterations=0
+CASE	20864	CANONICAL	Q_4000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p21
+STATE	20864	CANONICAL	Q_4000000.0	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.73f08ad285e3fp1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1b89c98b06672p8	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	lowAirEnthalpyJm2=0x1.78c5d529bf5f4p23	phase=UNSATURATED
+LEDGER	20864	CANONICAL	Q_4000000.0	heatRemovedJm2=0x1.e848p21	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.8p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.261a65c3ad665p2	iterations=0
+CASE	20864	CANONICAL	Q_6500000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.8cba8p22
+STATE	20864	CANONICAL	Q_6500000.0	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.73f08ad285e3fp1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.166d7513f070fp8	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	lowAirEnthalpyJm2=0x1.2c7a9529bf5fep23	phase=UNSATURATED
+LEDGER	20864	CANONICAL	Q_6500000.0	heatRemovedJm2=0x1.8cba8p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.9d681467a5cd2p1	iterations=0
+CASE	20864	CANONICAL	Q_8000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p22
+STATE	20864	CANONICAL	Q_8000000.0	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.5ff5a6798a177p1	suspendedLiquidKgM2=0x1.3fae458fbcc8p-3	lowAirK=0x1.14281c152b3ccp8	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	lowAirEnthalpyJm2=0x1.fd67aa537ec0cp22	phase=SATURATED_LIQUID
+LEDGER	20864	CANONICAL	Q_8000000.0	heatRemovedJm2=0x1.e848p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.8p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.5ff5a6798a177p1	iterations=49
+CASE	20864	CANONICAL	Q_1.0E7	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.312dp23
+STATE	20864	CANONICAL	Q_1.0E7	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.2e5e1e67e0a8dp1	suspendedLiquidKgM2=0x1.1649b1aa94ec8p-1	lowAirK=0x1.120c516b9ad82p8	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	lowAirEnthalpyJm2=0x1.8355aa537ec0dp22	phase=SATURATED_LIQUID
+LEDGER	20864	CANONICAL	Q_1.0E7	heatRemovedJm2=0x1.312dp23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.8p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.2e5e1e67e0a8dp1	iterations=49
+CASE	20864	CANONICAL	Q_1.5E7	UNKNOWN_MODEL_LIMIT	0x1.c9c38p23
+CASE	20864	CANONICAL	dew_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.b964987e512fp22
+STATE	20864	CANONICAL	dew_minus_1	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.73f08ad285e3fp1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.14ee7e0aaabcap8	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	lowAirEnthalpyJm2=0x1.162588ea96c88p23	phase=UNSATURATED
+LEDGER	20864	CANONICAL	dew_minus_1	heatRemovedJm2=0x1.b964987e512fp22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.8p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.73f08e5cd4c36p1	iterations=0
+CASE	20864	CANONICAL	dew_plus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.b964a07e512fp22
+STATE	20864	CANONICAL	dew_plus_1	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.73f08918b71a4p1	suspendedLiquidKgM2=0x1.b9cec9bp-23	lowAirK=0x1.14ee7dd7a6935p8	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	lowAirEnthalpyJm2=0x1.162584ea96c81p23	phase=SATURATED_LIQUID
+LEDGER	20864	CANONICAL	dew_plus_1	heatRemovedJm2=0x1.b964a07e512fp22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.0p-29	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.73f08918b71a4p1	iterations=48
+CASE	20864	CANONICAL	dew_near	UNKNOWN_MODEL_LIMIT	0x1.b9649c7e512fp22
+CASE	20864	CANONICAL	warm_limit_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.4a08521c49275p23
+STATE	20864	CANONICAL	warm_limit_minus_1	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.1b379733221fep1	suspendedLiquidKgM2=0x1.62e3ce7d8f104p-1	lowAirK=0x1.11266679245e8p8	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	lowAirEnthalpyJm2=0x1.519f061aec702p22	phase=SATURATED_LIQUID
+LEDGER	20864	CANONICAL	warm_limit_minus_1	heatRemovedJm2=0x1.4a08521c49275p23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.0p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.1b379733221fep1	iterations=48
+CASE	20864	CANONICAL	warm_limit_plus_1	UNKNOWN_MODEL_LIMIT	0x1.4a08561c49275p23
+CASE	20864	CANONICAL	warm_limit_near	UNKNOWN_MODEL_LIMIT	0x1.4a08541c49275p23
+CASE	20864	CANONICAL	huge_Q	UNKNOWN_MODEL_LIMIT	0x1.fffffffffffffp1023
+CASE	20864	CANONICAL	tiny_Q	UNKNOWN_MODEL_LIMIT	0x0.0000000000001p-1022
+CASE	20864	CANONICAL	sub_ulp_Q	UNKNOWN_MODEL_LIMIT	0x1.0p-31
+CASE	20864	CANONICAL	missing_Q	UNKNOWN_INPUT	NA
+REJECT	20864/bad_Q_-1.0	IllegalArgumentException
+REJECT	20864/bad_Q_NaN	IllegalArgumentException
+REJECT	20864/bad_Q_Infinity	IllegalArgumentException
+REJECT	20864/bad_Q_-Infinity	IllegalArgumentException
+REJECT	20864/null_Q	IllegalArgumentException
+REJECT	20864/null_token	IllegalArgumentException
+OB1REQ	20864	OB1_HUMID	mi=0x1.9p7	qi=0x1.26e978d4fdf3bp-6	ti=0x1.2cp8	mo=0x0.0p0
+PARENT	20864	OB1_HUMID	elapsedSeconds=86400	skinK=0x1.28e4df34f4049p8	lowAirK=0x1.23b71d7cc3245p8	waterKgM2=0x0.0p0	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.73f08ad285e3fp1	upperDryKgM2=0x1.4d0bf3fcdf3fep12	upperVapourKgM2=0x1.0152e4b0d5b2ap5	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	skinEnthalpyJm2=0x1.6a4e1eddc06bp25	lowAirEnthalpyJm2=0x1.f2d7d529bf5fap23	waterDepthM=0x0.0p0	pilotWaterState=DRY
+ANCHOR	20864	OB1_HUMID	lowerDryKgM2=0x1.52e5325ec52dbp9	lowerVapourKgM2=0x1.a05eabcfa9586p2	lowAirK=0x1.2627612ac7d22p8	surfacePressurePa=0x1.4d233f80e4b15p16	representativeLowPressurePa=0x1.4007eba76747p16	lowAirEnthalpyJm2=0x1.d658aa4812e2cp24
+CASE	20864	OB1_HUMID	Q_0.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x0.0p0
+STATE	20864	OB1_HUMID	Q_0.0	lowerDryKgM2=0x1.52e5325ec52dbp9	lowerVapourKgM2=0x1.a05eabcfa9586p2	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.2627612ac7d22p8	surfacePressurePa=0x1.4d233f80e4b15p16	representativeLowPressurePa=0x1.4007eba76747p16	lowAirEnthalpyJm2=0x1.d658aa4812e2cp24	phase=UNSATURATED
+LEDGER	20864	OB1_HUMID	Q_0.0	heatRemovedJm2=0x0.0p0	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x0.0p0	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.951ec8b218f34p3	iterations=0
+CASE	20864	OB1_HUMID	Q_100000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.86ap16
+STATE	20864	OB1_HUMID	Q_100000.0	lowerDryKgM2=0x1.52e5325ec52dbp9	lowerVapourKgM2=0x1.a05eabcfa9586p2	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.2602733fcb519p8	surfacePressurePa=0x1.4d233f80e4b15p16	representativeLowPressurePa=0x1.4007eba76747p16	lowAirEnthalpyJm2=0x1.d4d20a4812e2ep24	phase=UNSATURATED
+LEDGER	20864	OB1_HUMID	Q_100000.0	heatRemovedJm2=0x1.86ap16	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.916efff3de7c8p3	iterations=0
+CASE	20864	OB1_HUMID	Q_4000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p21
+STATE	20864	OB1_HUMID	Q_4000000.0	lowerDryKgM2=0x1.52e5325ec52dbp9	lowerVapourKgM2=0x1.a05eabcfa9586p2	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.2062347353bb5p8	surfacePressurePa=0x1.4d233f80e4b15p16	representativeLowPressurePa=0x1.4007eba76747p16	lowAirEnthalpyJm2=0x1.994faa4812e2cp24	phase=UNSATURATED
+LEDGER	20864	OB1_HUMID	Q_4000000.0	heatRemovedJm2=0x1.e848p21	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x0.0p0	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.174e6e1482c4p3	iterations=0
+CASE	20864	OB1_HUMID	Q_6500000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.8cba8p22
+STATE	20864	OB1_HUMID	Q_6500000.0	lowerDryKgM2=0x1.52e5325ec52dbp9	lowerVapourKgM2=0x1.a05eabcfa9586p2	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1cc6f880ab2d1p8	surfacePressurePa=0x1.4d233f80e4b15p16	representativeLowPressurePa=0x1.4007eba76747p16	lowAirEnthalpyJm2=0x1.732a0a4812e2cp24	phase=UNSATURATED
+LEDGER	20864	OB1_HUMID	Q_6500000.0	heatRemovedJm2=0x1.8cba8p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x0.0p0	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.b7af590bb89e4p2	iterations=0
+CASE	20864	OB1_HUMID	Q_8000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p22
+STATE	20864	OB1_HUMID	Q_8000000.0	lowerDryKgM2=0x1.52e5325ec52dbp9	lowerVapourKgM2=0x1.91a1c57f1eb2fp2	suspendedLiquidKgM2=0x1.d79cca1154aep-3	lowAirK=0x1.1b6f981262bfep8	surfacePressurePa=0x1.4d233f80e4b15p16	representativeLowPressurePa=0x1.4007eba76747p16	lowAirEnthalpyJm2=0x1.5c46aa4812e2p24	phase=SATURATED_LIQUID
+LEDGER	20864	OB1_HUMID	Q_8000000.0	heatRemovedJm2=0x1.e848p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.8p-25	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.91a1c57f1eb2fp2	iterations=49
+CASE	20864	OB1_HUMID	Q_1.0E7	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.312dp23
+STATE	20864	OB1_HUMID	Q_1.0E7	lowerDryKgM2=0x1.52e5325ec52dbp9	lowerVapourKgM2=0x1.72ec4ed9f035ap2	suspendedLiquidKgM2=0x1.6b92e7adc916p-1	lowAirK=0x1.1a4477219a4bdp8	surfacePressurePa=0x1.4d233f80e4b15p16	representativeLowPressurePa=0x1.4007eba76747p16	lowAirEnthalpyJm2=0x1.3dc22a4812e2dp24	phase=SATURATED_LIQUID
+LEDGER	20864	OB1_HUMID	Q_1.0E7	heatRemovedJm2=0x1.312dp23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-28	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.72ec4ed9f035ap2	iterations=48
+CASE	20864	OB1_HUMID	Q_1.5E7	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.c9c38p23
+STATE	20864	OB1_HUMID	Q_1.5E7	lowerDryKgM2=0x1.52e5325ec52dbp9	lowerVapourKgM2=0x1.2a7600ec322fep2	suspendedLiquidKgM2=0x1.d7a2ab8ddca2p0	lowAirK=0x1.171f6797285fap8	surfacePressurePa=0x1.4d233f80e4b15p16	representativeLowPressurePa=0x1.4007eba76747p16	lowAirEnthalpyJm2=0x1.e2edd49025c61p23	phase=SATURATED_LIQUID
+LEDGER	20864	OB1_HUMID	Q_1.5E7	heatRemovedJm2=0x1.c9c38p23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.2p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.2a7600ec322fep2	iterations=49
+CASE	20864	OB1_HUMID	dew_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.aef2f49ef877cp22
+STATE	20864	OB1_HUMID	dew_minus_1	lowerDryKgM2=0x1.52e5325ec52dbp9	lowerVapourKgM2=0x1.a05eabcfa9586p2	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1bf7eb4d07ab2p8	surfacePressurePa=0x1.4d233f80e4b15p16	representativeLowPressurePa=0x1.4007eba76747p16	lowAirEnthalpyJm2=0x1.6a9bed2054c5p24	phase=UNSATURATED
+LEDGER	20864	OB1_HUMID	dew_minus_1	heatRemovedJm2=0x1.aef2f49ef877cp22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.8p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.a05eae785ee4cp2	iterations=0
+CASE	20864	OB1_HUMID	dew_plus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.aef2fc9ef877cp22
+STATE	20864	OB1_HUMID	dew_plus_1	lowerDryKgM2=0x1.52e5325ec52dbp9	lowerVapourKgM2=0x1.a05eaac6aec72p2	suspendedLiquidKgM2=0x1.08fa914p-22	lowAirK=0x1.1bf7eb2b68261p8	surfacePressurePa=0x1.4d233f80e4b15p16	representativeLowPressurePa=0x1.4007eba76747p16	lowAirEnthalpyJm2=0x1.6a9beb2054c58p24	phase=SATURATED_LIQUID
+LEDGER	20864	OB1_HUMID	dew_plus_1	heatRemovedJm2=0x1.aef2fc9ef877cp22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.6p-25	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.a05eaac6aec72p2	iterations=48
+CASE	20864	OB1_HUMID	dew_near	UNKNOWN_MODEL_LIMIT	0x1.aef2f89ef877cp22
+CASE	20864	OB1_HUMID	warm_limit_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.6241ffda095e2p24
+STATE	20864	OB1_HUMID	warm_limit_minus_1	lowerDryKgM2=0x1.52e5325ec52dbp9	lowerVapourKgM2=0x1.8587499ddc999p1	suspendedLiquidKgM2=0x1.bb360e0176173p1	lowAirK=0x1.11266673be46cp8	surfacePressurePa=0x1.4d233f80e4b15p16	representativeLowPressurePa=0x1.4007eba76747p16	lowAirEnthalpyJm2=0x1.d05aa9b82611p22	phase=SATURATED_LIQUID
+LEDGER	20864	OB1_HUMID	warm_limit_minus_1	heatRemovedJm2=0x1.6241ffda095e2p24	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.8p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.8587499ddc999p1	iterations=49
+CASE	20864	OB1_HUMID	warm_limit_plus_1	UNKNOWN_MODEL_LIMIT	0x1.624201da095e2p24
+CASE	20864	OB1_HUMID	warm_limit_near	UNKNOWN_MODEL_LIMIT	0x1.624200da095e2p24
+CASE	20864	OB1_HUMID	huge_Q	UNKNOWN_MODEL_LIMIT	0x1.fffffffffffffp1023
+CASE	20864	OB1_HUMID	tiny_Q	UNKNOWN_MODEL_LIMIT	0x0.0000000000001p-1022
+CASE	20864	OB1_HUMID	sub_ulp_Q	UNKNOWN_MODEL_LIMIT	0x1.0p-30
+CASE	20864	OB1_HUMID	missing_Q	UNKNOWN_INPUT	NA
+OB1REQ	20864	OB1_DRY_DILUTE	mi=0x1.f4p9	qi=0x0.0p0	ti=0x1.22p8	mo=0x0.0p0
+PARENT	20864	OB1_DRY_DILUTE	elapsedSeconds=86400	skinK=0x1.28e4df34f4049p8	lowAirK=0x1.23b71d7cc3245p8	waterKgM2=0x0.0p0	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.73f08ad285e3fp1	upperDryKgM2=0x1.4d0bf3fcdf3fep12	upperVapourKgM2=0x1.0152e4b0d5b2ap5	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	skinEnthalpyJm2=0x1.6a4e1eddc06bp25	lowAirEnthalpyJm2=0x1.f2d7d529bf5fap23	waterDepthM=0x0.0p0	pilotWaterState=DRY
+ANCHOR	20864	OB1_DRY_DILUTE	lowerDryKgM2=0x1.7258ff95c8fd4p10	lowerVapourKgM2=0x1.73f08ad285e3fp1	lowAirK=0x1.228fc2bd91736p8	surfacePressurePa=0x1.6bc8916c69d01p16	representativeLowPressurePa=0x1.4f5a949d29d65p16	lowAirEnthalpyJm2=0x1.fbd15494dfafap24
+CASE	20864	OB1_DRY_DILUTE	Q_0.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x0.0p0
+STATE	20864	OB1_DRY_DILUTE	Q_0.0	lowerDryKgM2=0x1.7258ff95c8fd4p10	lowerVapourKgM2=0x1.73f08ad285e3fp1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.228fc2bd91736p8	surfacePressurePa=0x1.6bc8916c69d01p16	representativeLowPressurePa=0x1.4f5a949d29d65p16	lowAirEnthalpyJm2=0x1.fbd15494dfafap24	phase=UNSATURATED
+LEDGER	20864	OB1_DRY_DILUTE	Q_0.0	heatRemovedJm2=0x0.0p0	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x0.0p0	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.417c4a3a6e786p4	iterations=0
+CASE	20864	OB1_DRY_DILUTE	Q_100000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.86ap16
+STATE	20864	OB1_DRY_DILUTE	Q_100000.0	lowerDryKgM2=0x1.7258ff95c8fd4p10	lowerVapourKgM2=0x1.73f08ad285e3fp1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.227ea0a2d02cbp8	surfacePressurePa=0x1.6bc8916c69d01p16	representativeLowPressurePa=0x1.4f5a949d29d65p16	lowAirEnthalpyJm2=0x1.fa4ab494dfbp24	phase=UNSATURATED
+LEDGER	20864	OB1_DRY_DILUTE	Q_100000.0	heatRemovedJm2=0x1.86ap16	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.8p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.4019415862ff7p4	iterations=0
+CASE	20864	OB1_DRY_DILUTE	Q_4000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p21
+STATE	20864	OB1_DRY_DILUTE	Q_4000000.0	lowerDryKgM2=0x1.7258ff95c8fd4p10	lowerVapourKgM2=0x1.73f08ad285e3fp1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1fe26e8f5e673p8	surfacePressurePa=0x1.6bc8916c69d01p16	representativeLowPressurePa=0x1.4f5a949d29d65p16	lowAirEnthalpyJm2=0x1.bec85494dfafp24	phase=UNSATURATED
+LEDGER	20864	OB1_DRY_DILUTE	Q_4000000.0	heatRemovedJm2=0x1.e848p21	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.4p-25	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.0e0a8d4f60751p4	iterations=0
+CASE	20864	OB1_DRY_DILUTE	Q_6500000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.8cba8p22
+STATE	20864	OB1_DRY_DILUTE	Q_6500000.0	lowerDryKgM2=0x1.7258ff95c8fd4p10	lowerVapourKgM2=0x1.73f08ad285e3fp1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1e3619f27e7fap8	surfacePressurePa=0x1.6bc8916c69d01p16	representativeLowPressurePa=0x1.4f5a949d29d65p16	lowAirEnthalpyJm2=0x1.98a2b494dfafep24	phase=UNSATURATED
+LEDGER	20864	OB1_DRY_DILUTE	Q_6500000.0	heatRemovedJm2=0x1.8cba8p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.e38fa6079310ep3	iterations=0
+CASE	20864	OB1_DRY_DILUTE	Q_8000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p22
+STATE	20864	OB1_DRY_DILUTE	Q_8000000.0	lowerDryKgM2=0x1.7258ff95c8fd4p10	lowerVapourKgM2=0x1.73f08ad285e3fp1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1d351a612b5b1p8	surfacePressurePa=0x1.6bc8916c69d01p16	representativeLowPressurePa=0x1.4f5a949d29d65p16	lowAirEnthalpyJm2=0x1.81bf5494dfafep24	phase=UNSATURATED
+LEDGER	20864	OB1_DRY_DILUTE	Q_8000000.0	heatRemovedJm2=0x1.e848p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.c4422a5cda0b3p3	iterations=0
+CASE	20864	OB1_DRY_DILUTE	Q_1.0E7	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.312dp23
+STATE	20864	OB1_DRY_DILUTE	Q_1.0E7	lowerDryKgM2=0x1.7258ff95c8fd4p10	lowerVapourKgM2=0x1.73f08ad285e3fp1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1bde704a11d5p8	surfacePressurePa=0x1.6bc8916c69d01p16	representativeLowPressurePa=0x1.4f5a949d29d65p16	lowAirEnthalpyJm2=0x1.633ad494dfb04p24	phase=UNSATURATED
+LEDGER	20864	OB1_DRY_DILUTE	Q_1.0E7	heatRemovedJm2=0x1.312dp23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.4p-25	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.9d5ac25085cf9p3	iterations=0
+CASE	20864	OB1_DRY_DILUTE	Q_1.5E7	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.c9c38p23
+STATE	20864	OB1_DRY_DILUTE	Q_1.5E7	lowerDryKgM2=0x1.7258ff95c8fd4p10	lowerVapourKgM2=0x1.73f08ad285e3fp1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1885c7105205cp8	surfacePressurePa=0x1.6bc8916c69d01p16	representativeLowPressurePa=0x1.4f5a949d29d65p16	lowAirEnthalpyJm2=0x1.16ef9494dfaf2p24	phase=UNSATURATED
+LEDGER	20864	OB1_DRY_DILUTE	Q_1.5E7	heatRemovedJm2=0x1.c9c38p23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.0p-25	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.48e36c07d09fep3	iterations=0
+CASE	20864	OB1_DRY_DILUTE	warm_limit_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.8cf895e9918e2p24
+STATE	20864	OB1_DRY_DILUTE	warm_limit_minus_1	lowerDryKgM2=0x1.7258ff95c8fd4p10	lowerVapourKgM2=0x1.73f08ad285e3fp1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.11266671a0e0ap8	surfacePressurePa=0x1.6bc8916c69d01p16	representativeLowPressurePa=0x1.4f5a949d29d65p16	lowAirEnthalpyJm2=0x1.bb62faad38882p22	phase=UNSATURATED
+LEDGER	20864	OB1_DRY_DILUTE	warm_limit_minus_1	heatRemovedJm2=0x1.8cf895e9918e2p24	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-25	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.85954202f023bp2	iterations=0
+CASE	20864	OB1_DRY_DILUTE	warm_limit_plus_1	UNKNOWN_MODEL_LIMIT	0x1.8cf897e9918e2p24
+CASE	20864	OB1_DRY_DILUTE	warm_limit_near	UNKNOWN_MODEL_LIMIT	0x1.8cf896e9918e2p24
+CASE	20864	OB1_DRY_DILUTE	huge_Q	UNKNOWN_MODEL_LIMIT	0x1.fffffffffffffp1023
+CASE	20864	OB1_DRY_DILUTE	tiny_Q	UNKNOWN_MODEL_LIMIT	0x0.0000000000001p-1022
+CASE	20864	OB1_DRY_DILUTE	sub_ulp_Q	UNKNOWN_MODEL_LIMIT	0x1.0p-30
+CASE	20864	OB1_DRY_DILUTE	missing_Q	UNKNOWN_INPUT	NA
+OB1REQ	20864	OB1_BALANCED	mi=0x1.9p5	qi=0x1.47ae147ae147bp-7	ti=0x1.2cp8	mo=0x1.ep4
+PARENT	20864	OB1_BALANCED	elapsedSeconds=86400	skinK=0x1.28e4df34f4049p8	lowAirK=0x1.23b71d7cc3245p8	waterKgM2=0x0.0p0	lowerDryKgM2=0x1.e163fe5723f4fp8	lowerVapourKgM2=0x1.73f08ad285e3fp1	upperDryKgM2=0x1.4d0bf3fcdf3fep12	upperVapourKgM2=0x1.0152e4b0d5b2ap5	surfacePressurePa=0x1.4579eb060369ap16	representativeLowPressurePa=0x1.3c334169f6a32p16	skinEnthalpyJm2=0x1.6a4e1eddc06bp25	lowAirEnthalpyJm2=0x1.f2d7d529bf5fap23	waterDepthM=0x0.0p0	pilotWaterState=DRY
+ANCHOR	20864	OB1_BALANCED	lowerDryKgM2=0x1.f51212d2053cap8	lowerVapourKgM2=0x1.9ce64d61e20cep1	lowAirK=0x1.248a07cc01fc8p8	surfacePressurePa=0x1.463e0d124d24p16	representativeLowPressurePa=0x1.3c9552701b805p16	lowAirEnthalpyJm2=0x1.11ce0fd21137ep24
+CASE	20864	OB1_BALANCED	Q_0.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x0.0p0
+STATE	20864	OB1_BALANCED	Q_0.0	lowerDryKgM2=0x1.f51212d2053cap8	lowerVapourKgM2=0x1.9ce64d61e20cep1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.248a07cc01fc8p8	surfacePressurePa=0x1.463e0d124d24p16	representativeLowPressurePa=0x1.3c9552701b805p16	lowAirEnthalpyJm2=0x1.11ce0fd21137ep24	phase=UNSATURATED
+LEDGER	20864	OB1_BALANCED	Q_0.0	heatRemovedJm2=0x0.0p0	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x0.0p0	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.141d9aafcfe4p3	iterations=0
+CASE	20864	OB1_BALANCED	Q_100000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.86ap16
+STATE	20864	OB1_BALANCED	Q_100000.0	lowerDryKgM2=0x1.f51212d2053cap8	lowerVapourKgM2=0x1.9ce64d61e20cep1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.2457ca1788eaap8	surfacePressurePa=0x1.463e0d124d24p16	representativeLowPressurePa=0x1.3c9552701b805p16	lowAirEnthalpyJm2=0x1.10476fd21137ep24	phase=UNSATURATED
+LEDGER	20864	OB1_BALANCED	Q_100000.0	heatRemovedJm2=0x1.86ap16	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x0.0p0	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.10ab14fa68252p3	iterations=0
+CASE	20864	OB1_BALANCED	Q_4000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p21
+STATE	20864	OB1_BALANCED	Q_4000000.0	lowerDryKgM2=0x1.f51212d2053cap8	lowerVapourKgM2=0x1.9ce64d61e20cep1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1cb0639917317p8	surfacePressurePa=0x1.463e0d124d24p16	representativeLowPressurePa=0x1.3c9552701b805p16	lowAirEnthalpyJm2=0x1.a98a1fa422702p23	phase=UNSATURATED
+LEDGER	20864	OB1_BALANCED	Q_4000000.0	heatRemovedJm2=0x1.e848p21	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.8p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.4a1145031d3e6p2	iterations=0
+CASE	20864	OB1_BALANCED	Q_6500000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.8cba8p22
+STATE	20864	OB1_BALANCED	Q_6500000.0	lowerDryKgM2=0x1.f51212d2053cap8	lowerVapourKgM2=0x1.9ce64d61e20cep1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.17c85cf944728p8	surfacePressurePa=0x1.463e0d124d24p16	representativeLowPressurePa=0x1.3c9552701b805p16	lowAirEnthalpyJm2=0x1.5d3edfa4227p23	phase=UNSATURATED
+LEDGER	20864	OB1_BALANCED	Q_6500000.0	heatRemovedJm2=0x1.8cba8p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.d7f3bf576bf3fp1	iterations=0
+CASE	20864	OB1_BALANCED	Q_8000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p22
+STATE	20864	OB1_BALANCED	Q_8000000.0	lowerDryKgM2=0x1.f51212d2053cap8	lowerVapourKgM2=0x1.8eb7a222e4e7ap1	suspendedLiquidKgM2=0x1.c5d567dfa4a8p-4	lowAirK=0x1.15615d9b90cb1p8	surfacePressurePa=0x1.463e0d124d24p16	representativeLowPressurePa=0x1.3c9552701b805p16	lowAirEnthalpyJm2=0x1.2f781fa4226f6p23	phase=SATURATED_LIQUID
+LEDGER	20864	OB1_BALANCED	Q_8000000.0	heatRemovedJm2=0x1.e848p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.8p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.8eb7a222e4e7ap1	iterations=48
+CASE	20864	OB1_BALANCED	Q_1.0E7	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.312dp23
+STATE	20864	OB1_BALANCED	Q_1.0E7	lowerDryKgM2=0x1.f51212d2053cap8	lowerVapourKgM2=0x1.5b06273b4c765p1	suspendedLiquidKgM2=0x1.0780989a565a4p-1	lowAirK=0x1.136ef7fdc6667p8	surfacePressurePa=0x1.463e0d124d24p16	representativeLowPressurePa=0x1.3c9552701b805p16	lowAirEnthalpyJm2=0x1.e4de3f4844e0fp22	phase=SATURATED_LIQUID
+LEDGER	20864	OB1_BALANCED	Q_1.0E7	heatRemovedJm2=0x1.312dp23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.8p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.5b06273b4c765p1	iterations=48
+CASE	20864	OB1_BALANCED	Q_1.5E7	UNKNOWN_MODEL_LIMIT	0x1.c9c38p23
+CASE	20864	OB1_BALANCED	dew_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.c80ff507cf8aap22
+STATE	20864	OB1_BALANCED	dew_minus_1	lowerDryKgM2=0x1.f51212d2053cap8	lowerVapourKgM2=0x1.9ce64d61e20cep1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.15dff51752806p8	surfacePressurePa=0x1.463e0d124d24p16	representativeLowPressurePa=0x1.3c9552701b805p16	lowAirEnthalpyJm2=0x1.3f9425203aaa1p23	phase=UNSATURATED
+LEDGER	20864	OB1_BALANCED	dew_minus_1	heatRemovedJm2=0x1.c80ff507cf8aap22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.8p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.9ce65121100d4p1	iterations=0
+CASE	20864	OB1_BALANCED	dew_plus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.c80ffd07cf8aap22
+STATE	20864	OB1_BALANCED	dew_plus_1	lowerDryKgM2=0x1.f51212d2053cap8	lowerVapourKgM2=0x1.9ce64b9baa283p1	suspendedLiquidKgM2=0x1.c637e4bp-23	lowAirK=0x1.15dff4e6cde3cp8	surfacePressurePa=0x1.463e0d124d24p16	representativeLowPressurePa=0x1.3c9552701b805p16	lowAirEnthalpyJm2=0x1.3f9421203aaap23	phase=SATURATED_LIQUID
+LEDGER	20864	OB1_BALANCED	dew_plus_1	heatRemovedJm2=0x1.c80ffd07cf8aap22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.cp-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.9ce64b9baa283p1	iterations=49
+CASE	20864	OB1_BALANCED	dew_near	UNKNOWN_MODEL_LIMIT	0x1.c80ff907cf8aap22
+CASE	20864	OB1_BALANCED	warm_limit_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.74504f1513df4p23
+STATE	20864	OB1_BALANCED	warm_limit_minus_1	lowerDryKgM2=0x1.f51212d2053cap8	lowerVapourKgM2=0x1.26191dcd27753p1	suspendedLiquidKgM2=0x1.db34be52ea5ecp-1	lowAirK=0x1.1126667868a9dp8	surfacePressurePa=0x1.463e0d124d24p16	representativeLowPressurePa=0x1.3c9552701b805p16	lowAirEnthalpyJm2=0x1.5e97a11e1d221p22	phase=SATURATED_LIQUID
+LEDGER	20864	OB1_BALANCED	warm_limit_minus_1	heatRemovedJm2=0x1.74504f1513df4p23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.26191dcd27753p1	iterations=48
+CASE	20864	OB1_BALANCED	warm_limit_plus_1	UNKNOWN_MODEL_LIMIT	0x1.7450531513df4p23
+CASE	20864	OB1_BALANCED	warm_limit_near	UNKNOWN_MODEL_LIMIT	0x1.7450511513df4p23
+CASE	20864	OB1_BALANCED	huge_Q	UNKNOWN_MODEL_LIMIT	0x1.fffffffffffffp1023
+CASE	20864	OB1_BALANCED	tiny_Q	UNKNOWN_MODEL_LIMIT	0x0.0000000000001p-1022
+CASE	20864	OB1_BALANCED	sub_ulp_Q	UNKNOWN_MODEL_LIMIT	0x1.0p-30
+CASE	20864	OB1_BALANCED	missing_Q	UNKNOWN_INPUT	NA
+PREP_REJECT	20864	boundary_limit	UNKNOWN_MODEL_LIMIT
+PREP_REJECT	20864	boundary_missing	UNKNOWN_INPUT
+REJECT	20864/boundary_bad	IllegalArgumentException
+REJECT	20864/null_boundary_request	IllegalArgumentException
+PARENT	21888	CANONICAL	elapsedSeconds=86400	skinK=0x1.22a7eb08a146dp8	lowAirK=0x1.21109c3743af7p8	waterKgM2=0x1.f3916872b021p9	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.ea1fee235e0fap1	upperDryKgM2=0x1.5735558cda56dp12	upperVapourKgM2=0x1.092cd0439ee8fp5	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	skinEnthalpyJm2=0x1.9c7548381b511p26	lowAirEnthalpyJm2=0x1.0bac6eead053ep24	waterDepthM=0x1.ff8ec0f883344p-1	pilotWaterState=WET
+ANCHOR	21888	CANONICAL	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.ea1fee235e0fap1	lowAirK=0x1.21109c3743af7p8	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	lowAirEnthalpyJm2=0x1.0bac6eead053ep24
+CASE	21888	CANONICAL	Q_0.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x0.0p0
+STATE	21888	CANONICAL	Q_0.0	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.ea1fee235e0fap1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.21109c3743af7p8	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	lowAirEnthalpyJm2=0x1.0bac6eead053ep24	phase=UNSATURATED
+LEDGER	21888	CANONICAL	Q_0.0	heatRemovedJm2=0x0.0p0	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x0.0p0	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.a89726d921f89p2	iterations=0
+CASE	21888	CANONICAL	Q_100000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.86ap16
+STATE	21888	CANONICAL	Q_100000.0	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.ea1fee235e0fap1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.20dd7cdba5217p8	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	lowAirEnthalpyJm2=0x1.0a25ceead053fp24	phase=UNSATURATED
+LEDGER	21888	CANONICAL	Q_100000.0	heatRemovedJm2=0x1.86ap16	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-28	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.a31589cb1805cp2	iterations=0
+CASE	21888	CANONICAL	Q_4000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p21
+STATE	21888	CANONICAL	Q_4000000.0	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.ea1fee235e0fap1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1913b5e67d7f1p8	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	lowAirEnthalpyJm2=0x1.9d46ddd5a0a82p23	phase=UNSATURATED
+LEDGER	21888	CANONICAL	Q_4000000.0	heatRemovedJm2=0x1.e848p21	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.8p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.f0f1ce14ad58dp1	iterations=0
+CASE	21888	CANONICAL	Q_6500000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.8cba8p22
+STATE	21888	CANONICAL	Q_6500000.0	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.a609326a7e1acp1	suspendedLiquidKgM2=0x1.105aeee37fd38p-1	lowAirK=0x1.16b9f8dd9ade3p8	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	lowAirEnthalpyJm2=0x1.50fb9dd5a0a76p23	phase=SATURATED_LIQUID
+LEDGER	21888	CANONICAL	Q_6500000.0	heatRemovedJm2=0x1.8cba8p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.8p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.a609326a7e1acp1	iterations=48
+CASE	21888	CANONICAL	Q_8000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p22
+STATE	21888	CANONICAL	Q_8000000.0	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.7db5b58387a1bp1	suspendedLiquidKgM2=0x1.b1a8e27f59b7cp-1	lowAirK=0x1.154d217533b61p8	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	lowAirEnthalpyJm2=0x1.2334ddd5a0a72p23	phase=SATURATED_LIQUID
+LEDGER	21888	CANONICAL	Q_8000000.0	heatRemovedJm2=0x1.e848p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.4p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.7db5b58387a1bp1	iterations=48
+CASE	21888	CANONICAL	Q_1.0E7	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.312dp23
+STATE	21888	CANONICAL	Q_1.0E7	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.4ad100737fb3dp1	suspendedLiquidKgM2=0x1.3e9ddb5fbcb7ap0	lowAirK=0x1.134bd9c33489dp8	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	lowAirEnthalpyJm2=0x1.cc57bbab41508p22	phase=SATURATED_LIQUID
+LEDGER	21888	CANONICAL	Q_1.0E7	heatRemovedJm2=0x1.312dp23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.4ad100737fb3dp1	iterations=48
+CASE	21888	CANONICAL	Q_1.5E7	UNKNOWN_MODEL_LIMIT	0x1.c9c38p23
+CASE	21888	CANONICAL	dew_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.f486f5a5d89ep21
+STATE	21888	CANONICAL	dew_minus_1	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.ea1fee235e0fap1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.18e06cd50fc9dp8	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	lowAirEnthalpyJm2=0x1.9a37206c2a806p23	phase=UNSATURATED
+LEDGER	21888	CANONICAL	dew_minus_1	heatRemovedJm2=0x1.f486f5a5d89ep21	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-28	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.ea1ff290d7649p1	iterations=0
+CASE	21888	CANONICAL	dew_plus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.f48705a5d89ep21
+STATE	21888	CANONICAL	dew_plus_1	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.ea1fec38b1889p1	suspendedLiquidKgM2=0x1.eaac871p-23	lowAirK=0x1.18e06ca50df4ep8	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	lowAirEnthalpyJm2=0x1.9a371c6c2a7f4p23	phase=SATURATED_LIQUID
+LEDGER	21888	CANONICAL	dew_plus_1	heatRemovedJm2=0x1.f48705a5d89ep21	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.0p-25	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.ea1fec38b1889p1	iterations=48
+CASE	21888	CANONICAL	dew_near	UNKNOWN_MODEL_LIMIT	0x1.f486fda5d89ep21
+CASE	21888	CANONICAL	warm_limit_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.6e9414531b8bcp23
+STATE	21888	CANONICAL	warm_limit_minus_1	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.1b2598eb8e456p1	suspendedLiquidKgM2=0x1.9df4aa6f9f948p0	lowAirK=0x1.11266678dcaf6p8	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	lowAirEnthalpyJm2=0x1.518993050a36ep22	phase=SATURATED_LIQUID
+LEDGER	21888	CANONICAL	warm_limit_minus_1	heatRemovedJm2=0x1.6e9414531b8bcp23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.2p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.1b2598eb8e456p1	iterations=48
+CASE	21888	CANONICAL	warm_limit_plus_1	UNKNOWN_MODEL_LIMIT	0x1.6e9418531b8bcp23
+CASE	21888	CANONICAL	warm_limit_near	UNKNOWN_MODEL_LIMIT	0x1.6e9416531b8bcp23
+CASE	21888	CANONICAL	huge_Q	UNKNOWN_MODEL_LIMIT	0x1.fffffffffffffp1023
+CASE	21888	CANONICAL	tiny_Q	UNKNOWN_MODEL_LIMIT	0x0.0000000000001p-1022
+CASE	21888	CANONICAL	sub_ulp_Q	UNKNOWN_MODEL_LIMIT	0x1.0p-30
+CASE	21888	CANONICAL	missing_Q	UNKNOWN_INPUT	NA
+REJECT	21888/bad_Q_-1.0	IllegalArgumentException
+REJECT	21888/bad_Q_NaN	IllegalArgumentException
+REJECT	21888/bad_Q_Infinity	IllegalArgumentException
+REJECT	21888/bad_Q_-Infinity	IllegalArgumentException
+REJECT	21888/null_Q	IllegalArgumentException
+REJECT	21888/null_token	IllegalArgumentException
+OB1REQ	21888	OB1_HUMID	mi=0x1.9p7	qi=0x1.26e978d4fdf3bp-6	ti=0x1.2cp8	mo=0x0.0p0
+PARENT	21888	OB1_HUMID	elapsedSeconds=86400	skinK=0x1.22a7eb08a146dp8	lowAirK=0x1.21109c3743af7p8	waterKgM2=0x1.f3916872b021p9	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.ea1fee235e0fap1	upperDryKgM2=0x1.5735558cda56dp12	upperVapourKgM2=0x1.092cd0439ee8fp5	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	skinEnthalpyJm2=0x1.9c7548381b511p26	lowAirEnthalpyJm2=0x1.0bac6eead053ep24	waterDepthM=0x1.ff8ec0f883344p-1	pilotWaterState=WET
+ANCHOR	21888	OB1_HUMID	lowerDryKgM2=0x1.57cf1f316646cp9	lowerVapourKgM2=0x1.db765d78156e3p2	lowAirK=0x1.243b0b0349f3ap8	surfacePressurePa=0x1.53d0babb8a09dp16	representativeLowPressurePa=0x1.4680afda181efp16	lowAirEnthalpyJm2=0x1.e8992e9e0386cp24
+CASE	21888	OB1_HUMID	Q_0.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x0.0p0
+STATE	21888	OB1_HUMID	Q_0.0	lowerDryKgM2=0x1.57cf1f316646cp9	lowerVapourKgM2=0x1.db765d78156e3p2	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.243b0b0349f3ap8	surfacePressurePa=0x1.53d0babb8a09dp16	representativeLowPressurePa=0x1.4680afda181efp16	lowAirEnthalpyJm2=0x1.e8992e9e0386cp24	phase=UNSATURATED
+LEDGER	21888	OB1_HUMID	Q_0.0	heatRemovedJm2=0x0.0p0	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x0.0p0	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.64465449e0c07p3	iterations=0
+CASE	21888	OB1_HUMID	Q_100000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.86ap16
+STATE	21888	OB1_HUMID	Q_100000.0	lowerDryKgM2=0x1.57cf1f316646cp9	lowerVapourKgM2=0x1.db765d78156e3p2	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.2416b87d42034p8	surfacePressurePa=0x1.53d0babb8a09dp16	representativeLowPressurePa=0x1.4680afda181efp16	lowAirEnthalpyJm2=0x1.e7128e9e0386bp24	phase=UNSATURATED
+LEDGER	21888	OB1_HUMID	Q_100000.0	heatRemovedJm2=0x1.86ap16	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.0p-28	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.610d292e6583ep3	iterations=0
+CASE	21888	OB1_HUMID	Q_4000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p21
+STATE	21888	OB1_HUMID	Q_4000000.0	lowerDryKgM2=0x1.57cf1f316646cp9	lowerVapourKgM2=0x1.db765d78156e3p2	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1e8e26120c65p8	surfacePressurePa=0x1.53d0babb8a09dp16	representativeLowPressurePa=0x1.4680afda181efp16	lowAirEnthalpyJm2=0x1.ab902e9e03867p24	phase=UNSATURATED
+LEDGER	21888	OB1_HUMID	Q_4000000.0	heatRemovedJm2=0x1.e848p21	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.4p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.ec3fff03a99c5p2	iterations=0
+CASE	21888	OB1_HUMID	Q_6500000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.8cba8p22
+STATE	21888	OB1_HUMID	Q_6500000.0	lowerDryKgM2=0x1.57cf1f316646cp9	lowerVapourKgM2=0x1.b8e1e0f6df41bp2	suspendedLiquidKgM2=0x1.14a3e409b164p-1	lowAirK=0x1.1ce759df86caap8	surfacePressurePa=0x1.53d0babb8a09dp16	representativeLowPressurePa=0x1.4680afda181efp16	lowAirEnthalpyJm2=0x1.856a8e9e0386ep24	phase=SATURATED_LIQUID
+LEDGER	21888	OB1_HUMID	Q_6500000.0	heatRemovedJm2=0x1.8cba8p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.b8e1e0f6df41bp2	iterations=48
+CASE	21888	OB1_HUMID	Q_8000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p22
+STATE	21888	OB1_HUMID	Q_8000000.0	lowerDryKgM2=0x1.57cf1f316646cp9	lowerVapourKgM2=0x1.a11f27f0965edp2	suspendedLiquidKgM2=0x1.d2b9ac3bf87bp-1	lowAirK=0x1.1c14956f916d1p8	surfacePressurePa=0x1.53d0babb8a09dp16	representativeLowPressurePa=0x1.4680afda181efp16	lowAirEnthalpyJm2=0x1.6e872e9e03876p24	phase=SATURATED_LIQUID
+LEDGER	21888	OB1_HUMID	Q_8000000.0	heatRemovedJm2=0x1.e848p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.4p-25	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.a11f27f0965edp2	iterations=48
+CASE	21888	OB1_HUMID	Q_1.0E7	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.312dp23
+STATE	21888	OB1_HUMID	Q_1.0E7	lowerDryKgM2=0x1.57cf1f316646cp9	lowerVapourKgM2=0x1.823596552926fp2	suspendedLiquidKgM2=0x1.65031c8bb11dp0	lowAirK=0x1.1af19b9c59ec3p8	surfacePressurePa=0x1.53d0babb8a09dp16	representativeLowPressurePa=0x1.4680afda181efp16	lowAirEnthalpyJm2=0x1.5002ae9e03878p24	phase=SATURATED_LIQUID
+LEDGER	21888	OB1_HUMID	Q_1.0E7	heatRemovedJm2=0x1.312dp23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.8p-25	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.823596552926fp2	iterations=48
+CASE	21888	OB1_HUMID	Q_1.5E7	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.c9c38p23
+STATE	21888	OB1_HUMID	Q_1.5E7	lowerDryKgM2=0x1.57cf1f316646cp9	lowerVapourKgM2=0x1.39172fbefc1bbp2	suspendedLiquidKgM2=0x1.44be5b7232a5p1	lowAirK=0x1.17e403f7a6279p8	surfacePressurePa=0x1.53d0babb8a09dp16	representativeLowPressurePa=0x1.4680afda181efp16	lowAirEnthalpyJm2=0x1.03b76e9e0386dp24	phase=SATURATED_LIQUID
+LEDGER	21888	OB1_HUMID	Q_1.5E7	heatRemovedJm2=0x1.c9c38p23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-28	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.39172fbefc1bbp2	iterations=49
+CASE	21888	OB1_HUMID	dew_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.0a98092518398p22
+STATE	21888	OB1_HUMID	dew_minus_1	lowerDryKgM2=0x1.57cf1f316646cp9	lowerVapourKgM2=0x1.db765d78156e3p2	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1e0887317e20ap8	surfacePressurePa=0x1.53d0babb8a09dp16	representativeLowPressurePa=0x1.4680afda181efp16	lowAirEnthalpyJm2=0x1.a5f32c54bd786p24	phase=UNSATURATED
+LEDGER	21888	OB1_HUMID	dew_minus_1	heatRemovedJm2=0x1.0a98092518398p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x0.0p0	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.db766069cb88ep2	iterations=0
+CASE	21888	OB1_HUMID	dew_plus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.0a98112518398p22
+STATE	21888	OB1_HUMID	dew_plus_1	lowerDryKgM2=0x1.57cf1f316646cp9	lowerVapourKgM2=0x1.db765c6461f9ep2	suspendedLiquidKgM2=0x1.13b3745p-22	lowAirK=0x1.1e088710fb28ap8	surfacePressurePa=0x1.53d0babb8a09dp16	representativeLowPressurePa=0x1.4680afda181efp16	lowAirEnthalpyJm2=0x1.a5f32a54bd77cp24	phase=SATURATED_LIQUID
+LEDGER	21888	OB1_HUMID	dew_plus_1	heatRemovedJm2=0x1.0a98112518398p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.4p-25	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.db765c6461f9ep2	iterations=49
+CASE	21888	OB1_HUMID	dew_near	UNKNOWN_MODEL_LIMIT	0x1.0a980d2518398p22
+CASE	21888	OB1_HUMID	warm_limit_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.75284562da42fp24
+STATE	21888	OB1_HUMID	warm_limit_minus_1	lowerDryKgM2=0x1.57cf1f316646cp9	lowerVapourKgM2=0x1.835b1b685df9cp1	suspendedLiquidKgM2=0x1.19c8cfc3e6715p2	lowAirK=0x1.11266673a1bb3p8	surfacePressurePa=0x1.53d0babb8a09dp16	representativeLowPressurePa=0x1.4680afda181efp16	lowAirEnthalpyJm2=0x1.cdc3a4eca50fep22	phase=SATURATED_LIQUID
+LEDGER	21888	OB1_HUMID	warm_limit_minus_1	heatRemovedJm2=0x1.75284562da42fp24	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.8p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.835b1b685df9cp1	iterations=48
+CASE	21888	OB1_HUMID	warm_limit_plus_1	UNKNOWN_MODEL_LIMIT	0x1.75284762da42fp24
+CASE	21888	OB1_HUMID	warm_limit_near	UNKNOWN_MODEL_LIMIT	0x1.75284662da42fp24
+CASE	21888	OB1_HUMID	huge_Q	UNKNOWN_MODEL_LIMIT	0x1.fffffffffffffp1023
+CASE	21888	OB1_HUMID	tiny_Q	UNKNOWN_MODEL_LIMIT	0x0.0000000000001p-1022
+CASE	21888	OB1_HUMID	sub_ulp_Q	UNKNOWN_MODEL_LIMIT	0x1.0p-30
+CASE	21888	OB1_HUMID	missing_Q	UNKNOWN_INPUT	NA
+OB1REQ	21888	OB1_DRY_DILUTE	mi=0x1.f4p9	qi=0x0.0p0	ti=0x1.22p8	mo=0x0.0p0
+PARENT	21888	OB1_DRY_DILUTE	elapsedSeconds=86400	skinK=0x1.22a7eb08a146dp8	lowAirK=0x1.21109c3743af7p8	waterKgM2=0x1.f3916872b021p9	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.ea1fee235e0fap1	upperDryKgM2=0x1.5735558cda56dp12	upperVapourKgM2=0x1.092cd0439ee8fp5	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	skinEnthalpyJm2=0x1.9c7548381b511p26	lowAirEnthalpyJm2=0x1.0bac6eead053ep24	waterDepthM=0x1.ff8ec0f883344p-1	pilotWaterState=WET
+ANCHOR	21888	OB1_DRY_DILUTE	lowerDryKgM2=0x1.74cdf5ff1989cp10	lowerVapourKgM2=0x1.ea1fee235e0fap1	lowAirK=0x1.21b06356073b6p8	surfacePressurePa=0x1.72760ca70f288p16	representativeLowPressurePa=0x1.55d358cfdaae4p16	lowAirEnthalpyJm2=0x1.0708ec75682a5p25
+CASE	21888	OB1_DRY_DILUTE	Q_0.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x0.0p0
+STATE	21888	OB1_DRY_DILUTE	Q_0.0	lowerDryKgM2=0x1.74cdf5ff1989cp10	lowerVapourKgM2=0x1.ea1fee235e0fap1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.21b06356073b6p8	surfacePressurePa=0x1.72760ca70f288p16	representativeLowPressurePa=0x1.55d358cfdaae4p16	lowAirEnthalpyJm2=0x1.0708ec75682a5p25	phase=UNSATURATED
+LEDGER	21888	OB1_DRY_DILUTE	Q_0.0	heatRemovedJm2=0x0.0p0	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x0.0p0	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.2c36d2d371eeap4	iterations=0
+CASE	21888	OB1_DRY_DILUTE	Q_100000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.86ap16
+STATE	21888	OB1_DRY_DILUTE	Q_100000.0	lowerDryKgM2=0x1.74cdf5ff1989cp10	lowerVapourKgM2=0x1.ea1fee235e0fap1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.219f62fa11193p8	surfacePressurePa=0x1.72760ca70f288p16	representativeLowPressurePa=0x1.55d358cfdaae4p16	lowAirEnthalpyJm2=0x1.06459c75682a8p25	phase=UNSATURATED
+LEDGER	21888	OB1_DRY_DILUTE	Q_100000.0	heatRemovedJm2=0x1.86ap16	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.8p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.2aec20ba575f8p4	iterations=0
+CASE	21888	OB1_DRY_DILUTE	Q_4000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p21
+STATE	21888	OB1_DRY_DILUTE	Q_4000000.0	lowerDryKgM2=0x1.74cdf5ff1989cp10	lowerVapourKgM2=0x1.ea1fee235e0fap1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1f0854f791e35p8	surfacePressurePa=0x1.72760ca70f288p16	representativeLowPressurePa=0x1.55d358cfdaae4p16	lowAirEnthalpyJm2=0x1.d108d8ead0548p24	phase=UNSATURATED
+LEDGER	21888	OB1_DRY_DILUTE	Q_4000000.0	heatRemovedJm2=0x1.e848p21	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.0p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.f890d4d641a01p3	iterations=0
+CASE	21888	OB1_DRY_DILUTE	Q_6500000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.8cba8p22
+STATE	21888	OB1_DRY_DILUTE	Q_6500000.0	lowerDryKgM2=0x1.74cdf5ff1989cp10	lowerVapourKgM2=0x1.ea1fee235e0fap1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1d5f4bfc888c5p8	surfacePressurePa=0x1.72760ca70f288p16	representativeLowPressurePa=0x1.55d358cfdaae4p16	lowAirEnthalpyJm2=0x1.aae338ead0556p24	phase=UNSATURATED
+LEDGER	21888	OB1_DRY_DILUTE	Q_6500000.0	heatRemovedJm2=0x1.8cba8p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.8p-25	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.c3e1257ca9dc5p3	iterations=0
+CASE	21888	OB1_DRY_DILUTE	Q_8000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p22
+STATE	21888	OB1_DRY_DILUTE	Q_8000000.0	lowerDryKgM2=0x1.74cdf5ff1989cp10	lowerVapourKgM2=0x1.ea1fee235e0fap1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1c6046991c8b4p8	surfacePressurePa=0x1.72760ca70f288p16	representativeLowPressurePa=0x1.55d358cfdaae4p16	lowAirEnthalpyJm2=0x1.93ffd8ead0546p24	phase=UNSATURATED
+LEDGER	21888	OB1_DRY_DILUTE	Q_8000000.0	heatRemovedJm2=0x1.e848p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.0p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.a6b160eceeb4dp3	iterations=0
+CASE	21888	OB1_DRY_DILUTE	Q_1.0E7	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.312dp23
+STATE	21888	OB1_DRY_DILUTE	Q_1.0E7	lowerDryKgM2=0x1.74cdf5ff1989cp10	lowerVapourKgM2=0x1.ea1fee235e0fap1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1b0c3f69e1df4p8	surfacePressurePa=0x1.72760ca70f288p16	representativeLowPressurePa=0x1.55d358cfdaae4p16	lowAirEnthalpyJm2=0x1.757b58ead055p24	phase=UNSATURATED
+LEDGER	21888	OB1_DRY_DILUTE	Q_1.0E7	heatRemovedJm2=0x1.312dp23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.8p-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.82692a0a2cb02p3	iterations=0
+CASE	21888	OB1_DRY_DILUTE	Q_1.5E7	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.c9c38p23
+STATE	21888	OB1_DRY_DILUTE	Q_1.5E7	lowerDryKgM2=0x1.74cdf5ff1989cp10	lowerVapourKgM2=0x1.ea1fee235e0fap1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.17ba2d73cf313p8	surfacePressurePa=0x1.72760ca70f288p16	representativeLowPressurePa=0x1.55d358cfdaae4p16	lowAirEnthalpyJm2=0x1.293018ead0552p24	phase=UNSATURATED
+LEDGER	21888	OB1_DRY_DILUTE	Q_1.5E7	heatRemovedJm2=0x1.c9c38p23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-25	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.339abd5175b8dp3	iterations=0
+CASE	21888	OB1_DRY_DILUTE	warm_limit_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.7c004b559082ap24
+STATE	21888	OB1_DRY_DILUTE	warm_limit_minus_1	lowerDryKgM2=0x1.74cdf5ff1989cp10	lowerVapourKgM2=0x1.ea1fee235e0fap1	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.112666718ac31p8	surfacePressurePa=0x1.72760ca70f288p16	representativeLowPressurePa=0x1.55d358cfdaae4p16	lowAirEnthalpyJm2=0x1.24231b2a7fa32p23	phase=UNSATURATED
+LEDGER	21888	OB1_DRY_DILUTE	warm_limit_minus_1	heatRemovedJm2=0x1.7c004b559082ap24	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.cp-26	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.810d813a512c8p2	iterations=0
+CASE	21888	OB1_DRY_DILUTE	warm_limit_plus_1	UNKNOWN_MODEL_LIMIT	0x1.7c004d559082ap24
+CASE	21888	OB1_DRY_DILUTE	warm_limit_near	UNKNOWN_MODEL_LIMIT	0x1.7c004c559082ap24
+CASE	21888	OB1_DRY_DILUTE	huge_Q	UNKNOWN_MODEL_LIMIT	0x1.fffffffffffffp1023
+CASE	21888	OB1_DRY_DILUTE	tiny_Q	UNKNOWN_MODEL_LIMIT	0x0.0000000000001p-1022
+CASE	21888	OB1_DRY_DILUTE	sub_ulp_Q	UNKNOWN_MODEL_LIMIT	0x1.0p-29
+CASE	21888	OB1_DRY_DILUTE	missing_Q	UNKNOWN_INPUT	NA
+OB1REQ	21888	OB1_BALANCED	mi=0x1.9p5	qi=0x1.47ae147ae147bp-7	ti=0x1.2cp8	mo=0x1.ep4
+PARENT	21888	OB1_BALANCED	elapsedSeconds=86400	skinK=0x1.22a7eb08a146dp8	lowAirK=0x1.21109c3743af7p8	waterKgM2=0x1.f3916872b021p9	lowerDryKgM2=0x1.eb37d7fc66272p8	lowerVapourKgM2=0x1.ea1fee235e0fap1	upperDryKgM2=0x1.5735558cda56dp12	upperVapourKgM2=0x1.092cd0439ee8fp5	surfacePressurePa=0x1.4c276640a8c22p16	representativeLowPressurePa=0x1.42ac059ca77b1p16	skinEnthalpyJm2=0x1.9c7548381b511p26	lowAirEnthalpyJm2=0x1.0bac6eead053ep24	waterDepthM=0x1.ff8ec0f883344p-1	pilotWaterState=WET
+ANCHOR	21888	OB1_BALANCED	lowerDryKgM2=0x1.fef33f40e49cep8	lowerVapourKgM2=0x1.063625f21196bp2	lowAirK=0x1.2220d5be8ccc8p8	surfacePressurePa=0x1.4ceb884cf27c8p16	representativeLowPressurePa=0x1.430e16a2cc584p16	lowAirEnthalpyJm2=0x1.2349520730a7cp24
+CASE	21888	OB1_BALANCED	Q_0.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x0.0p0
+STATE	21888	OB1_BALANCED	Q_0.0	lowerDryKgM2=0x1.fef33f40e49cep8	lowerVapourKgM2=0x1.063625f21196bp2	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.2220d5be8ccc8p8	surfacePressurePa=0x1.4ceb884cf27c8p16	representativeLowPressurePa=0x1.430e16a2cc584p16	lowAirEnthalpyJm2=0x1.2349520730a7cp24	phase=UNSATURATED
+LEDGER	21888	OB1_BALANCED	Q_0.0	heatRemovedJm2=0x0.0p0	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x0.0p0	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.d830fa2f893d1p2	iterations=0
+CASE	21888	OB1_BALANCED	Q_100000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.86ap16
+STATE	21888	OB1_BALANCED	Q_100000.0	lowerDryKgM2=0x1.fef33f40e49cep8	lowerVapourKgM2=0x1.063625f21196bp2	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.21efb4e5a6484p8	surfacePressurePa=0x1.4ceb884cf27c8p16	representativeLowPressurePa=0x1.430e16a2cc584p16	lowAirEnthalpyJm2=0x1.21c2b20730a7ap24	phase=UNSATURATED
+LEDGER	21888	OB1_BALANCED	Q_100000.0	heatRemovedJm2=0x1.86ap16	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.0p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.d2582beee6e42p2	iterations=0
+CASE	21888	OB1_BALANCED	Q_4000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p21
+STATE	21888	OB1_BALANCED	Q_4000000.0	lowerDryKgM2=0x1.fef33f40e49cep8	lowerVapourKgM2=0x1.063625f21196bp2	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.1a73b3da88236p8	surfacePressurePa=0x1.4ceb884cf27c8p16	representativeLowPressurePa=0x1.430e16a2cc584p16	lowAirEnthalpyJm2=0x1.cc80a40e614f2p23	phase=UNSATURATED
+LEDGER	21888	OB1_BALANCED	Q_4000000.0	heatRemovedJm2=0x1.e848p21	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.8p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.1b5a782a056fcp2	iterations=0
+CASE	21888	OB1_BALANCED	Q_6500000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.8cba8p22
+STATE	21888	OB1_BALANCED	Q_6500000.0	lowerDryKgM2=0x1.fef33f40e49cep8	lowerVapourKgM2=0x1.d52eed79a2102p1	suspendedLiquidKgM2=0x1.b9eaf35408eap-2	lowAirK=0x1.17b64c81733bap8	surfacePressurePa=0x1.4ceb884cf27c8p16	representativeLowPressurePa=0x1.430e16a2cc584p16	lowAirEnthalpyJm2=0x1.8035640e614f4p23	phase=SATURATED_LIQUID
+LEDGER	21888	OB1_BALANCED	Q_6500000.0	heatRemovedJm2=0x1.8cba8p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.0p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.d52eed79a2102p1	iterations=48
+CASE	21888	OB1_BALANCED	Q_8000000.0	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.e848p22
+STATE	21888	OB1_BALANCED	Q_8000000.0	lowerDryKgM2=0x1.fef33f40e49cep8	lowerVapourKgM2=0x1.aba0a8ae7499cp1	suspendedLiquidKgM2=0x1.832e8cd6ba4e8p-1	lowAirK=0x1.1662d383516bdp8	surfacePressurePa=0x1.4ceb884cf27c8p16	representativeLowPressurePa=0x1.430e16a2cc584p16	lowAirEnthalpyJm2=0x1.526ea40e614f7p23	phase=SATURATED_LIQUID
+LEDGER	21888	OB1_BALANCED	Q_8000000.0	heatRemovedJm2=0x1.e848p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.0p-29	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.aba0a8ae7499cp1	iterations=48
+CASE	21888	OB1_BALANCED	Q_1.0E7	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.312dp23
+STATE	21888	OB1_BALANCED	Q_1.0E7	lowerDryKgM2=0x1.fef33f40e49cep8	lowerVapourKgM2=0x1.76dfa7794eb0fp1	suspendedLiquidKgM2=0x1.2b1948d5a8f8ep0	lowAirK=0x1.148678d398dcfp8	surfacePressurePa=0x1.4ceb884cf27c8p16	representativeLowPressurePa=0x1.430e16a2cc584p16	lowAirEnthalpyJm2=0x1.1565a40e614f6p23	phase=SATURATED_LIQUID
+LEDGER	21888	OB1_BALANCED	Q_1.0E7	heatRemovedJm2=0x1.312dp23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.0p-28	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.76dfa7794eb0fp1	iterations=48
+CASE	21888	OB1_BALANCED	Q_1.5E7	UNKNOWN_MODEL_LIMIT	0x1.c9c38p23
+CASE	21888	OB1_BALANCED	dew_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.182044c6ecde6p22
+STATE	21888	OB1_BALANCED	dew_minus_1	lowerDryKgM2=0x1.fef33f40e49cep8	lowerVapourKgM2=0x1.063625f21196bp2	suspendedLiquidKgM2=0x0.0p0	lowAirK=0x1.19520c9fce983p8	surfacePressurePa=0x1.4ceb884cf27c8p16	representativeLowPressurePa=0x1.430e16a2cc584p16	lowAirEnthalpyJm2=0x1.ba8281aaeaep23	phase=UNSATURATED
+LEDGER	21888	OB1_BALANCED	dew_minus_1	heatRemovedJm2=0x1.182044c6ecde6p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=-0x1.4p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.06362836f69b6p2	iterations=0
+CASE	21888	OB1_BALANCED	dew_plus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.18204cc6ecde6p22
+STATE	21888	OB1_BALANCED	dew_plus_1	lowerDryKgM2=0x1.fef33f40e49cep8	lowerVapourKgM2=0x1.063624fa0e768p2	suspendedLiquidKgM2=0x1.f006406p-23	lowAirK=0x1.19520c71dd2a5p8	surfacePressurePa=0x1.4ceb884cf27c8p16	representativeLowPressurePa=0x1.430e16a2cc584p16	lowAirEnthalpyJm2=0x1.ba827daaeae0cp23	phase=SATURATED_LIQUID
+LEDGER	21888	OB1_BALANCED	dew_plus_1	heatRemovedJm2=0x1.18204cc6ecde6p22	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.cp-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.063624fa0e768p2	iterations=48
+CASE	21888	OB1_BALANCED	dew_near	UNKNOWN_MODEL_LIMIT	0x1.182048c6ecde6p22
+CASE	21888	OB1_BALANCED	warm_limit_minus_1	CONDITIONAL_WARM_PHASE_EXPERIMENT	0x1.976e807662372p23
+STATE	21888	OB1_BALANCED	warm_limit_minus_1	lowerDryKgM2=0x1.fef33f40e49cep8	lowerVapourKgM2=0x1.25d68d3816fep1	suspendedLiquidKgM2=0x1.cd2b7d58185ecp0	lowAirK=0x1.112666782887cp8	surfacePressurePa=0x1.4ceb884cf27c8p16	representativeLowPressurePa=0x1.430e16a2cc584p16	lowAirEnthalpyJm2=0x1.5e48472ffe315p22	phase=SATURATED_LIQUID
+LEDGER	21888	OB1_BALANCED	warm_limit_minus_1	heatRemovedJm2=0x1.976e807662372p23	dryResidualKgM2=0x0.0p0	waterResidualKgM2=0x0.0p0	enthalpyResidualJm2=0x1.0p-27	surfacePressureResidualPa=0x0.0p0	representativePressureResidualPa=0x0.0p0	equilibriumCapacityKgM2=0x1.25d68d3816fep1	iterations=48
+CASE	21888	OB1_BALANCED	warm_limit_plus_1	UNKNOWN_MODEL_LIMIT	0x1.976e847662372p23
+CASE	21888	OB1_BALANCED	warm_limit_near	UNKNOWN_MODEL_LIMIT	0x1.976e827662372p23
+CASE	21888	OB1_BALANCED	huge_Q	UNKNOWN_MODEL_LIMIT	0x1.fffffffffffffp1023
+CASE	21888	OB1_BALANCED	tiny_Q	UNKNOWN_MODEL_LIMIT	0x0.0000000000001p-1022
+CASE	21888	OB1_BALANCED	sub_ulp_Q	UNKNOWN_MODEL_LIMIT	0x1.0p-30
+CASE	21888	OB1_BALANCED	missing_Q	UNKNOWN_INPUT	NA
+PREP_REJECT	21888	boundary_limit	UNKNOWN_MODEL_LIMIT
+PREP_REJECT	21888	boundary_missing	UNKNOWN_INPUT
+REJECT	21888/boundary_bad	IllegalArgumentException
+REJECT	21888/null_boundary_request	IllegalArgumentException
+REJECT	same_source_different_scope	IllegalArgumentException
+REJECT	copied_source_different_scope	IllegalArgumentException
+REJECT	own_OB1_foreign_same_source_scope	IllegalArgumentException
+REJECT	own_OB1_foreign_copied_source_scope	IllegalArgumentException
+REJECT	wrong_seed_claim_actual	IllegalArgumentException
+REJECT	wrong_seed_true_rev	IllegalArgumentException
+REJECT	changed_parent_rev	IllegalArgumentException
+REJECT	null_rev	IllegalArgumentException
+REJECT	null_source	IllegalArgumentException
+REJECT	unapproved_site	IllegalArgumentException
+INDEPENDENT_OB2_PASS	cases=160	checks=1267
