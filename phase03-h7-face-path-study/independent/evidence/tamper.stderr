@@ -1,0 +1,4 @@
+Exception in thread "main" java.lang.AssertionError: fixed complete H6 evidence SHA
+	at tw.experiment.H7FacePathActualGate.ck(H7FacePathActualGate.java:27)
+	at tw.experiment.H7FacePathActualGate.fixture(H7FacePathActualGate.java:78)
+	at tw.experiment.H7FacePathActualGate.main(H7FacePathActualGate.java:191)

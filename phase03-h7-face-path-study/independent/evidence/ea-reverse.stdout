@@ -1,0 +1,4 @@
+SEED 6542668978087074185 actualCells=1024 diagonal=900 cardinal=0 terminalWithoutReceiver=124 contWeak=900 contStrict=900 bothContWeak=900 wholeWeak=900 wholeStrict=409 bothWholeWeak=900 wholeHasFlatNoStrict=491 wholeHidesContinuousBarrier=0 diagonalAcrossTile=59 actualWater=UNKNOWN
+SEED 42 actualCells=1024 diagonal=454 cardinal=445 terminalWithoutReceiver=125 contWeak=452 contStrict=452 bothContWeak=430 wholeWeak=454 wholeStrict=158 bothWholeWeak=448 wholeHasFlatNoStrict=296 wholeHidesContinuousBarrier=2 diagonalAcrossTile=22 actualWater=UNKNOWN
+CONTROLLED pathCases=10 no actual ground/water for missing/empty/max sentinel
+PASS H7 actualColumns=2048 diagonalEdges=1354 pathOptions=2708 H6BothLayoutsExact checks=40342 invalid=7 LOCAL_GEOMETRY_ONLY NO_ACTUAL_WATER

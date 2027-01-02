@@ -1,0 +1,9 @@
+source105+fixture43+class456 PASS; parent 495 new 5 unique 500
+ea-forward all 3 actual output TSV exact
+ea-reverse all 3 actual output TSV exact
+da-forward all 3 actual output TSV exact
+da-reverse all 3 actual output TSV exact
+bad fixture append LF rejected before output
+paths independent fields 37912 exact rows 2708
+edges independent fields 13540 exact rows 1354
+controlled fields 60 exact, no real H0 claim

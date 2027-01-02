@@ -1,0 +1,7 @@
+javac 21.0.13.1
+PAYLOAD_OK 105 sources 43 fixtures
+COMPILED core 36
+COMPILED research-verification 69
+CLASS_ORIGINS_DISJOINT 259 197
+CLASSES_MATCH 456 exact previously witnessed bytes
+UNIQUE_RUNTIME 500
