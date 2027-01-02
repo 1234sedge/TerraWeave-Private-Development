@@ -1,0 +1,159 @@
+{
+  "schema": "TW-I2-CHUNK-ORACLE-1",
+  "purpose": "SOURCE_ONLY_RESEARCH_HOLD",
+  "parentCommit": "6618dd4fe242617b7a76853925d4ec779fb42d2c",
+  "styleCommit": "52dcf316bbe0a254189f32a568cdd952ad2a45ce",
+  "profile": {
+    "identity": "09-public-macro-map",
+    "dimension": "overworld",
+    "profileVersion": "S1a-test-overworld-v1",
+    "minY": -64,
+    "maxYExclusive": 320,
+    "seaReferenceY": 63,
+    "epoch": "0",
+    "sourceStage": "RESEARCH_INITIAL_SURFACE_H0",
+    "producerVersion": "s1b1-c1-sea-anchored-h0-v1|fluxdetail-macro-grid4-v1|identity=0x1.4p7|width=0x1.0p6|upper=0x1.3p8",
+    "producerVersionNote": "Expected exact source value for these locked rules/profile; match full candidate identity and actual TSV. Not a permission."
+  },
+  "rules": [
+    "reference",
+    "tw-style-b2b:15a03b0977671cabc6e2a11d5c872c0d6fb53473367c3f5807243548ad274e7c"
+  ],
+  "windows": [
+    {
+      "seed": "6542668978087074185",
+      "chunkX": [
+        511,
+        512
+      ],
+      "chunkZ": [
+        -705,
+        -704
+      ],
+      "anchor": [
+        8192,
+        -11264
+      ]
+    },
+    {
+      "seed": "42",
+      "chunkX": [
+        -1441,
+        -1440
+      ],
+      "chunkZ": [
+        -673,
+        -672
+      ],
+      "anchor": [
+        -23040,
+        -10752
+      ]
+    }
+  ],
+  "rows": 4096,
+  "chunkSize": 16,
+  "coordinateSystem": {
+    "absoluteX": "16L*chunkX+localX",
+    "absoluteZ": "16L*chunkZ+localZ",
+    "localRangeInclusive": [
+      0,
+      15
+    ],
+    "chunkRangeInclusive": [
+      -1875000,
+      1874999
+    ],
+    "inverse": "floorDiv(x,16),floorMod(x,16)",
+    "publicResearchPointRangeInclusive": [
+      -30000000,
+      30000000
+    ],
+    "modelCoordinates": "modelX=2.0*absoluteX; modelZ=2.0*absoluteZ (separate model units)"
+  },
+  "tsv": {
+    "encoding": "UTF-8",
+    "separator": "TAB",
+    "newline": "LF",
+    "header": [
+      "identity",
+      "seed",
+      "dimension",
+      "rules",
+      "profileVersion",
+      "minY",
+      "maxYExclusive",
+      "seaReferenceY",
+      "producerVersion",
+      "epoch",
+      "chunkX",
+      "chunkZ",
+      "localX",
+      "localZ",
+      "absoluteX",
+      "absoluteZ",
+      "macroStage",
+      "macroVersion",
+      "macroMode",
+      "macroYHex",
+      "H0Stage",
+      "H0Status",
+      "H0YHex",
+      "firstFreeSolidBoundary",
+      "highestSolidCandidate",
+      "actualWater",
+      "waterHead",
+      "waterCount",
+      "highestWater",
+      "actualMaterial",
+      "MCHeightmap",
+      "placement"
+    ],
+    "canonicalOrder": "Gold then 42; reference then B2b; NW NE SW SE chunks; localZ outer localX inner",
+    "requiredRowKey": [
+      "identity",
+      "seed",
+      "dimension",
+      "rules",
+      "profileVersion",
+      "minY",
+      "maxYExclusive",
+      "seaReferenceY",
+      "producerVersion",
+      "epoch",
+      "absoluteX",
+      "absoluteZ"
+    ],
+    "numbers": "seed signed decimal string; Y continuous Java Double.toHexString; integral coordinates and boundaries decimal; absent optional literal NA, never numeric zero"
+  },
+  "geometricSemantics": {
+    "H0YHex": "continuous natural solid top; not actual final height, not actual air",
+    "firstFreeSolidBoundary": "SurfaceContract.discretize actual firstAirAboveSolidY=ceil(H0); legal minY..maxYExclusive inclusive; not guaranteed air",
+    "highestSolidCandidate": "firstFreeSolidBoundary-1 unless empty at minY; legal minY..maxYExclusive-1 inclusive; NA if no solid",
+    "actualWater": "UNKNOWN (head/count/highest NA)",
+    "actualMaterial": "UNKNOWN",
+    "MCHeightmap": "UNVERIFIED",
+    "placement": "HOLD",
+    "requiredAuthenticity": "Only the actual AirReferenceScope sample bed and water; same-revision caller-injected candidate may pass arithmetic conversion but does not grant authority."
+  },
+  "negativeYControl": {
+    "seed": "42",
+    "absoluteX": -9168,
+    "absoluteZ": -6244,
+    "chunkX": -573,
+    "chunkZ": -391,
+    "localX": 0,
+    "localZ": 12,
+    "H0YHex": "-0x1.a1fe30c90bb62p5",
+    "firstFreeSolidBoundary": -52,
+    "highestSolidCandidate": -53,
+    "incompatibleProfileMinY0": "UNREPRESENTABLE_DATUM and no WholeBlocks"
+  },
+  "releaseGatesNotProved": [
+    "actual Minecraft mapped API/ChunkPos/heightmap predicate and encoding",
+    "runtime dimension/owner/persisted metadata",
+    "block placement and FULL output",
+    "natural water/materials",
+    "restart/NBT/performance"
+  ]
+}

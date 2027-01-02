@@ -1,0 +1,50 @@
+[
+  {
+    "path": "phase03-chunk-contract-study/experiment/final/da-forward.tsv",
+    "sha256": "a1cee49e7a647af97fc4b99f41e652b3038abb870874964f9b0b04fcdf020208",
+    "size": 1762113,
+    "included_canonical": false
+  },
+  {
+    "path": "phase03-chunk-contract-study/experiment/final/da-reverse.tsv",
+    "sha256": "a1cee49e7a647af97fc4b99f41e652b3038abb870874964f9b0b04fcdf020208",
+    "size": 1762113,
+    "included_canonical": false
+  },
+  {
+    "path": "phase03-chunk-contract-study/experiment/final/ea-forward.tsv",
+    "sha256": "a1cee49e7a647af97fc4b99f41e652b3038abb870874964f9b0b04fcdf020208",
+    "size": 1762113,
+    "included_canonical": true
+  },
+  {
+    "path": "phase03-chunk-contract-study/experiment/final/ea-reverse.tsv",
+    "sha256": "a1cee49e7a647af97fc4b99f41e652b3038abb870874964f9b0b04fcdf020208",
+    "size": 1762113,
+    "included_canonical": false
+  },
+  {
+    "path": "phase03-chunk-contract-study/independent/evidence/replay-da-forward.tsv",
+    "sha256": "a1cee49e7a647af97fc4b99f41e652b3038abb870874964f9b0b04fcdf020208",
+    "size": 1762113,
+    "included_canonical": false
+  },
+  {
+    "path": "phase03-chunk-contract-study/independent/evidence/replay-da-reverse.tsv",
+    "sha256": "a1cee49e7a647af97fc4b99f41e652b3038abb870874964f9b0b04fcdf020208",
+    "size": 1762113,
+    "included_canonical": false
+  },
+  {
+    "path": "phase03-chunk-contract-study/independent/evidence/replay-ea-forward.tsv",
+    "sha256": "a1cee49e7a647af97fc4b99f41e652b3038abb870874964f9b0b04fcdf020208",
+    "size": 1762113,
+    "included_canonical": false
+  },
+  {
+    "path": "phase03-chunk-contract-study/independent/evidence/replay-ea-reverse.tsv",
+    "sha256": "a1cee49e7a647af97fc4b99f41e652b3038abb870874964f9b0b04fcdf020208",
+    "size": 1762113,
+    "included_canonical": false
+  }
+]

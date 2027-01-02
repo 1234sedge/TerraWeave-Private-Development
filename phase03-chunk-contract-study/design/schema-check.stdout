@@ -1,0 +1,1 @@
+SCHEMA_PASS rows=4096 fullChunks=16 columnsEach=256 identity/coords/enum/hex/NA/order verified; source-only no runtime

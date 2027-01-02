@@ -1,0 +1,4 @@
+SEED 6542668978087074185 columnsPerRule=1024 H0Changed=1024 boundaryChanged=1024 deltaMin=-0x1.400000000004p2 deltaMax=-0x1.3ffffffffffep2 anchor=0x1.14f3643935a8bp7->0x1.0af3643935a8bp7 actualWater=UNKNOWN material=UNKNOWN MCHeightmaps=UNVERIFIED
+SEED 42 columnsPerRule=1024 H0Changed=1024 boundaryChanged=1024 deltaMin=-0x1.4p2 deltaMax=-0x1.4p2 anchor=0x1.a4353d71e3a07p6->0x1.90353d71e3a07p6 actualWater=UNKNOWN material=UNKNOWN MCHeightmaps=UNVERIFIED
+NEGATIVE_ACTUAL x=-9168 z=-6244 top=-0x1.a1fe30c90bb62p5 firstFree=-52 highestSolid=-53 nonnegativeProfile=UNREPRESENTABLE_DATUM noRuntimeHeightmap
+PASS I2 actualOwnerColumns=4096 chunksPerSeedRule=4 checks=41263 invalid=38 HOLD

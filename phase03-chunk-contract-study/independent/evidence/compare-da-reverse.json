@@ -1,0 +1,9 @@
+{
+  "rows": 4096,
+  "fieldChecks": 126976,
+  "macroStageDistinct": [
+    "MACRO_HEIGHT_GRID4"
+  ],
+  "shaOracle": "ee61706281a38cc25ddea763748340cc5dc20fd2fd87b292819b87f2b656a692",
+  "shaCandidate": "a1cee49e7a647af97fc4b99f41e652b3038abb870874964f9b0b04fcdf020208"
+}

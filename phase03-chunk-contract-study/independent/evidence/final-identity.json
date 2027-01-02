@@ -1,0 +1,16 @@
+{
+  "lock_sha256": "b3c5746e9daf638477f574adb5dcfb7061bca40cd898fdd0b5400922299b69c3",
+  "frozen_sources_exact": 105,
+  "frozen_fixtures_exact": 43,
+  "frozen_classes_original": 456,
+  "I1_runtime": 487,
+  "new_independent_and_author_classes": 5,
+  "disjoint_runtime_class_sets": true,
+  "original_difference": [
+    "tw/core/WorldKey.class",
+    "tw/geo/NonVolcanicMacro.class"
+  ],
+  "author_gate_byte_identical": 2,
+  "author_source_sha256": "57b82ef499540d0e8f99c6f29e83e9ccfd130414fba6bbb195815fce34b3ed73",
+  "total_class_files": 492
+}
