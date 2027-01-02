@@ -1,0 +1,1 @@
+First author replay wrapper did not create required output dir; NoSuchFileException for halo.tsv exit1. The H0 gate requires absent output dir but this gate requires present. Corrected existing dir, no test/source modification.

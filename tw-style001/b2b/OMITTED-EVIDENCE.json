@@ -1,0 +1,68 @@
+[
+  {
+    "path": "tw-style001/b2b/experiment/legacy-complete/gate-logs/s2-marine-partition-risk-reverse.stdout",
+    "bytes": 410706,
+    "sha256": "a32ef284ad07a1a4f9e0ae6d2e046cbacb6253a65c07976cb104000e4d43b43f",
+    "reason": "legacy or repetitive evidence, retained local and reconstructable"
+  },
+  {
+    "path": "tw-style001/b2b/experiment/legacy-complete/gate-logs/s2-marine-partition-risk.stdout",
+    "bytes": 410706,
+    "sha256": "a32ef284ad07a1a4f9e0ae6d2e046cbacb6253a65c07976cb104000e4d43b43f",
+    "reason": "legacy or repetitive evidence, retained local and reconstructable"
+  },
+  {
+    "path": "tw-style001/b2b/experiment/legacy-complete/gate-logs/s2-native-datum-reverse.stdout",
+    "bytes": 402644,
+    "sha256": "b38d3527e402712642be306cdb7f5ea353b120cc8ba3de2454d21abb635c507c",
+    "reason": "legacy or repetitive evidence, retained local and reconstructable"
+  },
+  {
+    "path": "tw-style001/b2b/experiment/legacy-complete/gate-logs/s2-native-datum.stdout",
+    "bytes": 402644,
+    "sha256": "b38d3527e402712642be306cdb7f5ea353b120cc8ba3de2454d21abb635c507c",
+    "reason": "legacy or repetitive evidence, retained local and reconstructable"
+  },
+  {
+    "path": "tw-style001/b2b/experiment/legacy-pilot/old-solar.stdout",
+    "bytes": 824595,
+    "sha256": "0ec7bc08a1555cec83f7aa97989984bc6d47fad1f9a99a69abe31b124fb518f7",
+    "reason": "legacy or repetitive evidence, retained local and reconstructable"
+  },
+  {
+    "path": "tw-style001/b2b/independent/old-h0-final/actual-h0-research.tsv",
+    "bytes": 9906973,
+    "sha256": "ef5d8c9840eb1bdf06a0b8fb821153eb4be58afae17cfd4d6061c2cf28dbe650",
+    "reason": "prior large evidence reproduced or duplicate output; original retained in isolated workspace and historical evidence references"
+  },
+  {
+    "path": "tw-style001/b2b/experiment/legacy-complete/s1b2a-evidence/actual-h0-additions.tsv",
+    "bytes": 8825603,
+    "sha256": "d7ef24999513e001309333a7bdc690f4f2b0daac80bfc654f5a794cf62534d8d",
+    "reason": "prior large evidence reproduced or duplicate output; original retained in isolated workspace and historical evidence references"
+  },
+  {
+    "path": "tw-style001/b2b/experiment/legacy-complete/s2a-evidence/actual-topology.tsv",
+    "bytes": 7878601,
+    "sha256": "210585499504a9ba4fa8f5862d880153c8ceedea0a2f4acab2dad2dbec7754ee",
+    "reason": "prior large evidence reproduced or duplicate output; original retained in isolated workspace and historical evidence references"
+  },
+  {
+    "path": "tw-style001/b2b/experiment/legacy-complete/s1a-evidence/actual-macro-priors.tsv",
+    "bytes": 2399855,
+    "sha256": "58a660d54b3ce3f8db0faf193e7c8e84926d1c45b29fbadc2dc13c358c6d62bb",
+    "reason": "prior large evidence reproduced or duplicate output; original retained in isolated workspace and historical evidence references"
+  },
+  {
+    "path": "tw-style001/b2b/experiment/legacy-complete/s1b1-evidence/actual-h0-research.tsv",
+    "bytes": 9906973,
+    "sha256": "ef5d8c9840eb1bdf06a0b8fb821153eb4be58afae17cfd4d6061c2cf28dbe650",
+    "reason": "prior large evidence reproduced or duplicate output; original retained in isolated workspace and historical evidence references"
+  },
+  {
+    "path": "tw-style001/b2b/experiment/legacy-complete/s1b2b-evidence/actual-h0-additions.tsv",
+    "bytes": 1089473,
+    "sha256": "ab1269911ed5e370dcff901f93e29319e6bfba3b125c84c7211567acd7388ddb",
+    "reason": "prior large evidence reproduced or duplicate output; original retained in isolated workspace and historical evidence references"
+  }
+]

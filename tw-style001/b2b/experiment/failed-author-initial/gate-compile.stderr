@@ -1,0 +1,16 @@
+tw-style001/b2b/experiment/src/tw/geo/HillRuleActualGate.java:134: error: cannot find symbol
+                &&ah.water().continuousWaterTopY().isEmpty()&&bh.water().continuousWaterTopY().isEmpty(),"water unmodeled");
+                            ^
+  symbol:   method continuousWaterTopY()
+  location: class WaterCandidate
+tw-style001/b2b/experiment/src/tw/geo/HillRuleActualGate.java:134: error: cannot find symbol
+                &&ah.water().continuousWaterTopY().isEmpty()&&bh.water().continuousWaterTopY().isEmpty(),"water unmodeled");
+                                                                        ^
+  symbol:   method continuousWaterTopY()
+  location: class WaterCandidate
+tw-style001/b2b/experiment/src/tw/geo/HillRuleActualGate.java:273: error: cannot find symbol
+            var p=profile(k);var m=mapping(p);var priors=SurfaceContract.samplePriors(p,cols);
+                                                         ^
+  symbol:   variable SurfaceContract
+  location: class HillRuleActualGate
+3 errors

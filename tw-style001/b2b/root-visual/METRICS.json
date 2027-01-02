@@ -1,0 +1,36 @@
+{
+  "sourceSHA256": "9f3cc3714755559402e8b12aa6f8dd20c43132c47cf83f165da56531451b17ac",
+  "scope": "actual H0 samples, no water/material/biome; test two fixed windows, no aesthetics claim",
+  "windows": {
+    "6542668978087074185": {
+      "count": 81,
+      "changed": 54,
+      "minDelta": -2.5472242662933695,
+      "maxDelta": 0.0,
+      "oldRange": 93.39593506011815,
+      "newRange": 92.01922593279193,
+      "bounds": [
+        -18880.0,
+        -17856.0,
+        21056.0,
+        22080.0
+      ],
+      "pitch": 128
+    },
+    "42": {
+      "count": 81,
+      "changed": 31,
+      "minDelta": -0.1866000588154293,
+      "maxDelta": 0.0,
+      "oldRange": 132.93352823102634,
+      "newRange": 132.87649562628906,
+      "bounds": [
+        -15808.0,
+        -14784.0,
+        -18880.0,
+        -17856.0
+      ],
+      "pitch": 128
+    }
+  }
+}

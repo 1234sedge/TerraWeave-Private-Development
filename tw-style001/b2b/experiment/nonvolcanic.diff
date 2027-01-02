@@ -1,0 +1,18 @@
+--- pilot-root/payload/src/core/tw/geo/NonVolcanicMacro.java
++++ tw-style001/b2b/experiment/overlay/tw/geo/NonVolcanicMacro.java
+@@ -79,7 +79,14 @@
+             double burial=1.0-.50*Math.max(forelandB,coastal),sutHills=smoothstep(.25,.75,sut.wide())*burial;
+             double uplHills=.6*upl*(1-cratExt)*(1-sed),pv=Math.max(sutHills,uplHills);
+             hillProv=pv*land*smoothstep(.62,.90,c)*(1-.5*crat)*(1-smoothstep(40,140,mtn));
+-            if(hillProv>0)hillRel=hillProv*100*.20;
++            if(hillProv>0){
++                hillRel=hillProv*100*.20;
++                // The effective component belongs to the same full source
++                // WorldKey on normal, climate-support and guarded-center paths.
++                // Legacy arithmetic is preserved; no second compose/cap.
++                double scale=tw.core.HillResearchRule.scaleFor(sag.world());
++                if(scale!=1.0)hillRel*=scale;
++            }
+         }
+         double paleoThick=0.0,paleoShelf=smoothstep(.34,.72,cBase);
+         if(paleoShelf>1e-4&&sut.wide()>1e-4){

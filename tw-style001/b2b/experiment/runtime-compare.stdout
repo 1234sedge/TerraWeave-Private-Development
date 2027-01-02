@@ -1,0 +1,13 @@
+CANDIDATE_RECOMPILE_EXACT 13
+FROZEN_CLASSES_UNCHANGED 454/456
+CHANGED_OLD 2
+tw/core/WorldKey.class
+tw/geo/NonVolcanicMacro.class
+ADDED 7
+tw/core/HillResearchRule.class
+tw/geo/HillRuleActualGate$Halo.class
+tw/geo/HillRuleActualGate$Pair.class
+tw/geo/HillRuleActualGate$Position.class
+tw/geo/HillRuleActualGate$Read.class
+tw/geo/HillRuleActualGate$Site.class
+tw/geo/HillRuleActualGate.class

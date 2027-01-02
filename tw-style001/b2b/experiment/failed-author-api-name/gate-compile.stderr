@@ -1,0 +1,11 @@
+tw-style001/b2b/experiment/src/tw/geo/HillRuleActualGate.java:137: error: cannot find symbol
+                &&ah.water().waterTopY().isEmpty()&&bh.water().waterTopY().isEmpty(),"water unmodeled");
+                            ^
+  symbol:   method waterTopY()
+  location: class WaterCandidate
+tw-style001/b2b/experiment/src/tw/geo/HillRuleActualGate.java:137: error: cannot find symbol
+                &&ah.water().waterTopY().isEmpty()&&bh.water().waterTopY().isEmpty(),"water unmodeled");
+                                                              ^
+  symbol:   method waterTopY()
+  location: class WaterCandidate
+2 errors

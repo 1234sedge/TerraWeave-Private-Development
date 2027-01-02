@@ -1,0 +1,31 @@
+{
+  "points": 634,
+  "old_B2a_fields_exact": 1905,
+  "old_native_grid_fields_exact": 924,
+  "old_native_visible_fields_exact": 168,
+  "strata": {
+    "6542668978087074185": {
+      "n": 361,
+      "hill": 65,
+      "raw": 65,
+      "grid": 66,
+      "grid_delta_min": -5.0,
+      "grid_delta_max": 0.0,
+      "raw_cross_datum": 0,
+      "grid_cross_datum": 0,
+      "core_change": 0
+    },
+    "42": {
+      "n": 273,
+      "hill": 73,
+      "raw": 73,
+      "grid": 73,
+      "grid_delta_min": -5.0,
+      "grid_delta_max": 0.0,
+      "raw_cross_datum": 0,
+      "grid_cross_datum": 0,
+      "core_change": 1
+    }
+  },
+  "summary": "PASS points=634 checks=33464 invalid=18 hill=138 center=138 full=138 grid=139 h0=87/228 visible=6/39 coreCases=16 coreCentres=18 coreCentreChanges=2 climate=23/36 halo=0/128 haloGuardChanges=0 maxErr=0x1.0p-44 maxCoreErr=0x0.0p0"
+}

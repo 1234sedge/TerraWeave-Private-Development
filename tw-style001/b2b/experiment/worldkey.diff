@@ -1,0 +1,9 @@
+--- pilot-root/payload/src/core/tw/core/WorldKey.java
++++ tw-style001/b2b/experiment/overlay/tw/core/WorldKey.java
+@@ -5,5 +5,6 @@
+     public WorldKey {
+         if (identity == null || identity.isBlank() || dimension == null || dimension.isBlank()
+                 || rules == null || rules.isBlank()) throw new IllegalArgumentException("world identity");
++        HillResearchRule.validate(rules);
+     }
+ }

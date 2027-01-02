@@ -1,0 +1,11 @@
+{
+  "frozen_sources": 105,
+  "frozen_fixtures": 43,
+  "frozen_classes": 456,
+  "changed_old_runtime": [
+    "tw/core/WorldKey.class",
+    "tw/geo/NonVolcanicMacro.class"
+  ],
+  "author_classes_bit_equal": 13,
+  "runtime_classes": 465
+}
