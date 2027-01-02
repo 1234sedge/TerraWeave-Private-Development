@@ -1,0 +1,744 @@
+{
+  "controlled_not_external_data": true,
+  "examples": [
+    {
+      "date": "2024-02",
+      "scale_m_per_block": 1,
+      "days": 29,
+      "assumed_rate_m_per_day": "0",
+      "exact_m3": "0",
+      "quantum_m3": "1/256",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2024-02",
+      "scale_m_per_block": 1,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.0001",
+      "exact_m3": "29/10000",
+      "quantum_m3": "1/256",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "29/10000"
+    },
+    {
+      "date": "2024-02",
+      "scale_m_per_block": 1,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.001",
+      "exact_m3": "29/1000",
+      "quantum_m3": "1/256",
+      "whole_quanta": 7,
+      "unassigned_remainder_m3": "53/32000"
+    },
+    {
+      "date": "2024-02",
+      "scale_m_per_block": 1,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.1",
+      "exact_m3": "29/10",
+      "quantum_m3": "1/256",
+      "whole_quanta": 742,
+      "unassigned_remainder_m3": "1/640"
+    },
+    {
+      "date": "2024-02",
+      "scale_m_per_block": 1,
+      "days": 29,
+      "assumed_rate_m_per_day": "1",
+      "exact_m3": "29",
+      "quantum_m3": "1/256",
+      "whole_quanta": 7424,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2024-02",
+      "scale_m_per_block": 1,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.00390625",
+      "exact_m3": "29/256",
+      "quantum_m3": "1/256",
+      "whole_quanta": 29,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2023-02",
+      "scale_m_per_block": 1,
+      "days": 28,
+      "assumed_rate_m_per_day": "0",
+      "exact_m3": "0",
+      "quantum_m3": "1/256",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2023-02",
+      "scale_m_per_block": 1,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.0001",
+      "exact_m3": "7/2500",
+      "quantum_m3": "1/256",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "7/2500"
+    },
+    {
+      "date": "2023-02",
+      "scale_m_per_block": 1,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.001",
+      "exact_m3": "7/250",
+      "quantum_m3": "1/256",
+      "whole_quanta": 7,
+      "unassigned_remainder_m3": "21/32000"
+    },
+    {
+      "date": "2023-02",
+      "scale_m_per_block": 1,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.1",
+      "exact_m3": "14/5",
+      "quantum_m3": "1/256",
+      "whole_quanta": 716,
+      "unassigned_remainder_m3": "1/320"
+    },
+    {
+      "date": "2023-02",
+      "scale_m_per_block": 1,
+      "days": 28,
+      "assumed_rate_m_per_day": "1",
+      "exact_m3": "28",
+      "quantum_m3": "1/256",
+      "whole_quanta": 7168,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2023-02",
+      "scale_m_per_block": 1,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.00390625",
+      "exact_m3": "7/64",
+      "quantum_m3": "1/256",
+      "whole_quanta": 28,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2000-02",
+      "scale_m_per_block": 1,
+      "days": 29,
+      "assumed_rate_m_per_day": "0",
+      "exact_m3": "0",
+      "quantum_m3": "1/256",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2000-02",
+      "scale_m_per_block": 1,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.0001",
+      "exact_m3": "29/10000",
+      "quantum_m3": "1/256",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "29/10000"
+    },
+    {
+      "date": "2000-02",
+      "scale_m_per_block": 1,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.001",
+      "exact_m3": "29/1000",
+      "quantum_m3": "1/256",
+      "whole_quanta": 7,
+      "unassigned_remainder_m3": "53/32000"
+    },
+    {
+      "date": "2000-02",
+      "scale_m_per_block": 1,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.1",
+      "exact_m3": "29/10",
+      "quantum_m3": "1/256",
+      "whole_quanta": 742,
+      "unassigned_remainder_m3": "1/640"
+    },
+    {
+      "date": "2000-02",
+      "scale_m_per_block": 1,
+      "days": 29,
+      "assumed_rate_m_per_day": "1",
+      "exact_m3": "29",
+      "quantum_m3": "1/256",
+      "whole_quanta": 7424,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2000-02",
+      "scale_m_per_block": 1,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.00390625",
+      "exact_m3": "29/256",
+      "quantum_m3": "1/256",
+      "whole_quanta": 29,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "1900-02",
+      "scale_m_per_block": 1,
+      "days": 28,
+      "assumed_rate_m_per_day": "0",
+      "exact_m3": "0",
+      "quantum_m3": "1/256",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "1900-02",
+      "scale_m_per_block": 1,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.0001",
+      "exact_m3": "7/2500",
+      "quantum_m3": "1/256",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "7/2500"
+    },
+    {
+      "date": "1900-02",
+      "scale_m_per_block": 1,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.001",
+      "exact_m3": "7/250",
+      "quantum_m3": "1/256",
+      "whole_quanta": 7,
+      "unassigned_remainder_m3": "21/32000"
+    },
+    {
+      "date": "1900-02",
+      "scale_m_per_block": 1,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.1",
+      "exact_m3": "14/5",
+      "quantum_m3": "1/256",
+      "whole_quanta": 716,
+      "unassigned_remainder_m3": "1/320"
+    },
+    {
+      "date": "1900-02",
+      "scale_m_per_block": 1,
+      "days": 28,
+      "assumed_rate_m_per_day": "1",
+      "exact_m3": "28",
+      "quantum_m3": "1/256",
+      "whole_quanta": 7168,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "1900-02",
+      "scale_m_per_block": 1,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.00390625",
+      "exact_m3": "7/64",
+      "quantum_m3": "1/256",
+      "whole_quanta": 28,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2024-01",
+      "scale_m_per_block": 1,
+      "days": 31,
+      "assumed_rate_m_per_day": "0",
+      "exact_m3": "0",
+      "quantum_m3": "1/256",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2024-01",
+      "scale_m_per_block": 1,
+      "days": 31,
+      "assumed_rate_m_per_day": "0.0001",
+      "exact_m3": "31/10000",
+      "quantum_m3": "1/256",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "31/10000"
+    },
+    {
+      "date": "2024-01",
+      "scale_m_per_block": 1,
+      "days": 31,
+      "assumed_rate_m_per_day": "0.001",
+      "exact_m3": "31/1000",
+      "quantum_m3": "1/256",
+      "whole_quanta": 7,
+      "unassigned_remainder_m3": "117/32000"
+    },
+    {
+      "date": "2024-01",
+      "scale_m_per_block": 1,
+      "days": 31,
+      "assumed_rate_m_per_day": "0.1",
+      "exact_m3": "31/10",
+      "quantum_m3": "1/256",
+      "whole_quanta": 793,
+      "unassigned_remainder_m3": "3/1280"
+    },
+    {
+      "date": "2024-01",
+      "scale_m_per_block": 1,
+      "days": 31,
+      "assumed_rate_m_per_day": "1",
+      "exact_m3": "31",
+      "quantum_m3": "1/256",
+      "whole_quanta": 7936,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2024-01",
+      "scale_m_per_block": 1,
+      "days": 31,
+      "assumed_rate_m_per_day": "0.00390625",
+      "exact_m3": "31/256",
+      "quantum_m3": "1/256",
+      "whole_quanta": 31,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2024-04",
+      "scale_m_per_block": 1,
+      "days": 30,
+      "assumed_rate_m_per_day": "0",
+      "exact_m3": "0",
+      "quantum_m3": "1/256",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2024-04",
+      "scale_m_per_block": 1,
+      "days": 30,
+      "assumed_rate_m_per_day": "0.0001",
+      "exact_m3": "3/1000",
+      "quantum_m3": "1/256",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "3/1000"
+    },
+    {
+      "date": "2024-04",
+      "scale_m_per_block": 1,
+      "days": 30,
+      "assumed_rate_m_per_day": "0.001",
+      "exact_m3": "3/100",
+      "quantum_m3": "1/256",
+      "whole_quanta": 7,
+      "unassigned_remainder_m3": "17/6400"
+    },
+    {
+      "date": "2024-04",
+      "scale_m_per_block": 1,
+      "days": 30,
+      "assumed_rate_m_per_day": "0.1",
+      "exact_m3": "3",
+      "quantum_m3": "1/256",
+      "whole_quanta": 768,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2024-04",
+      "scale_m_per_block": 1,
+      "days": 30,
+      "assumed_rate_m_per_day": "1",
+      "exact_m3": "30",
+      "quantum_m3": "1/256",
+      "whole_quanta": 7680,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2024-04",
+      "scale_m_per_block": 1,
+      "days": 30,
+      "assumed_rate_m_per_day": "0.00390625",
+      "exact_m3": "15/128",
+      "quantum_m3": "1/256",
+      "whole_quanta": 30,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2024-02",
+      "scale_m_per_block": 22,
+      "days": 29,
+      "assumed_rate_m_per_day": "0",
+      "exact_m3": "0",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2024-02",
+      "scale_m_per_block": 22,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.0001",
+      "exact_m3": "3509/2500",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "3509/2500"
+    },
+    {
+      "date": "2024-02",
+      "scale_m_per_block": 22,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.001",
+      "exact_m3": "3509/250",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "3509/250"
+    },
+    {
+      "date": "2024-02",
+      "scale_m_per_block": 22,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.1",
+      "exact_m3": "7018/5",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 33,
+      "unassigned_remainder_m3": "4961/160"
+    },
+    {
+      "date": "2024-02",
+      "scale_m_per_block": 22,
+      "days": 29,
+      "assumed_rate_m_per_day": "1",
+      "exact_m3": "14036",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 337,
+      "unassigned_remainder_m3": "605/32"
+    },
+    {
+      "date": "2024-02",
+      "scale_m_per_block": 22,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.00390625",
+      "exact_m3": "3509/64",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 1,
+      "unassigned_remainder_m3": "847/64"
+    },
+    {
+      "date": "2023-02",
+      "scale_m_per_block": 22,
+      "days": 28,
+      "assumed_rate_m_per_day": "0",
+      "exact_m3": "0",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2023-02",
+      "scale_m_per_block": 22,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.0001",
+      "exact_m3": "847/625",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "847/625"
+    },
+    {
+      "date": "2023-02",
+      "scale_m_per_block": 22,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.001",
+      "exact_m3": "1694/125",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "1694/125"
+    },
+    {
+      "date": "2023-02",
+      "scale_m_per_block": 22,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.1",
+      "exact_m3": "6776/5",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 32,
+      "unassigned_remainder_m3": "121/5"
+    },
+    {
+      "date": "2023-02",
+      "scale_m_per_block": 22,
+      "days": 28,
+      "assumed_rate_m_per_day": "1",
+      "exact_m3": "13552",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 325,
+      "unassigned_remainder_m3": "1089/32"
+    },
+    {
+      "date": "2023-02",
+      "scale_m_per_block": 22,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.00390625",
+      "exact_m3": "847/16",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 1,
+      "unassigned_remainder_m3": "363/32"
+    },
+    {
+      "date": "2000-02",
+      "scale_m_per_block": 22,
+      "days": 29,
+      "assumed_rate_m_per_day": "0",
+      "exact_m3": "0",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2000-02",
+      "scale_m_per_block": 22,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.0001",
+      "exact_m3": "3509/2500",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "3509/2500"
+    },
+    {
+      "date": "2000-02",
+      "scale_m_per_block": 22,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.001",
+      "exact_m3": "3509/250",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "3509/250"
+    },
+    {
+      "date": "2000-02",
+      "scale_m_per_block": 22,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.1",
+      "exact_m3": "7018/5",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 33,
+      "unassigned_remainder_m3": "4961/160"
+    },
+    {
+      "date": "2000-02",
+      "scale_m_per_block": 22,
+      "days": 29,
+      "assumed_rate_m_per_day": "1",
+      "exact_m3": "14036",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 337,
+      "unassigned_remainder_m3": "605/32"
+    },
+    {
+      "date": "2000-02",
+      "scale_m_per_block": 22,
+      "days": 29,
+      "assumed_rate_m_per_day": "0.00390625",
+      "exact_m3": "3509/64",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 1,
+      "unassigned_remainder_m3": "847/64"
+    },
+    {
+      "date": "1900-02",
+      "scale_m_per_block": 22,
+      "days": 28,
+      "assumed_rate_m_per_day": "0",
+      "exact_m3": "0",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "1900-02",
+      "scale_m_per_block": 22,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.0001",
+      "exact_m3": "847/625",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "847/625"
+    },
+    {
+      "date": "1900-02",
+      "scale_m_per_block": 22,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.001",
+      "exact_m3": "1694/125",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "1694/125"
+    },
+    {
+      "date": "1900-02",
+      "scale_m_per_block": 22,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.1",
+      "exact_m3": "6776/5",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 32,
+      "unassigned_remainder_m3": "121/5"
+    },
+    {
+      "date": "1900-02",
+      "scale_m_per_block": 22,
+      "days": 28,
+      "assumed_rate_m_per_day": "1",
+      "exact_m3": "13552",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 325,
+      "unassigned_remainder_m3": "1089/32"
+    },
+    {
+      "date": "1900-02",
+      "scale_m_per_block": 22,
+      "days": 28,
+      "assumed_rate_m_per_day": "0.00390625",
+      "exact_m3": "847/16",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 1,
+      "unassigned_remainder_m3": "363/32"
+    },
+    {
+      "date": "2024-01",
+      "scale_m_per_block": 22,
+      "days": 31,
+      "assumed_rate_m_per_day": "0",
+      "exact_m3": "0",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2024-01",
+      "scale_m_per_block": 22,
+      "days": 31,
+      "assumed_rate_m_per_day": "0.0001",
+      "exact_m3": "3751/2500",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "3751/2500"
+    },
+    {
+      "date": "2024-01",
+      "scale_m_per_block": 22,
+      "days": 31,
+      "assumed_rate_m_per_day": "0.001",
+      "exact_m3": "3751/250",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "3751/250"
+    },
+    {
+      "date": "2024-01",
+      "scale_m_per_block": 22,
+      "days": 31,
+      "assumed_rate_m_per_day": "0.1",
+      "exact_m3": "7502/5",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 36,
+      "unassigned_remainder_m3": "121/40"
+    },
+    {
+      "date": "2024-01",
+      "scale_m_per_block": 22,
+      "days": 31,
+      "assumed_rate_m_per_day": "1",
+      "exact_m3": "15004",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 360,
+      "unassigned_remainder_m3": "121/4"
+    },
+    {
+      "date": "2024-01",
+      "scale_m_per_block": 22,
+      "days": 31,
+      "assumed_rate_m_per_day": "0.00390625",
+      "exact_m3": "3751/64",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 1,
+      "unassigned_remainder_m3": "1089/64"
+    },
+    {
+      "date": "2024-04",
+      "scale_m_per_block": 22,
+      "days": 30,
+      "assumed_rate_m_per_day": "0",
+      "exact_m3": "0",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "0"
+    },
+    {
+      "date": "2024-04",
+      "scale_m_per_block": 22,
+      "days": 30,
+      "assumed_rate_m_per_day": "0.0001",
+      "exact_m3": "363/250",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "363/250"
+    },
+    {
+      "date": "2024-04",
+      "scale_m_per_block": 22,
+      "days": 30,
+      "assumed_rate_m_per_day": "0.001",
+      "exact_m3": "363/25",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 0,
+      "unassigned_remainder_m3": "363/25"
+    },
+    {
+      "date": "2024-04",
+      "scale_m_per_block": 22,
+      "days": 30,
+      "assumed_rate_m_per_day": "0.1",
+      "exact_m3": "1452",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 34,
+      "unassigned_remainder_m3": "605/16"
+    },
+    {
+      "date": "2024-04",
+      "scale_m_per_block": 22,
+      "days": 30,
+      "assumed_rate_m_per_day": "1",
+      "exact_m3": "14520",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 349,
+      "unassigned_remainder_m3": "121/32"
+    },
+    {
+      "date": "2024-04",
+      "scale_m_per_block": 22,
+      "days": 30,
+      "assumed_rate_m_per_day": "0.00390625",
+      "exact_m3": "1815/32",
+      "quantum_m3": "1331/32",
+      "whole_quanta": 1,
+      "unassigned_remainder_m3": "121/8"
+    }
+  ],
+  "cross_month_counterexample": {
+    "inputs": [
+      {
+        "month": 1,
+        "days": 31,
+        "quanta_exact": "1984/3125",
+        "floor": 0
+      },
+      {
+        "month": 2,
+        "days": 29,
+        "quanta_exact": "1856/3125",
+        "floor": 0
+      }
+    ],
+    "per_month_floors_total": 0,
+    "aggregate_floor": 1,
+    "lesson": "Single-month diagnostics only, unassigned remainder cannot be silently discarded or credited without future carry contract."
+  }
+}

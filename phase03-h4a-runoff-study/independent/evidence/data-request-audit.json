@@ -1,0 +1,11 @@
+{
+  "design_request_sha256": "38d8e65b02ca6d8a4ba06b6700ecac4f56d01ca409cf46f02c96da3bf495831d",
+  "month_count": 12,
+  "actual_2020_Gregorian_days": 366,
+  "candidate_points_checked": 3,
+  "actually_downloaded_source_files": [],
+  "actual_sample_stat_count": 0,
+  "source_status": "DATA_HOLD_NO_STATISTICS_NO_REGISTRATION",
+  "license_label": "CC-BY licence",
+  "no_source_data_claims": true
+}

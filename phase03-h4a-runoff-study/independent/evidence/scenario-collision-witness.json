@@ -1,0 +1,16 @@
+{
+  "original_report_sha256": "607bffb674f7270cfa55a28e462ff90ceb460a447956000e18fe5fda7189069f",
+  "same_id_rows": [
+    {
+      "seed": "6542668978087074185",
+      "scenario": "controlled/2025-04/CONDITIONAL_ONE_METRE",
+      "rows": 8
+    },
+    {
+      "seed": "42",
+      "scenario": "controlled/2025-04/CONDITIONAL_ONE_METRE",
+      "rows": 8
+    }
+  ],
+  "verdict": "REVISE_REPORT_ONLY; pure core arithmetic unchanged"
+}

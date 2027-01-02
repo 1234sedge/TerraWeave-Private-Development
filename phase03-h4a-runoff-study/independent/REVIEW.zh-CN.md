@@ -1,0 +1,17 @@
+# H4a 独立审查：PASS_CONTROLLED_UNIT_ARITHMETIC / DATA_HOLD
+## 官方语义与外部数据资格
+ECMWF ERA5-Land 官方文档（https://confluence.ecmwf.int/spaces/CKB/pages/140385202/ERA5-Land%2Bdata%2Bdocumentation）MODA monthly means of daily means 的积累水文变量是m水当量/day，整月乘真实Gregorian历日，不额外×24或86400。MNTH按小时平均、整月总值或小时积累另有语义。本任务仅允许ERA5-Land、param8 surface runoff、MODA、m/day，拒绝错变量/单位/aggregation（不是自动换算所有其他源）。
+官方param205 https://codes.ecmwf.int/grib/param-db/205 是地表+地下径流合计，param9 subsurface不是当前地表净源；param182 https://codes.ecmwf.int/grib/param-db/?id=182 负蒸发、正凝结，不能绝对值或再次从sro扣ET；陆面模型已处理降水、雪融、蒸散及土壤储存等，不能将P−ET或降水系数直接冒充sro。水当量深不是水头。CDS数据集DOI https://doi.org/10.24381/cds.68d2bb30 ，CC-BY-4.0，重分析格平均（0.1度经纬格不是Minecraft物理格比例）。
+官方API https://cds.climate.copernicus.eu/en/how-to-api 实际要求登录/个人token并手工同意条款。未注册、未读取credential、未提交第三方数据请求；没有合法获取的三个真实格点文件。设计报告亦实际核查官方样例viewer重定向登录、其他受token约束或语义不符的途径。独立核其固定未来请求SHA38d8e65b02ca6d8a4ba06b6700ecac4f56d01ca409cf46f02c96da3bf495831d：2020完整12月份=366天，3个预选小包围框及5变量；三地地类/掩膜UNVERIFIED，实际文件0、统计全null（不是零径流）。CDS数据不可获取不是算术错误；外部真数据DATA_HOLD，以后先合法取得原文件、metadata、实际格点、source SHA及许可。不得以外部截图、不同dataset/月总代替。
+
+## 原源与最小纯算术
+冻结核心 fc8d178aec5cd1041b9c564524728a7965fc0c4d929a27ee9a97a47849a5e3f1；修复报告后gate 962be1f7da73db1240cb50d60705eba22cd57e9004f64f322afcb0c358e9cbe7。原105 source/43 fixture SHA和原456class逐字节保持；原H3父470，独编16作者类全等，486唯一major65。独审自身独立入口同486类不同测试类，未同时放两份核心。
+只有已明确条件的1/22 m/block、p1面积s²。输入日深r、历日d，物理月深r*d，V=r*d*s² m³，world-block³是V/s³（非终止十进制保留精确有理分母），单量子q=s³/256 m³，非负整数Q=floor(V/q)，剩余R=V−Q*q，0≤R<q。每格余量独立；总量确切闭合，但不跨格池化、不投入真实库存。H3未route，无H3 Supply或水头/库存数据类型发布；Scope只有不可变revision/grid/source，evaluate没有可变历史。EXTERNAL_REVIEWED不可启用、SOURCE_NOT_MAPPED拒数字、合法missing为UNKNOWN且无算术ledger。重复evaluate只确定的纯诊断，不是持久幂等、跨scope交易或已授权重发。
+
+## 独立实际验收
+- 固定两seed真实2×2 p1 H0（Gold高点、42H5低点），8真实列/真实scope、actual water始终UNKNOWN，非实际ERA格点地理映射。4模式ea/da forward/reverse，每模式76条件算术场景、304列、552检查/84拒、2missing/2 unmapped/4 overflow、76重复同诊断；全exit0、stdout8c42ae69088baf65171e8e996ed0bc9da4be971f93a13b45a2f764b803e5f511；独立Fraction按历日/面积/量子重算3040数值字段逐项精确。输入含1900/2000世纪闰年及2023/2024、30/31天、L1/22、1e−64、极高精度、错误source variable/unit/period、早missing无法遮蔽later重复、外部未映射数字拒绝、跨同seed rules/dim/identity及不同seed、非unit pitch、缺格、溢出（单格/总long）。独审实际TSV151a4723b0831e84fc7f45469d8b0da4da9ab83931af00f8d4c84a6b7e049883，totals c4366eb9ca6d735c7247dab3106077f4888c8ce81c7f23fd35770313c957a2bb。
+- 首次作者证据报告有同seed常规2025-04 scale1与nearLong.MAX两次诊断共用scenarioID，导致每个重复ID 8行。本独审准确复现分组失败，保留原错误日志与原TSV SHA607bffb674f7270cfa55a28e462ff90ceb460a447956000e18fe5fda7189069f。核心纯算术没有重复发水，但报告追踪不清晰；要求作者只修gate ID。R1核心SHA原样，新gate独立编译四模式每380检查/83拒/4unknown/4overflow、各exit0；18唯一standalone ID每4行，8唯一另立双月test ID每4行且集合不相交。独立保留检查原碰撞和最终唯一性。72单月行+16同列双月见证，Fraction 776字段逐项精确，每模式stdout03a7448e527e19f332a823b9d449a7efef13a72cce0b3263ac506b7c80075010，controlled TSV a635f9ee3841dde84a0a62b29b9cc8778ae04e525617e12887ead278d9b7e806，witness TSV1875153c07de1b8c04b88060a46e7f054ae11301e0972238fc07ecd5ec64e964，与作者R1实际四输出逐字节。修复为证据门，不误称跨scope重复事务修复。
+- 作者私有test-only两月见证明确相邻2024-02/03，L1每格0.0029+0.0031m³两月分别floor0、合并数学潜在1q=0.00390625m³余0.00209375；L22每格28.072+30.008m³、1q=41.59375m³余16.48625，分母10648。重复同月、反序、gap、异scope/scale不接受该私有数学配对。输出TEST_ONLY_NO_CARRY_ISSUED。独立另证相邻2024-01/02，r=0.00008m/day、L1每格0.00248/0.00232m³，各floor0但合计潜在1q。证明长期若无carry不能把独立整数供给加总冒充完整全年水量；余量未丢失于诊断，**也没有真实结转机制**。本产品scope不允许使用私人见证发布、调用H3、构建真实水源或把余数当水库存。
+
+## 下一步
+仅单月量纲与来源门禁控制算术PASS。真实ERA样本缺失、地球到TW的物理尺度/时段/格点映射未授权，跨月持久余额与真实一次提交防重未建立；所有实际径流、水位、库存、出口UNKNOWN/HOLD。未来拿到合法资料再进行三类真实日均范围参考，明确外源尺度/映射、同一owner期间唯一交易与剩余守恒，再接既有H3。任何追加loss不重复扣sro已含的陆面损失，0仅条件试验不是自然无损失。不得为缺源产生任意参数或阻塞电脑真实可玩进展。未改生产核心、不运行游戏、不推远程，停写。

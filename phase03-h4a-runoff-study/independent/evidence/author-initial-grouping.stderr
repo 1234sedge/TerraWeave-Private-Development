@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<WORKSPACE>/phase03-h4a-runoff-study/independent/check_author.py", line 15, in <module>
+    assert len(rs)==4 and len({(r['x'],r['z']) for r in rs})==4
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

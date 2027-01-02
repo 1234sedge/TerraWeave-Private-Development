@@ -1,0 +1,9 @@
+{
+  "distinct_witness_ids": 8,
+  "controlled_rows": 72,
+  "controlled_scenarios": 18,
+  "distinct_seed_scenario_ids": 18,
+  "same_cell_two_month_diagnostic_rows": 16,
+  "exact_fraction_fields": 776,
+  "publication": "NO_ACTUAL_WATER_NO_CARRY"
+}

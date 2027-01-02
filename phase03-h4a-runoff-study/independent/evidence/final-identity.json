@@ -1,0 +1,16 @@
+{
+  "source_lock_sha256": "b3c5746e9daf638477f574adb5dcfb7061bca40cd898fdd0b5400922299b69c3",
+  "original_105_exact": 105,
+  "original_43_fixtures_exact": 43,
+  "original_456_classes_exact": 456,
+  "H3_parent_runtime": 470,
+  "author_candidate_classes_exact": 16,
+  "replay_runtime_unique_classes": 486,
+  "independent_runtime_unique_classes": 486,
+  "gate_sha": "962be1f7da73db1240cb50d60705eba22cd57e9004f64f322afcb0c358e9cbe7",
+  "core_sha": "fc8d178aec5cd1041b9c564524728a7965fc0c4d929a27ee9a97a47849a5e3f1",
+  "all_mode_artifacts": {
+    "controlled-arithmetic.tsv": "a635f9ee3841dde84a0a62b29b9cc8778ae04e525617e12887ead278d9b7e806",
+    "two-month-witness.tsv": "1875153c07de1b8c04b88060a46e7f054ae11301e0972238fc07ecd5ec64e964"
+  }
+}

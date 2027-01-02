@@ -1,0 +1,11 @@
+{
+  "redactions": [
+    {
+      "path": "phase03-h4a-runoff-study/independent/evidence/author-initial-grouping.stderr",
+      "original_sha256": "4dd70daa8ab39daee57572ee4e81e4041ea1d03dcf548b4145082625d9a431d6",
+      "public_sha256": "c4286d6dcf468919379536fb46bb6b312b8265b85a2ed35f6990398939c95ed7",
+      "reason": "local executor path redacted; original in private archive"
+    }
+  ],
+  "readme": "Gzip files decompress before replay. FILES.sha256 refers to original private evidence. One redacted log differs. No actual ERA5-Land data, compiled classes, SDK, or duplicate replay outputs."
+}

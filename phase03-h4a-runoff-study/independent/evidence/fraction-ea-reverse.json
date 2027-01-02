@@ -1,0 +1,36 @@
+{
+  "actual_cases": 76,
+  "actual_rows": 304,
+  "exact_numeric_field_checks": 3040,
+  "controlled_not_ERA_data": true,
+  "cross_month_not_implemented": {
+    "42": [
+      {
+        "period": "2024-01",
+        "quantum_total_if_combined": "1984/3125",
+        "issued_floor_per_cell": 0,
+        "unassigned_m3_per_cell": "31/12500"
+      },
+      {
+        "period": "2024-02",
+        "quantum_total_if_combined": "1856/3125",
+        "issued_floor_per_cell": 0,
+        "unassigned_m3_per_cell": "29/12500"
+      }
+    ],
+    "6542668978087074185": [
+      {
+        "period": "2024-01",
+        "quantum_total_if_combined": "1984/3125",
+        "issued_floor_per_cell": 0,
+        "unassigned_m3_per_cell": "31/12500"
+      },
+      {
+        "period": "2024-02",
+        "quantum_total_if_combined": "1856/3125",
+        "issued_floor_per_cell": 0,
+        "unassigned_m3_per_cell": "29/12500"
+      }
+    ]
+  }
+}
