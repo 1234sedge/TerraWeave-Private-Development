@@ -1,0 +1,10 @@
+tw-style001/b1/experiment/src/tw/style/experiment/StyleConfigActualGate.java:34: error: 'var' is not allowed in a compound declaration
+        var a=resolveTest(BASE),c=resolveTest(CANDIDATE),zero=resolveTest(BASE+A+"0\n");
+        ^
+tw-style001/b1/experiment/src/tw/style/experiment/StyleConfigActualGate.java:41: error: 'var' is not allowed in a compound declaration
+        var x=resolveTest(BASE+A+"1000\n"+B+"1000\n"),y=resolveTest(BASE+B+"1000\n"+A+"1000\n");
+        ^
+tw-style001/b1/experiment/src/tw/style/experiment/StyleConfigActualGate.java:133: error: 'var' is not allowed in a compound declaration
+        var e=resolveTest(CANDIDATE),def=resolveTest(BASE+A+"0\n");
+        ^
+3 errors

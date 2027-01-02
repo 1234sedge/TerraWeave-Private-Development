@@ -1,0 +1,3 @@
+原ROOT-REPLAY.stdout SHA256 777b5ffa1980fcd65ed6fe1bdbbbbad49fba64395b7b38fedb6f08f40b7ed212
+归档脱敏副本SHA256 7ee3ed1092cf400c8910988941bf01f05698dfc1eab9e56479fecda1da641ee9
+仅替换本机绝对路径前缀，不改变退出码、class或测试结果。

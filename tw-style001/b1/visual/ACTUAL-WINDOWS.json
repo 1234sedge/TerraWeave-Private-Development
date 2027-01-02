@@ -1,0 +1,6 @@
+{
+  "gold_high": {"seed":6542668978087074185,"x":[20472,20488],"z":[-8200,-8184],"pitch":1,"shape":[17,17],"count":289,"expected_nonzero":289},
+  "gold_low": {"seed":6542668978087074185,"x":[20472,20488],"z":[9208,9224],"pitch":1,"shape":[17,17],"count":289,"expected_nonzero":0},
+  "seed42_high": {"seed":42,"x":[12280,12296],"z":[-10760,-10744],"pitch":1,"shape":[17,17],"count":289,"expected_nonzero":289},
+  "seed42_low": {"seed":42,"x":[-9274,-9258],"z":[-6176,-6160],"pitch":1,"shape":[17,17],"count":289,"expected_nonzero":0}
+}
