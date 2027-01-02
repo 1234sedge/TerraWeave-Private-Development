@@ -1,0 +1,31 @@
+# H1 Independent Review — frozen parent and actual baseline
+- HEAD 6618dd4fe242617b7a76853925d4ec779fb42d2c; parent lock verified b3c5746e…
+- Native Java21 Debian runtime compiler module, -source 21 -target 21 (not --release; no independent full JDK javac present).
+- 105 locked sources and 43 fixtures; parent exact 456 class bytes (259 core/197 research-verification). OB4 overlay 38 class exact names, no extras.
+- OB3/OB4 author outputs byte-identical; old H0, drainage, basin, land gates actual fresh reruns passed.
+- Independent H1ParentWitness: 476 checks, 1 rejection, 4 positive actual OB4 receipts; all four modes hashes identical. Independent seed verifies geometry and rejects unsupported thermal source rather than inventing a receipt.
+- Candidate review pending frozen source.
+
+d3b9a6637ae2f65bcf234488608f053d6f3684d4492a09a1d0e18ab37d53935d  H1ParentWitness.java
+3573df059ce3c5a241002134eb5524b82fcf9dca2ec06e8c265aa983d91e4ef9  witness-da-forward.stdout
+3573df059ce3c5a241002134eb5524b82fcf9dca2ec06e8c265aa983d91e4ef9  witness-da-reverse.stdout
+3573df059ce3c5a241002134eb5524b82fcf9dca2ec06e8c265aa983d91e4ef9  witness-ea-forward.stdout
+3573df059ce3c5a241002134eb5524b82fcf9dca2ec06e8c265aa983d91e4ef9  witness-ea-reverse.stdout
+cd3b571ac8c255925357728f5a5d092ff70202df63be883a380a5a2d58fb3b43  parent-build.log
+71f7693ea295119858fa6b2c79e93e8f623188df3b6ac466a811bd4d2b1d389b  parent-verify.log
+967e6ffb598c8eaee9fe4c21f433a16ca52f8f49b30ba4a6945207d9fab8736a  core/actual-classes.sha256
+3ca6321fd664cbc20029e4b50ff4da5a88a6fff2575ea7ab588970696aeb7e8d  overlay-verify.log
+4d463f7e5d9334438b3cb75aa3d8ff4c83af73d215e38a01a0b2c37a679294cb  ob3.stdout
+3e9bb6d3cbf712135f135d989c238cb29bffe60d08869062d70dcbbdfdacd6da  ob4.stdout
+33439c28ddd7d4157b32835cdb027dbed62c93c4aeb135d4633bdf3cec01e7f7  land.stdout
+2d2486c10470c12d889dea9efe1d9f2114a0026da20ab01b8b7984e4437b8b82  s1b1.stdout
+5365f8c9f528455fd8a5443952b7e00d949f40c46fc64fcf420808ec32bcc5ac  drainage.stdout
+a7049e18cc1ba09d45059cc490d19e3ff3511f9fc989faf9b9399acdc7b39075  basin.stdout
+ef5d8c9840eb1bdf06a0b8fb821153eb4be58afae17cfd4d6061c2cf28dbe650  s1b1-evidence/actual-h0-research.tsv
+e3faca77a85a06adde72775531c28cebc08ec6e55da1f743943a03ea7877b0aa  s2a-evidence/controlled-topology.tsv
+210585499504a9ba4fa8f5862d880153c8ceedea0a2f4acab2dad2dbec7754ee  s2a-evidence/actual-topology.tsv
+c0b662ee67de219338cfed0cc883fe60b72bb20e78ec4bedb1b1ef750aa0beec  s2a-evidence/actual-summary.tsv
+0a6e7a94c51c1a9910f5e0749d16321cae760349b30f4a7ce24be63461bc77d4  s2b1-evidence/actual-fine-h0.tsv
+9a3f1809b57679b01560b9f84f06869b82f046da0a901221ed372342bb98a353  s2b1-evidence/actual-conditional-geometry.tsv
+f73b89f901c8a0213ce7d3d01abe539e832ef0075c68db3d4f2c75197b85ac4a  s2b1-evidence/controlled-geometry.tsv
+db3278ebad765e8a60b1df3b883196e9f492fb71790f63044c408c9c307dad0e  s2b1-evidence/assumed-volume-trials.tsv

@@ -1,0 +1,4 @@
+GOLD Column[x=20864, z=-9600] bed=0x1.1a0e0af652549p7 pathEnd=OPEN_GEOMETRY steps=3 volume=0.00025 enthalpy=0x1.d5442e1f8a2a6p9 geometryCapacity=OPEN_SURFACE_BOUNDARY
+GOLD Column[x=21888, z=-9600] bed=-0x1.012bbd0130307p5 pathEnd=OPEN_GEOMETRY steps=3 volume=0.00025 enthalpy=0x1.185bfd3aaed5p11 geometryCapacity=OPEN_SURFACE_BOUNDARY
+H1_VIEW_PASS checks=493 rejected=0 positive=2 zero=0 unknown=0; GOLD_ONLY; NO_ACTUAL_WATER_NO_NEW_INVENTORY
+GOLD_ONLY elapsed_s=0.425703 user_s=0.743298 sys_s=0.158859 max_rss_kib=58900 exit=0

@@ -1,0 +1,8 @@
+tiny n=1 stock=0x0.0000000000001p-1022 ratio=0x0.0000000000002p-1022 idealRoundedFace=0x0.0p0 result=VALIDATED_CLOSED transfers=0 nextEpoch=1 moved=0x0.0p0 reason=null
+tiny n=2 stock=0x0.0000000000002p-1022 ratio=0x0.0000000000004p-1022 idealRoundedFace=0x0.0p0 result=VALIDATED_CLOSED transfers=0 nextEpoch=1 moved=0x0.0p0 reason=null
+tiny n=8 stock=0x0.0000000000008p-1022 ratio=0x0.000000000001p-1022 idealRoundedFace=0x0.0000000000002p-1022 result=VALIDATED_CLOSED transfers=4 nextEpoch=1 moved=0x0.0000000000008p-1022 reason=null
+one-face min control accepted=0x0.0000000000001p-1022
+halo=OPEN complete-target=0.015625 cropped-target=0.046875 status=INCOMPLETE_DOMAIN_NO_PUBLISH epoch barrier publishes=false
+halo=UNKNOWN complete-target=0.015625 cropped-target=0.046875 status=INCOMPLETE_DOMAIN_NO_PUBLISH epoch barrier publishes=false
+halo=MISSING complete-target=0.015625 cropped-target=0.046875 status=INCOMPLETE_DOMAIN_NO_PUBLISH epoch barrier publishes=false
+PASS land-coupling research probes assertions=146

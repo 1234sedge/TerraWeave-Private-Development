@@ -1,0 +1,1 @@
+Author offline replay exit=0; independent replay exit=0; exact 13 author class set and 12 implementation classes matched; direct comparison against 12-only oracle initially returned mismatch for expected author test class (no actual byte discrepancy). Corrected comparison checks distinct sets, not the oracle.

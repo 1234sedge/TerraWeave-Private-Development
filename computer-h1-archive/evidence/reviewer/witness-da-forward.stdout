@@ -1,0 +1,13 @@
+GEOMETRY 6542668978087074185 Column[x=20864, z=-9600] DOWNHILL Optional[Column[x=20865, z=-9601]] 0x1.1a0e0af652549p7
+GEOMETRY 6542668978087074185 Column[x=21888, z=-9600] DOWNHILL Optional[Column[x=21887, z=-9601]] -0x1.012bbd0130307p5
+RECEIPT Column[x=20864, z=-9600] CANONICAL mass=0x0.0p0 volume=0x0.0p0 H=0x0.0p0 originalTank=0x0.0p0
+RECEIPT Column[x=20864, z=-9600] CANONICAL mass=0x1.0p-3 volume=0x1.0624dd2f1a9fcp-13 H=0x1.d5442e1f8a2a6p8 originalTank=0x0.0p0
+RECEIPT Column[x=20864, z=-9600] OB1 mass=0x0.0p0 volume=0x0.0p0 H=0x0.0p0 originalTank=0x0.0p0
+RECEIPT Column[x=20864, z=-9600] OB1 mass=0x1.0p-3 volume=0x1.0624dd2f1a9fcp-13 H=0x1.af37428fe614fp10 originalTank=0x0.0p0
+RECEIPT Column[x=21888, z=-9600] CANONICAL mass=0x0.0p0 volume=0x0.0p0 H=0x0.0p0 originalTank=0x1.f3916872b021p9
+RECEIPT Column[x=21888, z=-9600] CANONICAL mass=0x1.0p-3 volume=0x1.0624dd2f1a9fcp-13 H=0x1.185bfd3aaed5p10 originalTank=0x1.f3916872b021p9
+RECEIPT Column[x=21888, z=-9600] OB1 mass=0x0.0p0 volume=0x0.0p0 H=0x0.0p0 originalTank=0x1.f3916872b021p9
+RECEIPT Column[x=21888, z=-9600] OB1 mass=0x1.0p-3 volume=0x1.0624dd2f1a9fcp-13 H=0x1.1ce9c7191b967p11 originalTank=0x1.f3916872b021p9
+GEOMETRY -6139345139156314073 Column[x=20864, z=-9600] DOWNHILL Optional[Column[x=20863, z=-9600]] 0x1.6994d3b6ffedfp4
+GEOMETRY -6139345139156314073 Column[x=21888, z=-9600] DOWNHILL Optional[Column[x=21888, z=-9601]] 0x1.2e8c5a5b3c485p6
+H1_PARENT_WITNESS checks=476 rejected=1 positive=4 secondSeedGeoOnly
