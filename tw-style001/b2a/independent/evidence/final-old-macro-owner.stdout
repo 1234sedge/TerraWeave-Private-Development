@@ -1,0 +1,27 @@
+WorldKey[identity=B, seed=6542668978087074185, dimension=overworld, rules=rules-a] climate-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=B, seed=6542668978087074185, dimension=overworld, rules=rules-a] planetary-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=B, seed=6542668978087074185, dimension=overworld, rules=rules-a] grid-aligned-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=B, seed=6542668978087074185, dimension=overworld, rules=rules-a] grid-fractional-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=B, seed=6542668978087074185, dimension=overworld, rules=rules-a] grid-nonaligned-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074185, dimension=other, rules=rules-a] climate-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074185, dimension=other, rules=rules-a] planetary-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074185, dimension=other, rules=rules-a] grid-aligned-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074185, dimension=other, rules=rules-a] grid-fractional-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074185, dimension=other, rules=rules-a] grid-nonaligned-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074185, dimension=overworld, rules=rules-b] climate-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074185, dimension=overworld, rules=rules-b] planetary-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074185, dimension=overworld, rules=rules-b] grid-aligned-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074185, dimension=overworld, rules=rules-b] grid-fractional-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074185, dimension=overworld, rules=rules-b] grid-nonaligned-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074186, dimension=overworld, rules=rules-a] climate-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074186, dimension=overworld, rules=rules-a] planetary-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074186, dimension=overworld, rules=rules-a] grid-aligned-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074186, dimension=overworld, rules=rules-a] grid-fractional-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+WorldKey[identity=A, seed=6542668978087074186, dimension=overworld, rules=rules-a] grid-nonaligned-warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+fractional-first then wrong-world climate REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+cold wrong seed REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+cold invalid stride REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+cold invalid parent REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+cold invalid point/model REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+negative exterior wrong-world warm REJECTED unchanged=true nodeHitDelta=0 nodeMissDelta=0 tileHitDelta=0 tileMissDelta=0 sameWarmScalar=false
+OWNER_GATE checks=82 violations=0 acceptedWarm=0

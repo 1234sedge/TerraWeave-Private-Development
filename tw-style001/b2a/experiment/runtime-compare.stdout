@@ -1,0 +1,12 @@
+CANDIDATE_RECOMPILE_EXACT 13
+FROZEN_CLASSES_UNCHANGED 455/456
+SOLE_CHANGED_OLD tw/geo/NonVolcanicMacro.class
+ADDED 8
+tw/geo/HillReliefActualGate$Observation.class
+tw/geo/HillReliefActualGate$Site.class
+tw/geo/HillReliefActualGate$Window.class
+tw/geo/HillReliefActualGate.class
+tw/geo/HillReliefExperiment$Result.class
+tw/geo/HillReliefExperiment$Scope.class
+tw/geo/HillReliefExperiment$Status.class
+tw/geo/HillReliefExperiment.class

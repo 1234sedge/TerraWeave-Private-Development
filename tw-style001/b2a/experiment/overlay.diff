@@ -1,0 +1,17 @@
+--- pilot-root/payload/src/core/tw/geo/NonVolcanicMacro.java
++++ tw-style001/b2a/experiment/overlay/tw/geo/NonVolcanicMacro.java
+@@ -130,7 +130,13 @@
+      * visible volcanic contribution; centerBase is compose(0,0), not query
+      * nonVolc after the latter's original coast gate. */
+     static Components compose(long seed,double x,double z,Geometry g,double hs,double arcV){
+-        double tectRel=g.mountainDelta+g.folds+g.basinRange+g.hillRelief-g.trench-g.forearc*g.forearcGate+g.transform-g.foreland
++        return compose(seed,x,z,g,hs,arcV,1.0);
++    }
++    /** B2a isolated diagnostic overload: no production caller changes.
++     * Keep the original composition and its dependent coastal gate together. */
++    static Components compose(long seed,double x,double z,Geometry g,double hs,double arcV,double hillScale){
++        if(hillScale!=1.0&&hillScale!=0.75)throw new IllegalArgumentException("unsupported hill experiment factor");
++        double tectRel=g.mountainDelta+g.folds+g.basinRange+(g.hillRelief*hillScale)-g.trench-g.forearc*g.forearcGate+g.transform-g.foreland
+                 +hs+g.dome+arcV+g.oceanExtraRel+g.landLipRel+g.microM1Rel;
+         double base=g.base,tect=(g.isoFull-base)+tectRel,detail=g.regionalDetail;
+         double cg=PairCrust.bell((base+tect+detail-IsostaticBase.NATIVE_SEA_DATUM_Y)/30)*PairCrust.bell((g.coastCrust-.55)/.42);

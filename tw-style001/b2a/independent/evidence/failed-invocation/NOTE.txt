@@ -1,0 +1,1 @@
+Author gate first given volcanic-visible-native.tsv rather than expected macro-grid-native.tsv; refused missing OLD_REFERENCE anchors, exit1. Correct fixture used next; original failure retained.

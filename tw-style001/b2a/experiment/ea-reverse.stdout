@@ -1,0 +1,3 @@
+EXPERIMENT_CONFIG	2c082cd1d2df2ca2d07f83ec6fa477b6b3d175e5b239814275c0346eb8f9a083	5b5b51ab824a10e0f30940a6dd3d593038bddcfbb3fbc0868149972ad560ad92
+THREAD_OVERLAP	34
+B2A_CONDITIONAL_CENTER_PASS sites=322 historical=8 positive=222 zero=100 coastRecomputed=7 visibleVolcanoSites=1 checks=6227 invalidRejected=19

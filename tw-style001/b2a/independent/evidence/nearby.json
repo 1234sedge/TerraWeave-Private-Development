@@ -1,0 +1,124 @@
+{
+  "gold_coast_positive_control": {
+    "n": 1,
+    "range_old": 0.0,
+    "range_new": 0.0,
+    "delta_min": -0.7057788205450208,
+    "delta_max": -0.7057788205450208
+  },
+  "gold_high": {
+    "n": 49,
+    "range_old": 2.052351496009919,
+    "range_new": 2.052351496009919,
+    "delta_min": 0.0,
+    "delta_max": 0.0,
+    "edges": 84,
+    "edge_abs_increase": 0,
+    "edge_abs_decrease": 0,
+    "max_abs_edge_change": 0.0
+  },
+  "gold_partial": {
+    "n": 49,
+    "range_old": 1.0423123487928478,
+    "range_new": 1.043002821521526,
+    "delta_min": -2.5195385931872067,
+    "delta_max": -2.5176805999820715,
+    "edges": 84,
+    "edge_abs_increase": 42,
+    "edge_abs_decrease": 42,
+    "max_abs_edge_change": 0.00021412632492001649
+  },
+  "gold_partial_x_transect": {
+    "n": 6,
+    "range_old": 36.936843252158894,
+    "range_new": 36.51873627661786,
+    "delta_min": -2.65697120040619,
+    "delta_max": -2.1568281621031247
+  },
+  "gold_partial_z_transect": {
+    "n": 6,
+    "range_old": 41.04464419210311,
+    "range_new": 38.539156744660346,
+    "delta_min": -2.5054874474427606,
+    "delta_max": 0.0
+  },
+  "gold_sea_diagnostic": {
+    "n": 1,
+    "range_old": 0.0,
+    "range_new": 0.0,
+    "delta_min": 0.0,
+    "delta_max": 0.0
+  },
+  "gold_strong": {
+    "n": 49,
+    "range_old": 4.839383178637178,
+    "range_new": 4.839383178637178,
+    "delta_min": -5.000000000000028,
+    "delta_max": -5.0,
+    "edges": 84,
+    "edge_abs_increase": 0,
+    "edge_abs_decrease": 0,
+    "max_abs_edge_change": 2.842170943040401e-14
+  },
+  "seed42_coast_positive_control": {
+    "n": 1,
+    "range_old": 0.0,
+    "range_new": 0.0,
+    "delta_min": -1.2934349964987462,
+    "delta_max": -1.2934349964987462
+  },
+  "seed42_high": {
+    "n": 49,
+    "range_old": 0.7309732762188901,
+    "range_new": 0.7309732762188901,
+    "delta_min": 0.0,
+    "delta_max": 0.0,
+    "edges": 84,
+    "edge_abs_increase": 0,
+    "edge_abs_decrease": 0,
+    "max_abs_edge_change": 0.0
+  },
+  "seed42_partial": {
+    "n": 49,
+    "range_old": 5.033627464024676,
+    "range_new": 5.032336189623919,
+    "delta_min": -0.19565499352088978,
+    "delta_max": -0.19436371912013328,
+    "edges": 84,
+    "edge_abs_increase": 0,
+    "edge_abs_decrease": 84,
+    "max_abs_edge_change": 0.00017210509417964204
+  },
+  "seed42_partial_x_transect": {
+    "n": 6,
+    "range_old": 10.153043867781776,
+    "range_new": 10.181951339608403,
+    "delta_min": -0.1940660739651321,
+    "delta_max": -0.11622254518727004
+  },
+  "seed42_partial_z_transect": {
+    "n": 6,
+    "range_old": 42.39125103854203,
+    "range_new": 42.21482323433042,
+    "delta_min": -0.17645271168912302,
+    "delta_max": -2.4907477509827913e-05
+  },
+  "seed42_strong": {
+    "n": 49,
+    "range_old": 1.1044264771566645,
+    "range_new": 1.1044264771566645,
+    "delta_min": -5.0,
+    "delta_max": -5.0,
+    "edges": 84,
+    "edge_abs_increase": 0,
+    "edge_abs_decrease": 0,
+    "max_abs_edge_change": 0.0
+  },
+  "seed42_visible_volcano": {
+    "n": 1,
+    "range_old": 0.0,
+    "range_new": 0.0,
+    "delta_min": -0.014336210687735829,
+    "delta_max": -0.014336210687735829
+  }
+}

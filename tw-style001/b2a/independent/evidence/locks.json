@@ -1,0 +1,11 @@
+{
+  "source": 105,
+  "fixtures": 43,
+  "frozen_classes": 456,
+  "runtime_classes": 468,
+  "changed_old_runtime": [
+    "tw/geo/NonVolcanicMacro.class"
+  ],
+  "author_classes_independent_bit_equal": 13,
+  "old_files_unchanged": true
+}

@@ -1,0 +1,4 @@
+Exception in thread "main" java.lang.AssertionError: actual frozen anchors
+	at tw.geo.HillReliefActualGate.ck(HillReliefActualGate.java:24)
+	at tw.geo.HillReliefActualGate.run(HillReliefActualGate.java:151)
+	at tw.geo.HillReliefActualGate.main(HillReliefActualGate.java:180)
