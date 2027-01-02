@@ -1,0 +1,5 @@
+Exception in thread "main" java.lang.AssertionError: near-dew-relative-signal CONDITIONAL_WARM_REEQUILIBRIUM_EXPERIMENT
+	at tw.experiment.WarmReequilibriumActualGate.ck(WarmReequilibriumActualGate.java:30)
+	at tw.experiment.WarmReequilibriumActualGate.result(WarmReequilibriumActualGate.java:52)
+	at tw.experiment.WarmReequilibriumActualGate.run(WarmReequilibriumActualGate.java:152)
+	at tw.experiment.WarmReequilibriumActualGate.main(WarmReequilibriumActualGate.java:172)

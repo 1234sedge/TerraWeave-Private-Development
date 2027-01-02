@@ -1,0 +1,12 @@
+tw/experiment/CondensateDepositionActualGate.class: OK
+tw/experiment/CondensateDepositionExperiment$1.class: OK
+tw/experiment/CondensateDepositionExperiment$AirPhase.class: OK
+tw/experiment/CondensateDepositionExperiment$Input.class: OK
+tw/experiment/CondensateDepositionExperiment$Ledger.class: OK
+tw/experiment/CondensateDepositionExperiment$Preparation.class: OK
+tw/experiment/CondensateDepositionExperiment$PreparationStatus.class: OK
+tw/experiment/CondensateDepositionExperiment$Result.class: OK
+tw/experiment/CondensateDepositionExperiment$Scope.class: OK
+tw/experiment/CondensateDepositionExperiment$State.class: OK
+tw/experiment/CondensateDepositionExperiment$Status.class: OK
+tw/experiment/CondensateDepositionExperiment.class: OK

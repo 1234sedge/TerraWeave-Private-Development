@@ -1,0 +1,897 @@
+Compiled from "WarmReequilibriumExperiment.java"
+public final class tw.experiment.WarmReequilibriumExperiment {
+  public static final double MAX_RELATIVE_PHASE_TRANSFER_ERROR;
+
+  private tw.experiment.WarmReequilibriumExperiment();
+    Code:
+       0: aload_0
+       1: invokespecial #3                  // Method java/lang/Object."<init>":()V
+       4: return
+
+  private static void require(boolean, java.lang.String);
+    Code:
+       0: iload_0
+       1: ifne          13
+       4: new           #9                  // class java/lang/IllegalArgumentException
+       7: dup
+       8: aload_1
+       9: invokespecial #11                 // Method java/lang/IllegalArgumentException."<init>":(Ljava/lang/String;)V
+      12: athrow
+      13: return
+
+  private static boolean finite(double...);
+    Code:
+       0: aload_0
+       1: astore_1
+       2: aload_1
+       3: arraylength
+       4: istore_2
+       5: iconst_0
+       6: istore_3
+       7: iload_3
+       8: iload_2
+       9: if_icmpge     33
+      12: aload_1
+      13: iload_3
+      14: daload
+      15: dstore        4
+      17: dload         4
+      19: invokestatic  #14                 // Method java/lang/Double.isFinite:(D)Z
+      22: ifne          27
+      25: iconst_0
+      26: ireturn
+      27: iinc          3, 1
+      30: goto          7
+      33: iconst_1
+      34: ireturn
+
+  private static boolean normalPositive(double);
+    Code:
+       0: dload_0
+       1: invokestatic  #14                 // Method java/lang/Double.isFinite:(D)Z
+       4: ifeq          19
+       7: dload_0
+       8: ldc2_w        #20                 // double 2.2250738585072014E-308d
+      11: dcmpl
+      12: iflt          19
+      15: iconst_1
+      16: goto          20
+      19: iconst_0
+      20: ireturn
+
+  public static tw.experiment.WarmReequilibriumExperiment$Scope bind(tw.geo.AirReferenceScope, tw.surface.SurfaceContract$CandidateRevision);
+    Code:
+       0: new           #22                 // class tw/experiment/WarmReequilibriumExperiment$Scope
+       3: dup
+       4: aload_0
+       5: aload_0
+       6: aload_1
+       7: invokestatic  #24                 // Method tw/experiment/CondensateDepositionExperiment.bind:(Ltw/geo/AirReferenceScope;Ltw/surface/SurfaceContract$CandidateRevision;)Ltw/experiment/CondensateDepositionExperiment$Scope;
+      10: invokespecial #30                 // Method tw/experiment/WarmReequilibriumExperiment$Scope."<init>":(Ltw/geo/AirReferenceScope;Ltw/experiment/CondensateDepositionExperiment$Scope;)V
+      13: areturn
+
+  private static tw.experiment.WarmReequilibriumExperiment$Preparation noPreparation(tw.experiment.WarmReequilibriumExperiment$PreparationStatus);
+    Code:
+       0: new           #33                 // class tw/experiment/WarmReequilibriumExperiment$Preparation
+       3: dup
+       4: aload_0
+       5: invokestatic  #35                 // Method java/util/Optional.empty:()Ljava/util/Optional;
+       8: invokespecial #41                 // Method tw/experiment/WarmReequilibriumExperiment$Preparation."<init>":(Ltw/experiment/WarmReequilibriumExperiment$PreparationStatus;Ljava/util/Optional;)V
+      11: areturn
+
+  private static tw.experiment.WarmReequilibriumExperiment$Result unavailable(tw.experiment.WarmReequilibriumExperiment$Input);
+    Code:
+       0: new           #44                 // class tw/experiment/WarmReequilibriumExperiment$Result
+       3: dup
+       4: aload_0
+       5: getstatic     #46                 // Field tw/experiment/WarmReequilibriumExperiment$Status.UNKNOWN_MODEL_LIMIT:Ltw/experiment/WarmReequilibriumExperiment$Status;
+       8: invokestatic  #35                 // Method java/util/Optional.empty:()Ljava/util/Optional;
+      11: invokestatic  #35                 // Method java/util/Optional.empty:()Ljava/util/Optional;
+      14: invokespecial #52                 // Method tw/experiment/WarmReequilibriumExperiment$Result."<init>":(Ltw/experiment/WarmReequilibriumExperiment$Input;Ltw/experiment/WarmReequilibriumExperiment$Status;Ljava/util/Optional;Ljava/util/Optional;)V
+      17: areturn
+
+  private static tw.experiment.WarmReequilibriumExperiment$Result accepted(tw.experiment.WarmReequilibriumExperiment$Input, tw.experiment.WarmReequilibriumExperiment$State, tw.experiment.WarmReequilibriumExperiment$Ledger);
+    Code:
+       0: new           #44                 // class tw/experiment/WarmReequilibriumExperiment$Result
+       3: dup
+       4: aload_0
+       5: getstatic     #55                 // Field tw/experiment/WarmReequilibriumExperiment$Status.CONDITIONAL_WARM_REEQUILIBRIUM_EXPERIMENT:Ltw/experiment/WarmReequilibriumExperiment$Status;
+       8: aload_1
+       9: invokestatic  #58                 // Method java/util/Optional.of:(Ljava/lang/Object;)Ljava/util/Optional;
+      12: aload_2
+      13: invokestatic  #58                 // Method java/util/Optional.of:(Ljava/lang/Object;)Ljava/util/Optional;
+      16: invokespecial #52                 // Method tw/experiment/WarmReequilibriumExperiment$Result."<init>":(Ltw/experiment/WarmReequilibriumExperiment$Input;Ltw/experiment/WarmReequilibriumExperiment$Status;Ljava/util/Optional;Ljava/util/Optional;)V
+      19: areturn
+
+  private static boolean resolved(double, double, double);
+    Code:
+       0: dload_0
+       1: invokestatic  #62                 // Method normalPositive:(D)Z
+       4: ifeq          35
+       7: dload_2
+       8: invokestatic  #62                 // Method normalPositive:(D)Z
+      11: ifeq          35
+      14: iconst_1
+      15: newarray       double
+      17: dup
+      18: iconst_0
+      19: dload         4
+      21: dastore
+      22: invokestatic  #67                 // Method finite:([D)Z
+      25: ifeq          35
+      28: dload         4
+      30: dconst_0
+      31: dcmpg
+      32: ifge          37
+      35: iconst_0
+      36: ireturn
+      37: dload_0
+      38: dload_2
+      39: dsub
+      40: invokestatic  #71                 // Method java/lang/Math.abs:(D)D
+      43: dstore        6
+      45: ldc2_w        #77                 // double 8.0d
+      48: dload_0
+      49: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+      52: dload_2
+      53: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+      56: dadd
+      57: dmul
+      58: dload         4
+      60: dadd
+      61: dstore        8
+      63: iconst_2
+      64: newarray       double
+      66: dup
+      67: iconst_0
+      68: dload         6
+      70: dastore
+      71: dup
+      72: iconst_1
+      73: dload         8
+      75: dastore
+      76: invokestatic  #67                 // Method finite:([D)Z
+      79: ifeq          106
+      82: dload         6
+      84: dload         8
+      86: dadd
+      87: invokestatic  #82                 // Method java/lang/Math.nextUp:(D)D
+      90: ldc2_w        #85                 // double 0.01d
+      93: dload_2
+      94: dmul
+      95: invokestatic  #87                 // Method java/lang/Math.nextDown:(D)D
+      98: dcmpg
+      99: ifgt          106
+     102: iconst_1
+     103: goto          107
+     106: iconst_0
+     107: ireturn
+
+  private static tw.experiment.WarmReequilibriumExperiment$State state(tw.experiment.CondensateDepositionExperiment$State, double, double, double, double, tw.experiment.WarmReequilibriumExperiment$AirPhase);
+    Code:
+       0: new           #90                 // class tw/experiment/WarmReequilibriumExperiment$State
+       3: dup
+       4: aload_0
+       5: invokevirtual #92                 // Method tw/experiment/CondensateDepositionExperiment$State.lowerDryKgM2:()D
+       8: dload_1
+       9: dload_3
+      10: dload         5
+      12: aload_0
+      13: invokevirtual #98                 // Method tw/experiment/CondensateDepositionExperiment$State.surfacePressurePa:()D
+      16: aload_0
+      17: invokevirtual #101                // Method tw/experiment/CondensateDepositionExperiment$State.representativeLowPressurePa:()D
+      20: dload         7
+      22: aload_0
+      23: invokevirtual #104                // Method tw/experiment/CondensateDepositionExperiment$State.receivingLiquidKgM2:()D
+      26: aload_0
+      27: invokevirtual #107                // Method tw/experiment/CondensateDepositionExperiment$State.receivingSkinK:()D
+      30: aload_0
+      31: invokevirtual #110                // Method tw/experiment/CondensateDepositionExperiment$State.receivingEnthalpyJm2:()D
+      34: aload         9
+      36: invokespecial #113                // Method tw/experiment/WarmReequilibriumExperiment$State."<init>":(DDDDDDDDDDLtw/experiment/WarmReequilibriumExperiment$AirPhase;)V
+      39: areturn
+
+  private static double pressureTolerance(double);
+    Code:
+       0: ldc2_w        #116                // double 1.0E-8d
+       3: ldc2_w        #77                 // double 8.0d
+       6: dload_0
+       7: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+      10: dmul
+      11: invokestatic  #118                // Method java/lang/Math.max:(DD)D
+      14: dreturn
+
+  private static tw.experiment.WarmReequilibriumExperiment$Result solve(tw.experiment.WarmReequilibriumExperiment$Input);
+    Code:
+       0: aload_0
+       1: getfield      #122                // Field tw/experiment/WarmReequilibriumExperiment$Input.deposition:Ltw/experiment/CondensateDepositionExperiment$Result;
+       4: astore_1
+       5: aload_1
+       6: invokevirtual #128                // Method tw/experiment/CondensateDepositionExperiment$Result.state:()Ljava/util/Optional;
+       9: invokevirtual #133                // Method java/util/Optional.orElseThrow:()Ljava/lang/Object;
+      12: checkcast     #93                 // class tw/experiment/CondensateDepositionExperiment$State
+      15: astore_2
+      16: aload_1
+      17: invokevirtual #137                // Method tw/experiment/CondensateDepositionExperiment$Result.input:()Ltw/experiment/CondensateDepositionExperiment$Input;
+      20: invokevirtual #141                // Method tw/experiment/CondensateDepositionExperiment$Input.condensation:()Ltw/experiment/WarmCondensationExperiment$Result;
+      23: invokevirtual #147                // Method tw/experiment/WarmCondensationExperiment$Result.input:()Ltw/experiment/WarmCondensationExperiment$Input;
+      26: invokevirtual #152                // Method tw/experiment/WarmCondensationExperiment$Input.canonical:()Ltw/climate/LocalThermalPilot$Result;
+      29: astore_3
+      30: aload_3
+      31: invokevirtual #158                // Method tw/climate/LocalThermalPilot$Result.profile:()Ltw/climate/LocalThermalPilot$Profile;
+      34: astore        4
+      36: aload_3
+      37: invokevirtual #164                // Method tw/climate/LocalThermalPilot$Result.state:()Ljava/util/Optional;
+      40: invokevirtual #133                // Method java/util/Optional.orElseThrow:()Ljava/lang/Object;
+      43: checkcast     #165                // class tw/climate/LocalThermalPilot$State
+      46: astore        5
+      48: aload_2
+      49: invokevirtual #92                 // Method tw/experiment/CondensateDepositionExperiment$State.lowerDryKgM2:()D
+      52: dstore        6
+      54: aload_2
+      55: invokevirtual #167                // Method tw/experiment/CondensateDepositionExperiment$State.lowerVapourKgM2:()D
+      58: dstore        8
+      60: aload_2
+      61: invokevirtual #170                // Method tw/experiment/CondensateDepositionExperiment$State.suspendedLiquidKgM2:()D
+      64: dstore        10
+      66: aload_2
+      67: invokevirtual #173                // Method tw/experiment/CondensateDepositionExperiment$State.lowAirK:()D
+      70: dstore        12
+      72: aload_2
+      73: invokevirtual #176                // Method tw/experiment/CondensateDepositionExperiment$State.lowAirEnthalpyJm2:()D
+      76: dstore        14
+      78: aload_2
+      79: invokevirtual #98                 // Method tw/experiment/CondensateDepositionExperiment$State.surfacePressurePa:()D
+      82: dstore        16
+      84: aload_2
+      85: invokevirtual #101                // Method tw/experiment/CondensateDepositionExperiment$State.representativeLowPressurePa:()D
+      88: dstore        18
+      90: dload         8
+      92: dload         10
+      94: dadd
+      95: dstore        20
+      97: dload         6
+      99: invokestatic  #62                 // Method normalPositive:(D)Z
+     102: ifeq          213
+     105: dload         8
+     107: invokestatic  #62                 // Method normalPositive:(D)Z
+     110: ifeq          213
+     113: dload         20
+     115: invokestatic  #62                 // Method normalPositive:(D)Z
+     118: ifeq          213
+     121: iconst_5
+     122: newarray       double
+     124: dup
+     125: iconst_0
+     126: dload         10
+     128: dastore
+     129: dup
+     130: iconst_1
+     131: dload         12
+     133: dastore
+     134: dup
+     135: iconst_2
+     136: dload         14
+     138: dastore
+     139: dup
+     140: iconst_3
+     141: dload         16
+     143: dastore
+     144: dup
+     145: iconst_4
+     146: dload         18
+     148: dastore
+     149: invokestatic  #67                 // Method finite:([D)Z
+     152: ifeq          213
+     155: dload         10
+     157: dconst_0
+     158: dcmpg
+     159: iflt          213
+     162: dload         10
+     164: dconst_0
+     165: dcmpl
+     166: ifle          177
+     169: dload         10
+     171: invokestatic  #62                 // Method normalPositive:(D)Z
+     174: ifeq          213
+     177: dload         12
+     179: ldc2_w        #179                // double 273.15d
+     182: dcmpg
+     183: ifle          213
+     186: dload         12
+     188: ldc2_w        #181                // double 308.15d
+     191: dcmpl
+     192: ifgt          213
+     195: dload         16
+     197: ldc2_w        #183                // double 50000.0d
+     200: dcmpg
+     201: iflt          213
+     204: dload         16
+     206: ldc2_w        #185                // double 110000.0d
+     209: dcmpl
+     210: ifle          218
+     213: aload_0
+     214: invokestatic  #187                // Method unavailable:(Ltw/experiment/WarmReequilibriumExperiment$Input;)Ltw/experiment/WarmReequilibriumExperiment$Result;
+     217: areturn
+     218: aload         4
+     220: invokevirtual #191                // Method tw/climate/LocalThermalPilot$Profile.topPressurePa:()D
+     223: aload         4
+     225: invokevirtual #196                // Method tw/climate/LocalThermalPilot$Profile.gravity:()D
+     228: aload         5
+     230: invokevirtual #199                // Method tw/climate/LocalThermalPilot$State.upperDryKgM2:()D
+     233: aload         5
+     235: invokevirtual #202                // Method tw/climate/LocalThermalPilot$State.upperVapourKgM2:()D
+     238: dadd
+     239: dmul
+     240: dadd
+     241: dstore        22
+     243: dload         22
+     245: aload         4
+     247: invokevirtual #196                // Method tw/climate/LocalThermalPilot$Profile.gravity:()D
+     250: dload         6
+     252: dload         20
+     254: dadd
+     255: dmul
+     256: dadd
+     257: dstore        24
+     259: dload         22
+     261: ldc2_w        #205                // double 0.5d
+     264: aload         4
+     266: invokevirtual #196                // Method tw/climate/LocalThermalPilot$Profile.gravity:()D
+     269: dmul
+     270: dload         6
+     272: dload         20
+     274: dadd
+     275: dmul
+     276: dadd
+     277: dstore        26
+     279: iconst_3
+     280: newarray       double
+     282: dup
+     283: iconst_0
+     284: dload         22
+     286: dastore
+     287: dup
+     288: iconst_1
+     289: dload         24
+     291: dastore
+     292: dup
+     293: iconst_2
+     294: dload         26
+     296: dastore
+     297: invokestatic  #67                 // Method finite:([D)Z
+     300: ifeq          372
+     303: dload         16
+     305: dload         18
+     307: dcmpl
+     308: ifle          372
+     311: dload         18
+     313: dload         22
+     315: dcmpl
+     316: ifle          372
+     319: dload         24
+     321: dload         16
+     323: dsub
+     324: invokestatic  #71                 // Method java/lang/Math.abs:(D)D
+     327: dload         16
+     329: invokestatic  #207                // Method pressureTolerance:(D)D
+     332: dcmpl
+     333: ifgt          372
+     336: dload         26
+     338: dload         18
+     340: dsub
+     341: invokestatic  #71                 // Method java/lang/Math.abs:(D)D
+     344: dload         18
+     346: invokestatic  #207                // Method pressureTolerance:(D)D
+     349: dcmpl
+     350: ifgt          372
+     353: aload         4
+     355: dload         6
+     357: dload         8
+     359: dload         10
+     361: dload         12
+     363: invokestatic  #210                // Method tw/experiment/WarmCondensationExperiment.enthalpy:(Ltw/climate/LocalThermalPilot$Profile;DDDD)D
+     366: dload         14
+     368: dcmpl
+     369: ifeq          377
+     372: aload_0
+     373: invokestatic  #187                // Method unavailable:(Ltw/experiment/WarmReequilibriumExperiment$Input;)Ltw/experiment/WarmReequilibriumExperiment$Result;
+     376: areturn
+     377: dload         6
+     379: dload         16
+     381: dload         12
+     383: dload         8
+     385: invokestatic  #214                // Method java/util/OptionalDouble.of:(D)Ljava/util/OptionalDouble;
+     388: invokestatic  #219                // Method tw/experiment/WarmCondensationExperiment.capacity:(DDDLjava/util/OptionalDouble;)Ltw/core/WarmSaturationCapacity$Assessment;
+     391: astore        28
+     393: aload         28
+     395: invokestatic  #223                // Method tw/experiment/WarmCondensationExperiment.relation:(Ltw/core/WarmSaturationCapacity$Assessment;)Ltw/core/WarmSaturationCapacity$RelativeToCapacity;
+     398: astore        29
+     400: aload         29
+     402: ifnull        416
+     405: aload         28
+     407: invokevirtual #227                // Method tw/core/WarmSaturationCapacity$Assessment.capacity:()Ljava/util/Optional;
+     410: invokevirtual #231                // Method java/util/Optional.isEmpty:()Z
+     413: ifeq          421
+     416: aload_0
+     417: invokestatic  #187                // Method unavailable:(Ltw/experiment/WarmReequilibriumExperiment$Input;)Ltw/experiment/WarmReequilibriumExperiment$Result;
+     420: areturn
+     421: aload         28
+     423: invokevirtual #227                // Method tw/core/WarmSaturationCapacity$Assessment.capacity:()Ljava/util/Optional;
+     426: invokevirtual #133                // Method java/util/Optional.orElseThrow:()Ljava/lang/Object;
+     429: checkcast     #235                // class tw/core/WarmSaturationCapacity$Capacity
+     432: invokevirtual #237                // Method tw/core/WarmSaturationCapacity$Capacity.saturationVaporKg:()D
+     435: dstore        30
+     437: aload_2
+     438: invokevirtual #240                // Method tw/experiment/CondensateDepositionExperiment$State.airPhase:()Ltw/experiment/CondensateDepositionExperiment$AirPhase;
+     441: getstatic     #244                // Field tw/experiment/CondensateDepositionExperiment$AirPhase.NEEDS_REEQUILIBRATION:Ltw/experiment/CondensateDepositionExperiment$AirPhase;
+     444: if_acmpeq     552
+     447: aload_2
+     448: invokevirtual #240                // Method tw/experiment/CondensateDepositionExperiment$State.airPhase:()Ltw/experiment/CondensateDepositionExperiment$AirPhase;
+     451: getstatic     #250                // Field tw/experiment/CondensateDepositionExperiment$AirPhase.UNSATURATED:Ltw/experiment/CondensateDepositionExperiment$AirPhase;
+     454: if_acmpne     480
+     457: dload         10
+     459: dconst_0
+     460: dcmpl
+     461: ifne          480
+     464: aload         29
+     466: getstatic     #253                // Field tw/core/WarmSaturationCapacity$RelativeToCapacity.BELOW_MODEL_CAPACITY:Ltw/core/WarmSaturationCapacity$RelativeToCapacity;
+     469: if_acmpne     480
+     472: getstatic     #259                // Field tw/experiment/WarmReequilibriumExperiment$AirPhase.UNSATURATED:Ltw/experiment/WarmReequilibriumExperiment$AirPhase;
+     475: astore        32
+     477: goto          518
+     480: aload_2
+     481: invokevirtual #240                // Method tw/experiment/CondensateDepositionExperiment$State.airPhase:()Ltw/experiment/CondensateDepositionExperiment$AirPhase;
+     484: getstatic     #264                // Field tw/experiment/CondensateDepositionExperiment$AirPhase.SATURATED_LIQUID:Ltw/experiment/CondensateDepositionExperiment$AirPhase;
+     487: if_acmpne     513
+     490: dload         10
+     492: dconst_0
+     493: dcmpl
+     494: ifle          513
+     497: aload         29
+     499: getstatic     #267                // Field tw/core/WarmSaturationCapacity$RelativeToCapacity.AT_OR_NUMERIC_BOUNDARY:Ltw/core/WarmSaturationCapacity$RelativeToCapacity;
+     502: if_acmpne     513
+     505: getstatic     #270                // Field tw/experiment/WarmReequilibriumExperiment$AirPhase.SATURATED_LIQUID:Ltw/experiment/WarmReequilibriumExperiment$AirPhase;
+     508: astore        32
+     510: goto          518
+     513: aload_0
+     514: invokestatic  #187                // Method unavailable:(Ltw/experiment/WarmReequilibriumExperiment$Input;)Ltw/experiment/WarmReequilibriumExperiment$Result;
+     517: areturn
+     518: aload_0
+     519: aload_2
+     520: dload         8
+     522: dload         10
+     524: dload         12
+     526: dload         14
+     528: aload         32
+     530: invokestatic  #272                // Method state:(Ltw/experiment/CondensateDepositionExperiment$State;DDDDLtw/experiment/WarmReequilibriumExperiment$AirPhase;)Ltw/experiment/WarmReequilibriumExperiment$State;
+     533: new           #275                // class tw/experiment/WarmReequilibriumExperiment$Ledger
+     536: dup
+     537: dconst_0
+     538: dconst_0
+     539: dconst_0
+     540: dconst_0
+     541: dconst_0
+     542: dload         30
+     544: iconst_0
+     545: invokespecial #277                // Method tw/experiment/WarmReequilibriumExperiment$Ledger."<init>":(DDDDDDI)V
+     548: invokestatic  #280                // Method accepted:(Ltw/experiment/WarmReequilibriumExperiment$Input;Ltw/experiment/WarmReequilibriumExperiment$State;Ltw/experiment/WarmReequilibriumExperiment$Ledger;)Ltw/experiment/WarmReequilibriumExperiment$Result;
+     551: areturn
+     552: dload         10
+     554: dconst_0
+     555: dcmpg
+     556: ifle          575
+     559: dload         20
+     561: dload         8
+     563: dcmpl
+     564: ifle          575
+     567: aload         29
+     569: getstatic     #253                // Field tw/core/WarmSaturationCapacity$RelativeToCapacity.BELOW_MODEL_CAPACITY:Ltw/core/WarmSaturationCapacity$RelativeToCapacity;
+     572: if_acmpeq     580
+     575: aload_0
+     576: invokestatic  #187                // Method unavailable:(Ltw/experiment/WarmReequilibriumExperiment$Input;)Ltw/experiment/WarmReequilibriumExperiment$Result;
+     579: areturn
+     580: aload         4
+     582: dload         6
+     584: dload         20
+     586: dload         16
+     588: dload         12
+     590: invokestatic  #284                // Method tw/experiment/WarmCondensationExperiment.equilibrium:(Ltw/climate/LocalThermalPilot$Profile;DDDD)Ltw/experiment/WarmCondensationExperiment$Trial;
+     593: astore        32
+     595: aload         32
+     597: ifnull        611
+     600: aload         32
+     602: invokevirtual #288                // Method tw/experiment/WarmCondensationExperiment$Trial.enthalpy:()D
+     605: dload         14
+     607: dcmpg
+     608: ifgt          616
+     611: aload_0
+     612: invokestatic  #187                // Method unavailable:(Ltw/experiment/WarmReequilibriumExperiment$Input;)Ltw/experiment/WarmReequilibriumExperiment$Result;
+     615: areturn
+     616: aload         4
+     618: dload         6
+     620: dload         20
+     622: dload         16
+     624: dload         12
+     626: dload         14
+     628: aload         32
+     630: invokestatic  #292                // Method tw/experiment/WarmCondensationExperiment.solveEquilibrium:(Ltw/climate/LocalThermalPilot$Profile;DDDDDLtw/experiment/WarmCondensationExperiment$Trial;)Ltw/experiment/WarmCondensationExperiment$PhaseSolution;
+     633: astore        33
+     635: aload         33
+     637: ifnonnull     645
+     640: aload_0
+     641: invokestatic  #187                // Method unavailable:(Ltw/experiment/WarmReequilibriumExperiment$Input;)Ltw/experiment/WarmReequilibriumExperiment$Result;
+     644: areturn
+     645: aload         33
+     647: invokevirtual #296                // Method tw/experiment/WarmCondensationExperiment$PhaseSolution.trial:()Ltw/experiment/WarmCondensationExperiment$Trial;
+     650: astore        34
+     652: aload         34
+     654: invokevirtual #302                // Method tw/experiment/WarmCondensationExperiment$Trial.vapour:()D
+     657: dstore        35
+     659: aload         34
+     661: invokevirtual #305                // Method tw/experiment/WarmCondensationExperiment$Trial.liquid:()D
+     664: dstore        37
+     666: aload         34
+     668: invokevirtual #308                // Method tw/experiment/WarmCondensationExperiment$Trial.t:()D
+     671: dstore        39
+     673: aload         34
+     675: invokevirtual #288                // Method tw/experiment/WarmCondensationExperiment$Trial.enthalpy:()D
+     678: dstore        41
+     680: dload         35
+     682: dload         8
+     684: dsub
+     685: dstore        43
+     687: dload         10
+     689: dload         37
+     691: dsub
+     692: dstore        45
+     694: dload         43
+     696: invokestatic  #62                 // Method normalPositive:(D)Z
+     699: ifeq          771
+     702: dload         45
+     704: invokestatic  #62                 // Method normalPositive:(D)Z
+     707: ifeq          771
+     710: iconst_4
+     711: newarray       double
+     713: dup
+     714: iconst_0
+     715: dload         35
+     717: dastore
+     718: dup
+     719: iconst_1
+     720: dload         37
+     722: dastore
+     723: dup
+     724: iconst_2
+     725: dload         39
+     727: dastore
+     728: dup
+     729: iconst_3
+     730: dload         41
+     732: dastore
+     733: invokestatic  #67                 // Method finite:([D)Z
+     736: ifeq          771
+     739: dload         39
+     741: ldc2_w        #179                // double 273.15d
+     744: dcmpg
+     745: ifle          771
+     748: dload         39
+     750: dload         12
+     752: dcmpl
+     753: ifge          771
+     756: dload         37
+     758: dconst_0
+     759: dcmpg
+     760: iflt          771
+     763: dload         37
+     765: dload         10
+     767: dcmpl
+     768: iflt          776
+     771: aload_0
+     772: invokestatic  #187                // Method unavailable:(Ltw/experiment/WarmReequilibriumExperiment$Input;)Ltw/experiment/WarmReequilibriumExperiment$Result;
+     775: areturn
+     776: dload         6
+     778: dload         16
+     780: dload         39
+     782: dload         35
+     784: invokestatic  #214                // Method java/util/OptionalDouble.of:(D)Ljava/util/OptionalDouble;
+     787: invokestatic  #219                // Method tw/experiment/WarmCondensationExperiment.capacity:(DDDLjava/util/OptionalDouble;)Ltw/core/WarmSaturationCapacity$Assessment;
+     790: invokestatic  #223                // Method tw/experiment/WarmCondensationExperiment.relation:(Ltw/core/WarmSaturationCapacity$Assessment;)Ltw/core/WarmSaturationCapacity$RelativeToCapacity;
+     793: astore        47
+     795: aload         33
+     797: invokevirtual #311                // Method tw/experiment/WarmCondensationExperiment$PhaseSolution.phase:()Ltw/experiment/WarmCondensationExperiment$Phase;
+     800: getstatic     #315                // Field tw/experiment/WarmCondensationExperiment$Phase.UNSATURATED:Ltw/experiment/WarmCondensationExperiment$Phase;
+     803: if_acmpne     829
+     806: dload         37
+     808: dconst_0
+     809: dcmpl
+     810: ifne          829
+     813: aload         47
+     815: getstatic     #253                // Field tw/core/WarmSaturationCapacity$RelativeToCapacity.BELOW_MODEL_CAPACITY:Ltw/core/WarmSaturationCapacity$RelativeToCapacity;
+     818: if_acmpne     829
+     821: getstatic     #259                // Field tw/experiment/WarmReequilibriumExperiment$AirPhase.UNSATURATED:Ltw/experiment/WarmReequilibriumExperiment$AirPhase;
+     824: astore        48
+     826: goto          869
+     829: aload         33
+     831: invokevirtual #311                // Method tw/experiment/WarmCondensationExperiment$PhaseSolution.phase:()Ltw/experiment/WarmCondensationExperiment$Phase;
+     834: getstatic     #320                // Field tw/experiment/WarmCondensationExperiment$Phase.SATURATED_LIQUID:Ltw/experiment/WarmCondensationExperiment$Phase;
+     837: if_acmpne     864
+     840: dload         37
+     842: invokestatic  #62                 // Method normalPositive:(D)Z
+     845: ifeq          864
+     848: aload         47
+     850: getstatic     #267                // Field tw/core/WarmSaturationCapacity$RelativeToCapacity.AT_OR_NUMERIC_BOUNDARY:Ltw/core/WarmSaturationCapacity$RelativeToCapacity;
+     853: if_acmpne     864
+     856: getstatic     #270                // Field tw/experiment/WarmReequilibriumExperiment$AirPhase.SATURATED_LIQUID:Ltw/experiment/WarmReequilibriumExperiment$AirPhase;
+     859: astore        48
+     861: goto          869
+     864: aload_0
+     865: invokestatic  #187                // Method unavailable:(Ltw/experiment/WarmReequilibriumExperiment$Input;)Ltw/experiment/WarmReequilibriumExperiment$Result;
+     868: areturn
+     869: aload         4
+     871: dload         6
+     873: dload         8
+     875: dload         10
+     877: invokestatic  #322                // Method tw/experiment/WarmCondensationExperiment.heatCapacity:(Ltw/climate/LocalThermalPilot$Profile;DDD)D
+     880: dstore        49
+     882: dload         49
+     884: dload         12
+     886: ldc2_w        #179                // double 273.15d
+     889: dsub
+     890: dmul
+     891: dstore        51
+     893: aload         4
+     895: dload         6
+     897: dload         35
+     899: dload         37
+     901: invokestatic  #322                // Method tw/experiment/WarmCondensationExperiment.heatCapacity:(Ltw/climate/LocalThermalPilot$Profile;DDD)D
+     904: dload         39
+     906: ldc2_w        #179                // double 273.15d
+     909: dsub
+     910: dmul
+     911: dstore        53
+     913: dload         49
+     915: dload         12
+     917: dload         39
+     919: dsub
+     920: dmul
+     921: dload         43
+     923: aload         4
+     925: invokevirtual #326                // Method tw/climate/LocalThermalPilot$Profile.vapourCp:()D
+     928: dmul
+     929: dload         45
+     931: aload         4
+     933: invokevirtual #329                // Method tw/climate/LocalThermalPilot$Profile.liquidCp:()D
+     936: dmul
+     937: dsub
+     938: dload         39
+     940: ldc2_w        #179                // double 273.15d
+     943: dsub
+     944: dmul
+     945: dsub
+     946: dstore        55
+     948: dload         8
+     950: aload         4
+     952: invokevirtual #332                // Method tw/climate/LocalThermalPilot$Profile.latentReferenceJPerKg:()D
+     955: dmul
+     956: dstore        57
+     958: dload         35
+     960: aload         4
+     962: invokevirtual #332                // Method tw/climate/LocalThermalPilot$Profile.latentReferenceJPerKg:()D
+     965: dmul
+     966: dstore        59
+     968: dload         43
+     970: aload         4
+     972: invokevirtual #332                // Method tw/climate/LocalThermalPilot$Profile.latentReferenceJPerKg:()D
+     975: dmul
+     976: dstore        61
+     978: ldc2_w        #77                 // double 8.0d
+     981: dload         51
+     983: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+     986: dload         53
+     988: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+     991: dadd
+     992: dmul
+     993: dstore        63
+     995: ldc2_w        #77                 // double 8.0d
+     998: dload         57
+    1000: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+    1003: dload         59
+    1005: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+    1008: dadd
+    1009: dmul
+    1010: dstore        65
+    1012: dload         63
+    1014: dload         65
+    1016: dadd
+    1017: ldc2_w        #77                 // double 8.0d
+    1020: dload         14
+    1022: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+    1025: dload         41
+    1027: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+    1030: dadd
+    1031: dmul
+    1032: dadd
+    1033: dstore        67
+    1035: dload         45
+    1037: dload         43
+    1039: ldc2_w        #77                 // double 8.0d
+    1042: dload         10
+    1044: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+    1047: dload         37
+    1049: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+    1052: dadd
+    1053: dload         8
+    1055: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+    1058: dadd
+    1059: dload         35
+    1061: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+    1064: dadd
+    1065: dmul
+    1066: invokestatic  #335                // Method resolved:(DDD)Z
+    1069: ifeq          1126
+    1072: dload         55
+    1074: dload         61
+    1076: dload         63
+    1078: invokestatic  #335                // Method resolved:(DDD)Z
+    1081: ifeq          1126
+    1084: dload         59
+    1086: dload         57
+    1088: dsub
+    1089: dload         61
+    1091: dload         65
+    1093: invokestatic  #335                // Method resolved:(DDD)Z
+    1096: ifeq          1126
+    1099: dload         41
+    1101: dload         14
+    1103: dsub
+    1104: invokestatic  #71                 // Method java/lang/Math.abs:(D)D
+    1107: dload         67
+    1109: dadd
+    1110: invokestatic  #82                 // Method java/lang/Math.nextUp:(D)D
+    1113: ldc2_w        #85                 // double 0.01d
+    1116: dload         61
+    1118: dmul
+    1119: invokestatic  #87                 // Method java/lang/Math.nextDown:(D)D
+    1122: dcmpl
+    1123: ifle          1131
+    1126: aload_0
+    1127: invokestatic  #187                // Method unavailable:(Ltw/experiment/WarmReequilibriumExperiment$Input;)Ltw/experiment/WarmReequilibriumExperiment$Result;
+    1130: areturn
+    1131: dload         35
+    1133: dload         37
+    1135: dadd
+    1136: dload         20
+    1138: dsub
+    1139: dstore        69
+    1141: dload         41
+    1143: dload         14
+    1145: dsub
+    1146: dstore        71
+    1148: dload         22
+    1150: aload         4
+    1152: invokevirtual #196                // Method tw/climate/LocalThermalPilot$Profile.gravity:()D
+    1155: dload         6
+    1157: dload         35
+    1159: dload         37
+    1161: dadd
+    1162: dadd
+    1163: dmul
+    1164: dadd
+    1165: dload         16
+    1167: dsub
+    1168: dstore        73
+    1170: dload         22
+    1172: ldc2_w        #205                // double 0.5d
+    1175: aload         4
+    1177: invokevirtual #196                // Method tw/climate/LocalThermalPilot$Profile.gravity:()D
+    1180: dmul
+    1181: dload         6
+    1183: dload         35
+    1185: dload         37
+    1187: dadd
+    1188: dadd
+    1189: dmul
+    1190: dadd
+    1191: dload         18
+    1193: dsub
+    1194: dstore        75
+    1196: ldc2_w        #339                // double 1.0E-9d
+    1199: ldc2_w        #341                // double 64.0d
+    1202: dload         20
+    1204: invokestatic  #71                 // Method java/lang/Math.abs:(D)D
+    1207: dload         35
+    1209: dload         37
+    1211: dadd
+    1212: invokestatic  #71                 // Method java/lang/Math.abs:(D)D
+    1215: invokestatic  #118                // Method java/lang/Math.max:(DD)D
+    1218: invokestatic  #79                 // Method java/lang/Math.ulp:(D)D
+    1221: dmul
+    1222: invokestatic  #118                // Method java/lang/Math.max:(DD)D
+    1225: dstore        77
+    1227: ldc2_w        #343                // double 1.0E-6d
+    1230: ldc2_w        #345                // double 1.0E-10d
+    1233: dload         14
+    1235: invokestatic  #71                 // Method java/lang/Math.abs:(D)D
+    1238: dload         41
+    1240: invokestatic  #71                 // Method java/lang/Math.abs:(D)D
+    1243: dadd
+    1244: dmul
+    1245: invokestatic  #118                // Method java/lang/Math.max:(DD)D
+    1248: dstore        79
+    1250: bipush        6
+    1252: newarray       double
+    1254: dup
+    1255: iconst_0
+    1256: dload         69
+    1258: dastore
+    1259: dup
+    1260: iconst_1
+    1261: dload         71
+    1263: dastore
+    1264: dup
+    1265: iconst_2
+    1266: dload         73
+    1268: dastore
+    1269: dup
+    1270: iconst_3
+    1271: dload         75
+    1273: dastore
+    1274: dup
+    1275: iconst_4
+    1276: dload         77
+    1278: dastore
+    1279: dup
+    1280: iconst_5
+    1281: dload         79
+    1283: dastore
+    1284: invokestatic  #67                 // Method finite:([D)Z
+    1287: ifeq          1340
+    1290: dload         69
+    1292: invokestatic  #71                 // Method java/lang/Math.abs:(D)D
+    1295: dload         77
+    1297: dcmpl
+    1298: ifgt          1340
+    1301: dload         71
+    1303: invokestatic  #71                 // Method java/lang/Math.abs:(D)D
+    1306: dload         79
+    1308: dcmpl
+    1309: ifgt          1340
+    1312: dload         73
+    1314: invokestatic  #71                 // Method java/lang/Math.abs:(D)D
+    1317: dload         16
+    1319: invokestatic  #207                // Method pressureTolerance:(D)D
+    1322: dcmpl
+    1323: ifgt          1340
+    1326: dload         75
+    1328: invokestatic  #71                 // Method java/lang/Math.abs:(D)D
+    1331: dload         18
+    1333: invokestatic  #207                // Method pressureTolerance:(D)D
+    1336: dcmpl
+    1337: ifle          1345
+    1340: aload_0
+    1341: invokestatic  #187                // Method unavailable:(Ltw/experiment/WarmReequilibriumExperiment$Input;)Ltw/experiment/WarmReequilibriumExperiment$Result;
+    1344: areturn
+    1345: aload_0
+    1346: aload_2
+    1347: dload         35
+    1349: dload         37
+    1351: dload         39
+    1353: dload         41
+    1355: aload         48
+    1357: invokestatic  #272                // Method state:(Ltw/experiment/CondensateDepositionExperiment$State;DDDDLtw/experiment/WarmReequilibriumExperiment$AirPhase;)Ltw/experiment/WarmReequilibriumExperiment$State;
+    1360: new           #275                // class tw/experiment/WarmReequilibriumExperiment$Ledger
+    1363: dup
+    1364: dload         43
+    1366: dload         69
+    1368: dload         71
+    1370: dload         73
+    1372: dload         75
+    1374: aload         34
+    1376: invokevirtual #347                // Method tw/experiment/WarmCondensationExperiment$Trial.capacity:()D
+    1379: aload         33
+    1381: invokevirtual #349                // Method tw/experiment/WarmCondensationExperiment$PhaseSolution.iterations:()I
+    1384: invokespecial #277                // Method tw/experiment/WarmReequilibriumExperiment$Ledger."<init>":(DDDDDDI)V
+    1387: invokestatic  #280                // Method accepted:(Ltw/experiment/WarmReequilibriumExperiment$Input;Ltw/experiment/WarmReequilibriumExperiment$State;Ltw/experiment/WarmReequilibriumExperiment$Ledger;)Ltw/experiment/WarmReequilibriumExperiment$Result;
+    1390: areturn
+}

@@ -1,0 +1,163 @@
+--- frozen/OB2/WarmCondensationExperiment.java
++++ overlay/OB2/WarmCondensationExperiment.java
+@@ -17,7 +17,7 @@
+  */
+ public final class WarmCondensationExperiment {
+     private WarmCondensationExperiment(){}
+-    private static final double T_REF_K=273.15; // same frozen pilot reference
++    static final double T_REF_K=273.15; // same frozen pilot reference
+     private static final int MAX_ITERATIONS=64;
+     public enum PreparationStatus { CANONICAL_READY, BOUNDARY_READY, UNKNOWN_SOURCE, UNKNOWN_INPUT, UNKNOWN_MODEL_LIMIT }
+     public enum Status { CONDITIONAL_WARM_PHASE_EXPERIMENT, UNKNOWN_INPUT, UNKNOWN_MODEL_LIMIT }
+@@ -121,30 +121,29 @@
+     private static Result accepted(Input i,State s,Ledger l){
+         return new Result(i,Status.CONDITIONAL_WARM_PHASE_EXPERIMENT,Optional.of(s),Optional.of(l));
+     }
+-    private static double heatCapacity(LocalThermalPilot.Profile p,double d,double v,double l){
++    static double heatCapacity(LocalThermalPilot.Profile p,double d,double v,double l){
+         return d*p.dryCp()+v*p.vapourCp()+l*p.liquidCp();
+     }
+-    private static double enthalpy(LocalThermalPilot.Profile p,double d,double v,double l,double t){
++    static double enthalpy(LocalThermalPilot.Profile p,double d,double v,double l,double t){
+         return heatCapacity(p,d,v,l)*(t-T_REF_K)+v*p.latentReferenceJPerKg();
+     }
+-    private static WarmSaturationCapacity.Assessment capacity(Anchor a,double t,OptionalDouble assumedVapour){
++    static WarmSaturationCapacity.Assessment capacity(double d,double ps,double t,OptionalDouble assumedVapour){
+         return WarmSaturationCapacity.assess(new WarmSaturationCapacity.AssumedParcel(
+                 WarmSaturationCapacity.Phase.LIQUID_WATER_REFERENCE,OptionalDouble.of(t-T_REF_K),
+-                OptionalDouble.of(a.surfacePressurePa()),OptionalDouble.of(a.lowerDryKgM2()),
++                OptionalDouble.of(ps),OptionalDouble.of(d),
+                 OptionalDouble.empty(),assumedVapour));
+     }
+-    private static WarmSaturationCapacity.RelativeToCapacity relation(WarmSaturationCapacity.Assessment a){
++    static WarmSaturationCapacity.RelativeToCapacity relation(WarmSaturationCapacity.Assessment a){
+         return a.status()==WarmSaturationCapacity.Status.EXPLICIT_TOTAL_DIAGNOSTIC_ASSUMED?
+                 a.explicitTotal().orElseThrow().relativeToCapacity():null;
+     }
+-    private record Trial(double t,double vapour,double liquid,double enthalpy,double capacity) {}
++    record Trial(double t,double vapour,double liquid,double enthalpy,double capacity) {}
+     /** Only the existing capacity law. Clamp by finite total water, not an RH/latent-heat correction. */
+-    private static Trial equilibrium(Input i,double t){
+-        var a=i.initial;var p=i.canonical.profile();
+-        var c=capacity(a,t,OptionalDouble.empty());
++    static Trial equilibrium(LocalThermalPilot.Profile p,double d,double w,double ps,double t){
++        var c=capacity(d,ps,t,OptionalDouble.empty());
+         if(c.status()!=WarmSaturationCapacity.Status.CAPACITY_ONLY_ASSUMED||c.capacity().isEmpty())return null;
+-        double sat=c.capacity().orElseThrow().saturationVaporKg(),v=Math.min(a.lowerVapourKgM2(),sat),l=a.lowerVapourKgM2()-v;
+-        double h=enthalpy(p,a.lowerDryKgM2(),v,l,t);
++        double sat=c.capacity().orElseThrow().saturationVaporKg(),v=Math.min(w,sat),l=w-v;
++        double h=enthalpy(p,d,v,l,t);
+         return finite(t,v,l,h,sat)&&normalPositive(v)&&l>=0&&normalPositive(sat)?new Trial(t,v,l,h,sat):null;
+     }
+     private static double energyTolerance(double old,double now,double q){
+@@ -165,10 +164,10 @@
+         if(!normalPositive(d)||!normalPositive(w)|| !finite(oldT,oldH,ps,pm)
+                 ||oldT<=T_REF_K||oldT>T_REF_K+35||ps<50000||ps>110000)
+             return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
+-        var startAssessment=capacity(a,oldT,OptionalDouble.of(w));
++        var startAssessment=capacity(d,ps,oldT,OptionalDouble.of(w));
+         if(relation(startAssessment)!=WarmSaturationCapacity.RelativeToCapacity.BELOW_MODEL_CAPACITY)
+             return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
+-        var start=equilibrium(i,oldT);
++        var start=equilibrium(p,d,w,ps,oldT);
+         if(start==null||start.liquid!=0||start.enthalpy!=oldH)return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
+         double topLow=p.topPressurePa()+p.gravity()*(parent.upperDryKgM2()+parent.upperVapourKgM2());
+         // The lower layer's *whole* water inventory remains supported, including
+@@ -180,58 +179,70 @@
+         double target=oldH-q;
+         if(!finite(target)||target>=oldH)return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
+ 
++        PhaseSolution solved=solveEquilibrium(p,d,w,ps,oldT,target,start);
++        if(solved==null)return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
++        Trial solution=solved.trial;Phase phase=solved.phase;int iterations=solved.iterations;
++        // Strict warm limit: exactly at 273.15K is deliberately not interpreted
++        // as liquid-vs-ice equilibrium. Cooling also must be representable.
++        if(solution.t<=T_REF_K||solution.t>=oldT||solution.enthalpy>=oldH)
++            return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
++        double v=solution.vapour,l=solution.liquid,h=solution.enthalpy,t=solution.t;
++        double rw=(v+l)-w,re=(h-oldH)+q;
++        double rp=(topLow+p.gravity()*(d+(v+l)))-ps,rm=(topLow+0.5*p.gravity()*(d+(v+l)))-pm;
++        double et=energyTolerance(oldH,h,q);
++        if(!finite(rw,re,rp,rm,et)||Math.abs(rw)>massTolerance(w,v+l)||Math.abs(re)>et||
++                Math.abs(h-target)>et||Math.abs(rp)>Math.max(1e-8,8*Math.ulp(ps))||
++                Math.abs(rm)>Math.max(1e-8,8*Math.ulp(pm)))
++            return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
++        return accepted(i,new State(d,v,l,t,ps,pm,h,phase),
++                new Ledger(q,0,rw,re,rp,rm,solution.capacity,iterations));
++    }
++    /** Shared conditional warm-equilibrium kernel. The caller validates
++     * its authentic inventory and owns the event direction/receipt. Neither
++     * heat input nor mass transfer is manufactured by the root solver.
++     * Overlay extraction preserves original OB2 operation order. */
++    record PhaseSolution(Trial trial,Phase phase,int iterations) {}
++    static PhaseSolution solveEquilibrium(LocalThermalPilot.Profile p,double d,double w,double ps,
++                                          double oldT,double target,Trial start){
+         Trial solution=null;int iterations=0;
+         double allVapourT=T_REF_K+(target-w*p.latentReferenceJPerKg())/heatCapacity(p,d,w,0);
+-        if(!finite(allVapourT)||allVapourT>oldT)return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
++        if(!finite(allVapourT)||allVapourT>oldT)return null;
+         if(allVapourT>T_REF_K){
+-            var r=relation(capacity(a,allVapourT,OptionalDouble.of(w)));
++            var r=relation(capacity(d,ps,allVapourT,OptionalDouble.of(w)));
+             if(r==WarmSaturationCapacity.RelativeToCapacity.AT_OR_NUMERIC_BOUNDARY||r==null)
+-                return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
++                return null;
+             if(r==WarmSaturationCapacity.RelativeToCapacity.BELOW_MODEL_CAPACITY)
+-                solution=equilibrium(i,allVapourT);
++                solution=equilibrium(p,d,w,ps,allVapourT);
+         }
+         Phase phase=Phase.UNSATURATED;
+         if(solution==null) {
+             // The all-vapour hypothetical may be colder than freezing even
+             // when a warm liquid solution exists. Bracket the actual coupled
+             // equilibrium, never reject solely from that hypothetical.
+-            var lo=equilibrium(i,T_REF_K);var hi=start;
++            var lo=equilibrium(p,d,w,ps,T_REF_K);var hi=start;
+             if(lo==null||target<=lo.enthalpy+8*Math.max(Math.ulp(target),Math.ulp(lo.enthalpy))||target>=hi.enthalpy)
+-                return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
++                return null;
+             boolean exact=false;
+             while(iterations<MAX_ITERATIONS&&Math.nextUp(lo.t)<hi.t){
+                 double mid=lo.t+(hi.t-lo.t)/2;
+                 if(!(mid>lo.t&&mid<hi.t))break;
+-                var m=equilibrium(i,mid);iterations++;
++                var m=equilibrium(p,d,w,ps,mid);iterations++;
+                 if(m==null||m.enthalpy<lo.enthalpy||m.enthalpy>hi.enthalpy)
+-                    return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
++                    return null;
+                 if(m.enthalpy==target){lo=m;hi=m;exact=true;break;}
+                 if(m.enthalpy<target)lo=m;else hi=m;
+             }
+-            if(!exact&&Math.nextUp(lo.t)<hi.t)return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
++            if(!exact&&Math.nextUp(lo.t)<hi.t)return null;
+             solution=Math.abs(lo.enthalpy-target)<=Math.abs(hi.enthalpy-target)?lo:hi;
+             // Require an unambiguous liquid solution, NOT an RH clamp. The
+             // total-water-as-vapour diagnostic must be unmistakably above
+             // capacity, and the actual vapour must be at the numeric boundary.
+             if(!normalPositive(solution.liquid)||
+-                    relation(capacity(a,solution.t,OptionalDouble.of(w)))!=WarmSaturationCapacity.RelativeToCapacity.ABOVE_MODEL_CAPACITY||
+-                    relation(capacity(a,solution.t,OptionalDouble.of(solution.vapour)))!=WarmSaturationCapacity.RelativeToCapacity.AT_OR_NUMERIC_BOUNDARY)
+-                return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
++                    relation(capacity(d,ps,solution.t,OptionalDouble.of(w)))!=WarmSaturationCapacity.RelativeToCapacity.ABOVE_MODEL_CAPACITY||
++                    relation(capacity(d,ps,solution.t,OptionalDouble.of(solution.vapour)))!=WarmSaturationCapacity.RelativeToCapacity.AT_OR_NUMERIC_BOUNDARY)
++                return null;
+             phase=Phase.SATURATED_LIQUID;
+-        } else if(solution.liquid!=0)return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
+-        // Strict warm limit: exactly at 273.15K is deliberately not interpreted
+-        // as liquid-vs-ice equilibrium. Cooling also must be representable.
+-        if(solution.t<=T_REF_K||solution.t>=oldT||solution.enthalpy>=oldH)
+-            return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
+-        double v=solution.vapour,l=solution.liquid,h=solution.enthalpy,t=solution.t;
+-        double rw=(v+l)-w,re=(h-oldH)+q;
+-        double rp=(topLow+p.gravity()*(d+(v+l)))-ps,rm=(topLow+0.5*p.gravity()*(d+(v+l)))-pm;
+-        double et=energyTolerance(oldH,h,q);
+-        if(!finite(rw,re,rp,rm,et)||Math.abs(rw)>massTolerance(w,v+l)||Math.abs(re)>et||
+-                Math.abs(h-target)>et||Math.abs(rp)>Math.max(1e-8,8*Math.ulp(ps))||
+-                Math.abs(rm)>Math.max(1e-8,8*Math.ulp(pm)))
+-            return unavailable(i,Status.UNKNOWN_MODEL_LIMIT);
+-        return accepted(i,new State(d,v,l,t,ps,pm,h,phase),
+-                new Ledger(q,0,rw,re,rp,rm,solution.capacity,iterations));
++        } else if(solution.liquid!=0)return null;
++        return new PhaseSolution(solution,phase,iterations);
+     }
+ }
