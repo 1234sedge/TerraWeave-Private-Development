@@ -1,0 +1,20 @@
+105 source 43 fixture 456 baseline exact; E1 runtime 464 baseline same; final independent candidate exact 3 unique original+candidate 459
+ea-forward exact three TSV and stdout
+ea-reverse exact three TSV and stdout
+da-forward exact three TSV and stdout
+da-reverse exact three TSV and stdout
+controlled B3 append LF rejects before output directory
+8 authentic actual cross-check 120 author fields, two bed and six stock controls independently correct; distinct larger two-cell-axis E1 counterexample both modes exact
+src/core/tw/land/CheckpointCodec.java
+  32:if(c.exactMobileVolume()!=null){decimal(out,c.exactBedrockVolume());decimal(out,c.exactMobileVolume());}
+src/core/tw/land/CheckpointStore.java
+  164:Settlement prepared=EpochSettlement.prepare(current,manifest,packets);
+src/core/tw/land/EpochSettlement.java
+  99:Result result=LandResidual.step(frozen,manifest.topology,manifest.alpha,manifest.referenceLength);
+src/core/tw/land/LandResidual.java
+  143:public BigDecimal exactMobileVolume(){return mobileVolume;}
+  144:public BigDecimal exactBedrockVolume(){return bedrockVolume;}
+  146:public BigDecimal surfaceVolumeNumerator(){return numericLand()?surfaceNumerator():null;}
+src/core/tw/surface/InitialSurfaceH0.java
+  125:bed = new BedCandidate(revision, prior.column(), mapped.topY());
+  127:water = new WaterCandidate(revision, prior.column(), WaterState.UNKNOWN, OptionalDouble.empty());

@@ -1,0 +1,3 @@
+seed	x	z	genuineH0Hex	callerDifferentHex	genuineFirstFree	sameRevisionDifferentFirstFree	callerHnLabelFirstFree	originalNumericResult	qualification	physicalSource
+42	-9264	-6176	0x1.89bea0631d9p5	0x1.91bea0631d9p5	50	51	51	NUMERIC_CONVERSION_ACCEPTED_NO_AUTHORITY	HOLD	NO_HN_SOURCE
+6542668978087074185	20480	9216	0x1.0c36cee347c03p6	0x1.1036cee347c03p6	68	69	69	NUMERIC_CONVERSION_ACCEPTED_NO_AUTHORITY	HOLD	NO_HN_SOURCE

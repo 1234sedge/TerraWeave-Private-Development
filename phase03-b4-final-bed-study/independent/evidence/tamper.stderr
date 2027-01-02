@@ -1,0 +1,4 @@
+Exception in thread "main" java.lang.AssertionError: B3 frozen table
+	at tw.experiment.B4FinalBedAuthorityGate.ck(B4FinalBedAuthorityGate.java:25)
+	at tw.experiment.B4FinalBedAuthorityGate.baseline(B4FinalBedAuthorityGate.java:31)
+	at tw.experiment.B4FinalBedAuthorityGate.main(B4FinalBedAuthorityGate.java:117)

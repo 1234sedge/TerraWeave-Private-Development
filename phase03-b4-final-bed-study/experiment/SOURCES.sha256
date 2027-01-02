@@ -1,0 +1,14 @@
+1aa8a81d4c12b44f3a9f09d6d6a0750c55225907f433d2369d1b5426fdc7fcb3  pilot-root/payload/src/core/tw/surface/SurfaceContract.java
+0de8a9eab60a4dd04b029f8d0336df41b7ed72ca985972f1b6f1275b644497eb  pilot-root/payload/src/core/tw/surface/InitialSurfaceH0.java
+c23f2f9d41f0a1d9a5c60c853b0dec400a15adc92997254a5b85b0ce8bf7f0f5  pilot-root/payload/src/core/tw/land/LandResidual.java
+06cdca28163b8ced4abb608f011c01d1129fbce679ad10ecbd1a52d2f839f5af  pilot-root/payload/src/core/tw/land/EpochSettlement.java
+e7a2eec8bcdb3880add9ade3137451bddc14232cb1d07a7cdea5068955cccbca  pilot-root/payload/src/core/tw/geo/SedimentBase.java
+6ad8be5de7151246c36d247947b142ce6c586d3c6b8a6749c62566d47cf24ef6  pilot-root/payload/src/core/tw/geo/IsostaticBase.java
+83838493c5b13a7824fe606b857aaa77424864b480252e2ffe59c492edae07ff  pilot-root/payload/src/core/tw/geo/CrustBackground.java
+7a693c10b28fdad920644d7d252b8da012982367bc943015a94e9f0c41a85954  pilot-root/payload/src/core/tw/geo/LateCrust.java
+0dd6ada8cd1bb1fd0f4a772ffff9e74c719f026c34445cabcb37e760b84f7b51  pilot-root/payload/src/research/tw/geo/AirReferenceScope.java
+5d897b755967eb0557d26085f20519997aa5df22ada90cb425487c928c4a9da7  phase03-erosion-study/experiment/src/tw/experiment/E1AssumedSlopeTransport.java
+89f51c1a894eeea60afbd6083802bf96d84ea9ab162fed8a0f358d0e89155719  phase03-erosion-study/experiment/final/ea-forward.stdout
+1a3cde30466e6fbe0671b702f38faf0f91541e1bace81ecaec64c85c7a91d459  phase03-erosion-study/experiment/final/ea-forward.tsv
+cc918bcbb5571dc8ddf87e2a9483773c3e45e07108869244763e10214c637673  phase03-material-study/experiment/final/ea-forward.tsv
+bcc83d84fd2b7b802979b96364ff6cda09e34d0edabe8f2a16e4614700312c9c  phase03-b3-buildable-study/experiment/final/actual/actual-H0.tsv

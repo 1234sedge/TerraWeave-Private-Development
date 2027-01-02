@@ -1,0 +1,14 @@
+pilot-root/payload/src/core/tw/surface/SurfaceContract.java: OK
+pilot-root/payload/src/core/tw/surface/InitialSurfaceH0.java: OK
+pilot-root/payload/src/core/tw/land/LandResidual.java: OK
+pilot-root/payload/src/core/tw/land/EpochSettlement.java: OK
+pilot-root/payload/src/core/tw/geo/SedimentBase.java: OK
+pilot-root/payload/src/core/tw/geo/IsostaticBase.java: OK
+pilot-root/payload/src/core/tw/geo/CrustBackground.java: OK
+pilot-root/payload/src/core/tw/geo/LateCrust.java: OK
+pilot-root/payload/src/research/tw/geo/AirReferenceScope.java: OK
+phase03-erosion-study/experiment/src/tw/experiment/E1AssumedSlopeTransport.java: OK
+phase03-erosion-study/experiment/final/ea-forward.stdout: OK
+phase03-erosion-study/experiment/final/ea-forward.tsv: OK
+phase03-material-study/experiment/final/ea-forward.tsv: OK
+phase03-b3-buildable-study/experiment/final/actual/actual-H0.tsv: OK

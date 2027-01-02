@@ -1,0 +1,4 @@
+ea-forward exit=0 canonical exact
+ea-reverse exit=0 canonical exact
+da-forward exit=0 canonical exact
+da-reverse exit=0 canonical exact
